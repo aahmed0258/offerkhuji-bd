@@ -698,6 +698,14 @@ def main():
                    encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     print(f"\nTotal real offers: {len(all_offers)} -> {OUT}")
+    # Card & MFS offers (bKash/Nagad/banks) -> card_offers.json.
+    # Runs here so the existing GitHub Actions workflow refreshes both.
+    try:
+        from collect_cards import collect_cards
+        card_payload = collect_cards()
+        print(f"Total card/MFS offers: {len(card_payload['offers'])}")
+    except Exception as exc:  # card run must not kill the fashion run
+        print(f"Card/MFS collector failed: {type(exc).__name__} {exc}")
 
 
 if __name__ == "__main__":
