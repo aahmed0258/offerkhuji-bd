@@ -1,0 +1,348 @@
+{
+  "generatedAt": "2026-12-29T01:37:00+06:00",
+  "note": "Real stated discount/package offers from official operator websites (plus Forest Dept eco-tourism portal listings) for Sunamganj/Tanguar Haor houseboats and Sundarbans cruise/tour boats. price = cheapest stated per-person price in BDT; discountPercent/validFrom/validTo=null means the page did not state it. Expired, sold-out and fully-booked sailings excluded. operatorTiles = operators with no current stated discount/package price, for no-discount link-out tiles.",
+  "siteReport": {
+    "Chondimongol Bojra / Bojra The Great Humayun": {
+      "base": "https://www.bojraboat.com/",
+      "robots": "Allow: /",
+      "status": "worked: 2 offers (per-person cabin discounts; full-boat % maths inconsistent, excluded)"
+    },
+    "Jol Prasad — The Water Castle": {
+      "base": "https://www.jolprasad.com/",
+      "robots": "Disallow: (empty) = allow",
+      "status": "worked: 4 package offers (starting price vs group table conflict noted)"
+    },
+    "Kuhelika Houseboat": {
+      "base": "https://www.kuhelikaboat.com/",
+      "robots": "Allow: / except /admin/ /api/",
+      "status": "worked: 1 offer (10% weekdays, price basis ambiguous)"
+    },
+    "Batan Houseboat": {
+      "base": "https://tanguarhaor.com/",
+      "robots": "robots.txt returned HTML challenge (unreadable)",
+      "status": "tile only, nothing extracted"
+    },
+    "Hoimonti": {
+      "base": "https://www.hoimontiboat.com/",
+      "robots": "unreachable (connection closed)",
+      "status": "tile only; Sep–Oct 2026 up-to-30% expired"
+    },
+    "MV The Crown": {
+      "base": "https://www.mvcrowncruise.com/",
+      "robots": "Allow: / except staff/payment/booking-confirmation",
+      "status": "worked: 2 dated offers via search index of official site (JS-rendered shell on direct fetch); 28–30 Dec fully booked excluded"
+    },
+    "MV Alaska Cruise": {
+      "base": "https://www.mvalaskacruise.com/",
+      "robots": "Allow: / except staff/payment/booking-confirmation",
+      "status": "worked: 1 package offer; 28–30 Dec year-end 4% sold out/closed, excluded"
+    },
+    "Sea Pearl Cruises": {
+      "base": "https://www.seapearlcruises.com/",
+      "robots": "robots.txt returned bot-check HTML; offers page read via search cache",
+      "status": "worked: 2 package offers, no discount stated; bot-check not bypassed"
+    },
+    "Eco-Tourism Sundarban (Forest Dept portal)": {
+      "base": "https://sundarbantourism.bforest.gov.bd/",
+      "robots": "Disallow: (empty) = allow",
+      "status": "worked: 2 dated 15%-discount operator listings (MV Utshob, MV Arol Sea); expired Sep/Apr listings excluded"
+    },
+    "The Bengal Tours Ltd (MV Bhela)": {
+      "base": "https://www.bengaltours.com/",
+      "robots": "Disallow: (empty) = allow",
+      "status": "no price/discount stated — tile"
+    },
+    "Marian Sundarban Tour & Travel": {
+      "base": "https://www.mariansundarbantour.com/",
+      "robots": "Allow: /; Content-Signal search=yes, ai-train=no, use=reference (this is reference/link-out)",
+      "status": "no price/discount on own site — tile"
+    },
+    "Aral Sea Cruise": {
+      "base": "https://www.aralseacruise.com/",
+      "robots": "unreachable (connection closed)",
+      "status": "tile only; conflicting prices in search index"
+    },
+    "Aggregators/agents excluded": {
+      "base": "tourism.com.bd, traveltangua.com, bdships.com, insidebangla.com, takeaboat.com, istytion.com, rbtourism.com",
+      "robots": "n/a",
+      "status": "not operator-official; RB Tourism Nov special expired; Hamsafar/Doheem etc. only on booking platforms — excluded per official-sites rule"
+    }
+  },
+  "offers": [
+    {
+      "provider": "Chondimongol Bojra",
+      "type": "Houseboat",
+      "title": "20% off on regular days (10% Fri/Sat/holidays) — Tanguar Haor houseboat",
+      "detail": "2 days 1 night, Sunamganj–Tanguar Haor–Sunamganj. Cheapest stated: non-attached-bath triple cabin ৳6,000 regular → ৳4,800/person on regular days (৳5,400 at 10% on Fri/Sat/govt holidays). Couple cabin ৳7,500 → ৳6,000 regular day. Meals included per page.",
+      "route": "Sunamganj – Tanguar Haor – Sunamganj",
+      "price": 4800,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "No validity dates stated. Full-boat rates on page say 'Discount 20%' but the taka figures are only 10% off (e.g. 1,25,000 → 1,12,500) — not used here; confirm before booking. Haor season is mainly monsoon; confirm winter operation.",
+      "sourceUrl": "https://www.bojraboat.com/Property/444",
+      "imageUrl": null,
+      "logoDomain": "bojraboat.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Bojra The Great Humayun",
+      "type": "Houseboat",
+      "title": "30% off on regular days (20% Fri/Sat/holidays) — Tanguar Haor houseboat",
+      "detail": "2 days 1 night, Sunamganj–Tanguar Haor–Sunamganj, 11 rooms/40 guests. Cheapest stated: attached-bath+balcony family cabin (8 sharing) ৳7,500 regular → ৳5,250/person regular day; couple cabin ৳12,000 → ৳8,400. Meals included per page.",
+      "route": "Sunamganj – Tanguar Haor – Sunamganj",
+      "price": 5250,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "No validity dates stated. Page header text mixes 10%/20% wording but its table and cabin prices consistently show 20% holiday / 30% regular day. Full-boat '20%' figures are actually 10% off — not used. Confirm season/availability.",
+      "sourceUrl": "https://www.bojraboat.com/Property/443",
+      "imageUrl": null,
+      "logoDomain": "bojraboat.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Jol Prasad — The Water Castle",
+      "type": "Houseboat",
+      "title": "Deluxe Package (Sunamganj–Sunamganj) from ৳6,000/person, stated −8%",
+      "detail": "2 days 1 night Tanguar Haor houseboat. Page states starting ৳6,000/person vs ৳6,500 struck through (−8%).",
+      "route": "Sunamganj – Tanguar Haor – Sunamganj",
+      "price": 6000,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "No validity dates stated. Group table on same page lists ৳6,500/person for 24 guests (higher for smaller groups), which conflicts with the ৳6,000 starting price — confirm which applies.",
+      "sourceUrl": "https://www.jolprasad.com/accomodation",
+      "imageUrl": null,
+      "logoDomain": "jolprasad.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Jol Prasad — The Water Castle",
+      "type": "Houseboat",
+      "title": "Standard Package (Tahirpur–Tahirpur) from ৳5,000/person, stated −9%",
+      "detail": "2 days 1 night Tanguar Haor houseboat. Page states starting ৳5,000/person vs ৳5,500 struck through (−9%).",
+      "route": "Tahirpur – Tanguar Haor – Tahirpur",
+      "price": 5000,
+      "discountPercent": 9,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "No validity dates stated. Group table lists ৳5,500/person for 24 guests — confirm starting-price conditions.",
+      "sourceUrl": "https://www.jolprasad.com/accomodation",
+      "imageUrl": null,
+      "logoDomain": "jolprasad.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Jol Prasad — The Water Castle",
+      "type": "Houseboat",
+      "title": "Luxury Package (Dhaka–Dhaka, AC) from ৳7,500/person, stated −6%",
+      "detail": "2 days 1 night, Dhaka–Dhaka AC package. Page states starting ৳7,500/person vs ৳8,000 struck through (−6%).",
+      "route": "Dhaka – Tanguar Haor – Dhaka",
+      "price": 7500,
+      "discountPercent": 6,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "No validity dates stated. Group table lists ৳8,000/person for 24 guests — confirm starting-price conditions.",
+      "sourceUrl": "https://www.jolprasad.com/accomodation",
+      "imageUrl": null,
+      "logoDomain": "jolprasad.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Jol Prasad — The Water Castle",
+      "type": "Houseboat",
+      "title": "Super Deluxe Package (Dhaka–Dhaka, non-AC) from ৳6,500/person, stated −7%",
+      "detail": "2 days 1 night, Dhaka–Dhaka non-AC package. Page states starting ৳6,500/person vs ৳7,000 struck through (−7%).",
+      "route": "Dhaka – Tanguar Haor – Dhaka",
+      "price": 6500,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "No validity dates stated. Group table lists ৳7,000/person for 24 guests — confirm starting-price conditions.",
+      "sourceUrl": "https://www.jolprasad.com/accomodation",
+      "imageUrl": null,
+      "logoDomain": "jolprasad.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Kuhelika Houseboat",
+      "type": "Houseboat",
+      "title": "10% off on weekdays — Tanguar Haor luxury houseboat",
+      "detail": "2 days 1 night from Anwarpur Ghat, Sunamganj; 8 cabins/24 guests, food included. Cheapest listed cabin: Sippi/Walitong Economy ৳9,000/person (3 sharing), ৳10,000 (2 sharing); AC cabins ৳12,000–14,000/person. Page states '10% off on weekdays' on every cabin.",
+      "route": "Anwarpur Ghat, Sunamganj – Tanguar Haor",
+      "price": 9000,
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "No validity dates stated, and page does not say whether listed cabin prices are before or after the weekday 10% — confirm final price. Full-boat 'special discounts' stated without a figure.",
+      "sourceUrl": "https://www.kuhelikaboat.com/",
+      "imageUrl": "https://kuhelika.com/hero-kuhelika-houseboat.jpg",
+      "logoDomain": "kuhelikaboat.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "MV The Crown",
+      "type": "Sundarbans Cruise",
+      "title": "4–6 Jan 2027 Sundarbans cruise: 2% off, from ৳21,560/person",
+      "detail": "3 days 2 nights Khulna–Sundarbans–Khulna, AC cabin. Official site lists this dated departure at ৳21,560/adult vs ৳22,000 struck through (2% off), cabins open at check.",
+      "route": "Khulna – Sundarbans – Khulna",
+      "price": 21560,
+      "discountPercent": 2,
+      "validFrom": "2027-01-04",
+      "validTo": "2027-01-06",
+      "conditions": "Dated sailing; price is 'from/adult'. The 28–30 Dec 2026 sailing (12% off) was fully booked and excluded.",
+      "sourceUrl": "https://www.mvcrowncruise.com/",
+      "imageUrl": "https://www.mvcrowncruise.com/og/og-image.jpg",
+      "logoDomain": "mvcrowncruise.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "MV The Crown",
+      "type": "Sundarbans Cruise",
+      "title": "8–10 Jan 2027 Sundarbans cruise package from ৳22,000/person",
+      "detail": "3 days 2 nights Khulna–Sundarbans–Khulna. Official site lists this dated departure from ৳22,000/adult, no discount stated for this sailing.",
+      "route": "Khulna – Sundarbans – Khulna",
+      "price": 22000,
+      "discountPercent": null,
+      "validFrom": "2027-01-08",
+      "validTo": "2027-01-10",
+      "conditions": "Dated sailing; price is 'from/adult', cabins open at check.",
+      "sourceUrl": "https://www.mvcrowncruise.com/",
+      "imageUrl": "https://www.mvcrowncruise.com/og/og-image.jpg",
+      "logoDomain": "mvcrowncruise.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "MV Alaska Cruise",
+      "type": "Sundarbans Cruise",
+      "title": "Signature Voyage Sundarbans package from ৳28,500/person",
+      "detail": "3 days 2 nights Khulna → Kotka → Jamtola, private balcony cabin, all meals + BBQ night, forest trekking, naturalist guide. Official site states from ৳28,500/person; no discount stated for this package.",
+      "route": "Khulna – Kotka – Jamtola – Khulna",
+      "price": 28500,
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "Undated package price. The dated 28–30 Dec 2026 'Year End Offer 4% off' (৳24,000 vs ৳25,000) was sold out/booking closed at check and excluded.",
+      "sourceUrl": "https://www.mvalaskacruise.com/packages",
+      "imageUrl": "https://www.mvalaskacruise.com/og/og-image.jpg",
+      "logoDomain": "mvalaskacruise.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Sea Pearl Cruises",
+      "type": "Sundarbans Cruise",
+      "title": "Sea Pearl Cruise 3 Sundarbans package from ৳12,000/person",
+      "detail": "3 days 2 nights Khulna–Harbaria/Andharmanik–Kochikhali–Kotka–Koromjol–Khulna. Official price list: non-AC cabins ৳12,000/person, AC cabins ৳15,000/person, VAT/service included. No discount stated on the official offers page.",
+      "route": "Khulna – Sundarbans – Khulna",
+      "price": 12000,
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "Undated package price; minimum 30 people to run the voyage per page. Foreigners add ৳7,500 forest permit. Direct fetch hit a bot-check; prices verified via search index of the official page, not bypassed.",
+      "sourceUrl": "https://www.seapearlcruises.com/tour-package-cuisise-3",
+      "imageUrl": "https://www.seapearlcruises.com/public/offers/LKf3vLZJ3RMTbpzuUvd2.jpg",
+      "logoDomain": "seapearlcruises.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Sea Pearl Cruises",
+      "type": "Sundarbans Cruise",
+      "title": "Sea Pearl Cruise 4 Sundarbans package from ৳16,000/person",
+      "detail": "3 days 2 nights Khulna–Harbaria/Andharmanik–Katka–Kochikhali–Koromjal–Khulna. Official price list: AC deluxe twin/triple ৳16,000/person, AC deluxe double ৳18,000/person, VAT/service included. No discount stated.",
+      "route": "Khulna – Sundarbans – Khulna",
+      "price": 16000,
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "Undated package price; minimum 30 people to run the voyage per page. Foreigners add ৳7,500 forest permit. Direct fetch hit a bot-check; prices verified via search index of the official page, not bypassed.",
+      "sourceUrl": "https://www.seapearlcruises.com/tour-package-cuisise-4",
+      "imageUrl": null,
+      "logoDomain": "seapearlcruises.com",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "MV Utshob (via Eco-Tourism Sundarban, Forest Dept)",
+      "type": "Sundarbans Cruise",
+      "title": "15% discount stated — Sundarbans AC cruise, sailings 31 Dec 2026–7 Feb 2027",
+      "detail": "3 days 2 nights, full-AC ship (50 beds). Forest Department eco-tourism portal listing states '15% Discount Available up to 10 person' and rates ৳13,000–14,000/person (common bath) / ৳15,000–16,000 (attached bath). Sailings: 31 Dec–2 Jan, 4–6, 11–13, 25–27, 29–31 Jan, 1–3, 5–7 Feb.",
+      "route": "Khulna – Sundarbans – Khulna",
+      "price": 13000,
+      "discountPercent": 15,
+      "validFrom": "2026-12-31",
+      "validTo": "2027-02-07",
+      "conditions": "Portal header says 'price start ৳12,500/person' while body rates start ৳13,000 — cheapest body rate used; confirm. Wording 'up to 10 person' is the listing's own; confirm how the 15% applies. Booking contact on listing is Marian Sundarban Tour & Travel's number.",
+      "sourceUrl": "https://sundarbantourism.bforest.gov.bd/en/package/3519",
+      "imageUrl": null,
+      "logoDomain": "sundarbantourism.bforest.gov.bd",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "MV Arol Sea (via Eco-Tourism Sundarban, Forest Dept)",
+      "type": "Sundarbans Cruise",
+      "title": "15% discount stated — Sundarbans AC cruise, 18–20 & 25–27 Jan sailings",
+      "detail": "Full-AC ship (58 beds, attached bathrooms). Forest Department portal listing states '15% Discount Available up to 10 person'; rates ৳18,000/person (1st floor), ৳20,000 (2nd), ৳22,000 (3rd). Sailings 18–20 and 25–27 January.",
+      "route": "Khulna – Sundarbans – Khulna",
+      "price": 18000,
+      "discountPercent": 15,
+      "validFrom": "2027-01-18",
+      "validTo": "2027-01-27",
+      "conditions": "Listing does not print the year; January read as 2027 from Dec 2026 crawl. Confirm how the 15% applies and final price. Booking contact on listing is Marian Sundarban Tour & Travel's number. Note ship name spelled 'Arol Sea' on portal, 'Aral Sea' on operator site.",
+      "sourceUrl": "https://sundarbantourism.bforest.gov.bd/en/package/3507",
+      "imageUrl": null,
+      "logoDomain": "sundarbantourism.bforest.gov.bd",
+      "lastChecked": "2026-12-29 01:37 (Asia/Dhaka)",
+      "isReal": true
+    }
+  ],
+  "operatorTiles": [
+    {
+      "provider": "Batan Houseboat (Tanguar Haor)",
+      "type": "Houseboat",
+      "officialUrl": "https://tanguarhaor.com/tanguar-haor-tour-package/",
+      "logoDomain": "tanguarhaor.com",
+      "note": "No discount stated (search index: package from ৳8,500). robots.txt returned an HTML challenge page, so no offer was extracted — tile only."
+    },
+    {
+      "provider": "Hoimonti — The Luxury Water Villa (Tanguar Haor)",
+      "type": "Houseboat",
+      "officialUrl": "https://www.hoimontiboat.com/",
+      "logoDomain": "hoimontiboat.com",
+      "note": "Up-to-30% offer was for Sep–Oct 2026 (expired). robots.txt unreachable at check — tile only, no current offer extracted."
+    },
+    {
+      "provider": "The Bengal Tours Ltd — MV Bhela (Sundarbans)",
+      "type": "Sundarbans Cruise",
+      "officialUrl": "https://www.bengaltours.com/forest-of-the-bengal-tiger/",
+      "logoDomain": "bengaltours.com",
+      "note": "Official page describes MV Bhela (26 guests) but states no price or discount — quote-only tile."
+    },
+    {
+      "provider": "Marian Sundarban Tour & Travel",
+      "type": "Sundarbans Cruise",
+      "officialUrl": "https://www.mariansundarbantour.com/tours",
+      "logoDomain": "mariansundarbantour.com",
+      "note": "Official tours page states routes/inclusions but no package price or discount (quote-based). Its dated ship packages appear on the Forest Dept portal — see MV Utshob / MV Arol Sea offers."
+    },
+    {
+      "provider": "Aral Sea Cruise (MV Aral Sea)",
+      "type": "Sundarbans Cruise",
+      "officialUrl": "https://www.aralseacruise.com/package/package-8",
+      "logoDomain": "aralseacruise.com",
+      "note": "No discount stated; official page prices conflict (৳15,000 vs ৳17,000/person) and robots.txt was unreachable — tile only, confirm price with operator."
+    }
+  ]
+}

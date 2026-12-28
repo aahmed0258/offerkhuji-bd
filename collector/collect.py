@@ -895,6 +895,7 @@ def main():
             ("collect_restaurants", "collect_restaurants", "restaurant"),
             ("collect_resorts", "collect_resorts", "resort/hotel"),
             ("collect_transport", "collect_transport", "transport"),
+            ("collect_boats", "collect_boats", "boat/ship/launch/houseboat"),
             ("collect_gadgets", "collect_gadgets", "gadget"),
             ("collect_tech", "collect_tech", "tech"),
             ("collect_vehicles", "collect_vehicles", "vehicle"),
@@ -905,7 +906,8 @@ def main():
             ("collect_electronics", "collect_electronics", "electronics"),
             ("collect_furniture", "collect_furniture", "furniture"),
             ("collect_more", "collect_more", "more (electronics/fashion/watch)"),
-            ("collect_ecom_gadget", "collect", "e-commerce/gadget")]:
+            ("collect_ecom_gadget", "collect", "e-commerce/gadget"),
+            ("collect_ecom2", "collect", "e-commerce popular (ecom2)")]:
         try:
             mod = __import__(mod_name)
             payload = getattr(mod, fn_name)()
