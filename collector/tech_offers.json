@@ -1,0 +1,1329 @@
+{
+  "generatedAt": "2026-12-28T20:57:00.541083+06:00",
+  "note": "Real tech/trimmer/shoe offers fetched from shop websites; validFrom/validTo=null means the site did not state validity dates. Category pages discovered from links on fetched pages; 403/bot-challenge shops skipped, never bypassed.",
+  "siteReport": {
+    "Ronak": {
+      "status": "skipped: no Bangladeshi shoe-shop website verified 2026-12-28 (Comilla directory listing without URL; Ronak Footwear web results are Indian shops); skipped, not invented",
+      "offers_extracted": 0
+    },
+    "Star Tech": {
+      "segment": "tech",
+      "listings": [
+        "https://www.startech.com.bd/trimmer"
+      ],
+      "offers_extracted": 12,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.startech.com.bd/trimmer",
+          "finalUrl": "https://www.startech.com.bd/trimmer",
+          "bytes": 465803,
+          "offers_on_page": 20
+        },
+        {
+          "url": "https://www.startech.com.bd/component/ram",
+          "finalUrl": "https://www.startech.com.bd/component/ram",
+          "bytes": 466577,
+          "offers_on_page": 12
+        },
+        {
+          "url": "https://www.startech.com.bd/component/hard-disk-drive",
+          "finalUrl": "https://www.startech.com.bd/component/hard-disk-drive",
+          "bytes": 465202,
+          "offers_on_page": 8
+        },
+        {
+          "url": "https://www.startech.com.bd/ssd",
+          "finalUrl": "https://www.startech.com.bd/ssd",
+          "bytes": 467510,
+          "offers_on_page": 11
+        },
+        {
+          "url": "https://www.startech.com.bd/printer",
+          "finalUrl": "https://www.startech.com.bd/printer",
+          "bytes": 468421,
+          "offers_on_page": 16
+        },
+        {
+          "url": "https://www.startech.com.bd/laptop-notebook",
+          "finalUrl": "https://www.startech.com.bd/laptop-notebook",
+          "bytes": 474048,
+          "offers_on_page": 10
+        },
+        {
+          "url": "https://www.startech.com.bd/monitor",
+          "finalUrl": "https://www.startech.com.bd/monitor",
+          "bytes": 477383,
+          "offers_on_page": 13
+        }
+      ],
+      "discovered": [
+        "ram: https://www.startech.com.bd/component/ram",
+        "hdd: https://www.startech.com.bd/component/hard-disk-drive",
+        "storage: https://www.startech.com.bd/ssd",
+        "printer: https://www.startech.com.bd/printer",
+        "laptop: https://www.startech.com.bd/laptop-notebook",
+        "components: https://www.startech.com.bd/monitor",
+        "offer: https://www.startech.com.bd/information/offer"
+      ],
+      "offers_found_total": 90,
+      "status": "worked: 12 offers"
+    },
+    "Ryans Computers": {
+      "segment": "tech",
+      "listings": [
+        "https://www.ryans.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://www.ryans.com/: HTTP Error 403: Forbidden"
+      ],
+      "offers_found_total": 0,
+      "status": "blocked/unreachable on listing pages — skipped, not bypassed"
+    },
+    "Techland BD": {
+      "segment": "tech",
+      "listings": [
+        "https://www.techlandbd.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "fetch failed (HTTP Error 403: Forbidden); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped"
+    },
+    "Binary Logic": {
+      "segment": "tech",
+      "listings": [
+        "https://www.binarylogic.com.bd/"
+      ],
+      "offers_extracted": 0,
+      "robots": "no robots.txt (HTML/SPA shell returned); homepage only, no rules to read",
+      "fetch_errors": [
+        "https://www.binarylogic.com.bd/: bot-challenge page — not bypassed"
+      ],
+      "offers_found_total": 0,
+      "status": "blocked/unreachable on listing pages — skipped, not bypassed"
+    },
+    "UCC": {
+      "segment": "tech",
+      "listings": [
+        "https://www.ucc.com.bd/latest-offer"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.ucc.com.bd/latest-offer",
+          "finalUrl": "https://www.ucc.com.bd/latest-offer",
+          "bytes": 378689,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.ucc.com.bd/desktop-ram",
+          "finalUrl": "https://www.ucc.com.bd/desktop-ram",
+          "bytes": 691158,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.ucc.com.bd/desktop-hdd",
+          "finalUrl": "https://www.ucc.com.bd/desktop-hdd",
+          "bytes": 582359,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.ucc.com.bd/storage-devices",
+          "finalUrl": "https://www.ucc.com.bd/storage-devices",
+          "bytes": 702945,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.ucc.com.bd/laptops",
+          "finalUrl": "https://www.ucc.com.bd/laptops",
+          "bytes": 709255,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.ucc.com.bd/monitors",
+          "finalUrl": "https://www.ucc.com.bd/monitors",
+          "bytes": 695817,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "ram: https://www.ucc.com.bd/desktop-ram",
+        "hdd: https://www.ucc.com.bd/desktop-hdd",
+        "storage: https://www.ucc.com.bd/storage-devices",
+        "laptop: https://www.ucc.com.bd/laptops",
+        "components: https://www.ucc.com.bd/monitors"
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (JS-rendered, single price only, or bot-challenge)"
+    },
+    "Computer Village": {
+      "segment": "tech",
+      "listings": [
+        "https://www.computervillage.com.bd/deals"
+      ],
+      "offers_extracted": 12,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.computervillage.com.bd/deals",
+          "finalUrl": "https://www.computervillage.com.bd/deals",
+          "bytes": 968718,
+          "offers_on_page": 33
+        },
+        {
+          "url": "https://www.computervillage.com.bd/ram",
+          "finalUrl": "https://www.computervillage.com.bd/ram",
+          "bytes": 833266,
+          "offers_on_page": 1
+        },
+        {
+          "url": "https://www.computervillage.com.bd/hard-disk",
+          "finalUrl": "https://www.computervillage.com.bd/hard-disk",
+          "bytes": 817966,
+          "offers_on_page": 3
+        },
+        {
+          "url": "https://www.computervillage.com.bd/ssd",
+          "finalUrl": "https://www.computervillage.com.bd/ssd",
+          "bytes": 832906,
+          "offers_on_page": 1
+        },
+        {
+          "url": "https://www.computervillage.com.bd/printers",
+          "finalUrl": "https://www.computervillage.com.bd/printers",
+          "bytes": 829234,
+          "offers_on_page": 6
+        },
+        {
+          "url": "https://www.computervillage.com.bd/laptop-notebook",
+          "finalUrl": "https://www.computervillage.com.bd/laptop-notebook",
+          "bytes": 858032,
+          "offers_on_page": 15
+        },
+        {
+          "url": "https://www.computervillage.com.bd/monitor",
+          "finalUrl": "https://www.computervillage.com.bd/monitor",
+          "bytes": 840032,
+          "offers_on_page": 2
+        }
+      ],
+      "discovered": [
+        "ram: https://www.computervillage.com.bd/ram",
+        "hdd: https://www.computervillage.com.bd/hard-disk",
+        "storage: https://www.computervillage.com.bd/ssd",
+        "printer: https://www.computervillage.com.bd/printers",
+        "laptop: https://www.computervillage.com.bd/laptop-notebook",
+        "components: https://www.computervillage.com.bd/monitor",
+        "offer: https://www.computervillage.com.bd/offers"
+      ],
+      "offers_found_total": 52,
+      "status": "worked: 12 offers"
+    },
+    "Skyland Computer BD": {
+      "segment": "tech",
+      "listings": [
+        "https://www.skyland.com.bd/all-laptop"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://www.skyland.com.bd/all-laptop: HTTP Error 403: Forbidden"
+      ],
+      "offers_found_total": 0,
+      "status": "blocked/unreachable on listing pages — skipped, not bypassed"
+    },
+    "EIT (Eastern IT)": {
+      "segment": "tech",
+      "listings": [
+        "https://www.eit.com.bd/"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.eit.com.bd/",
+          "finalUrl": "https://www.eit.com.bd/",
+          "bytes": 725686,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.eit.com.bd/computer-components/desktop-ram",
+          "finalUrl": "https://www.eit.com.bd/computer-components/desktop-ram",
+          "bytes": 893374,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.eit.com.bd/computer-components/hard-disk-drive",
+          "finalUrl": "https://www.eit.com.bd/computer-components/hard-disk-drive",
+          "bytes": 789624,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.eit.com.bd/computer-components/ssd",
+          "finalUrl": "https://www.eit.com.bd/computer-components/ssd",
+          "bytes": 844974,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.eit.com.bd/office-equipment/printer",
+          "finalUrl": "https://www.eit.com.bd/office-equipment/printer",
+          "bytes": 939631,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.eit.com.bd/laptop/all-laptop",
+          "finalUrl": "https://www.eit.com.bd/laptop/all-laptop",
+          "bytes": 1273982,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.eit.com.bd/monitor",
+          "finalUrl": "https://www.eit.com.bd/monitor",
+          "bytes": 1207380,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "ram: https://www.eit.com.bd/computer-components/desktop-ram",
+        "hdd: https://www.eit.com.bd/computer-components/hard-disk-drive",
+        "storage: https://www.eit.com.bd/computer-components/ssd",
+        "printer: https://www.eit.com.bd/office-equipment/printer",
+        "laptop: https://www.eit.com.bd/laptop/all-laptop",
+        "components: https://www.eit.com.bd/monitor",
+        "offer: https://www.eit.com.bd/offers"
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (JS-rendered, single price only, or bot-challenge)"
+    },
+    "Potaka IT": {
+      "segment": "tech",
+      "listings": [
+        "https://potakait.com/"
+      ],
+      "offers_extracted": 12,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://potakait.com/",
+          "finalUrl": "https://potakait.com/",
+          "bytes": 347576,
+          "offers_on_page": 19
+        },
+        {
+          "url": "https://potakait.com/desktop-ram",
+          "finalUrl": "https://potakait.com/desktop-ram",
+          "bytes": 392520,
+          "offers_on_page": 14
+        },
+        {
+          "url": "https://potakait.com/ssd",
+          "finalUrl": "https://potakait.com/ssd",
+          "bytes": 392361,
+          "offers_on_page": 15
+        },
+        {
+          "url": "https://potakait.com/printers",
+          "finalUrl": "https://potakait.com/printers",
+          "bytes": 376714,
+          "offers_on_page": 14
+        }
+      ],
+      "discovered": [
+        "ram: https://potakait.com/desktop-ram",
+        "hdd: https://potakait.com/hard-disk-drives",
+        "storage: https://potakait.com/ssd",
+        "printer: https://potakait.com/printers",
+        "laptop: https://potakait.com/laptops",
+        "components: https://potakait.com/monitors",
+        "offer: https://potakait.com/info/deal"
+      ],
+      "fetch_errors": [
+        "https://potakait.com/hard-disk-drives: bot-challenge page — not bypassed",
+        "https://potakait.com/laptops: bot-challenge page — not bypassed",
+        "https://potakait.com/monitors: bot-challenge page — not bypassed"
+      ],
+      "offers_found_total": 62,
+      "status": "worked: 12 offers"
+    },
+    "Motion View": {
+      "segment": "trimmer",
+      "listings": [
+        "https://motionview.com.bd/categories/hair-trimmer"
+      ],
+      "offers_extracted": 3,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://motionview.com.bd/categories/hair-trimmer",
+          "finalUrl": "https://motionview.com.bd/categories/hair-trimmer",
+          "bytes": 183281,
+          "offers_on_page": 3
+        }
+      ],
+      "offers_found_total": 3,
+      "status": "worked: 3 offers"
+    },
+    "ChoronJugol": {
+      "segment": "shoe",
+      "listings": [
+        "https://choronjugol.com/"
+      ],
+      "offers_extracted": 12,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://choronjugol.com/",
+          "finalUrl": "https://choronjugol.com/",
+          "bytes": 3638968,
+          "offers_on_page": 126
+        },
+        {
+          "url": "https://choronjugol.com/sale/",
+          "finalUrl": "https://choronjugol.com/sale/",
+          "bytes": 3531552,
+          "offers_on_page": 131
+        }
+      ],
+      "discovered": [
+        "sale: https://choronjugol.com/sale/"
+      ],
+      "offers_found_total": 211,
+      "status": "worked: 12 offers"
+    },
+    "Bay Emporium": {
+      "segment": "shoe",
+      "listings": [
+        "https://www.amarbay.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "no robots.txt (HTML/SPA shell returned); homepage only, no rules to read",
+      "pages": [
+        {
+          "url": "https://www.amarbay.com/",
+          "finalUrl": "https://www.amarbay.com/",
+          "bytes": 1611,
+          "offers_on_page": 0
+        }
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (JS-rendered, single price only, or bot-challenge)"
+    },
+    "Orion Footwear": {
+      "segment": "shoe",
+      "listings": [
+        "https://orionfootwearltd.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://orionfootwearltd.com/",
+          "finalUrl": "https://orionfootwearltd.com/",
+          "bytes": 643446,
+          "offers_on_page": 0
+        }
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (JS-rendered, single price only, or bot-challenge)"
+    },
+    "Mark Shoes": {
+      "segment": "shoe",
+      "listings": [
+        "https://markshoesbd.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped"
+    },
+    "Fortuna": {
+      "segment": "shoe",
+      "listings": [
+        "https://fortunabangladesh.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://fortunabangladesh.com/",
+          "finalUrl": "https://fortunabangladesh.com/",
+          "bytes": 91841,
+          "offers_on_page": 0
+        }
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (JS-rendered, single price only, or bot-challenge)"
+    }
+  },
+  "offers": [
+    {
+      "shopName": "Star Tech",
+      "brand": "HTC",
+      "category": "Trimmer",
+      "title": "HTC AT-530 Beard Trimmer",
+      "oldPrice": 1100,
+      "newPrice": 660,
+      "discountPercent": 40,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/htc-at-530-beard-trimmer",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/trimmer/htc/at-530/at-530-01-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:53:53.671050+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "Netac",
+      "category": "RAM",
+      "title": "Netac Basic DDR3 8GB 1600MHZ Desktop RAM",
+      "oldPrice": 3900,
+      "newPrice": 2800,
+      "discountPercent": 28,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/netac-basic-ddr3-8gb-1600mhz-desktop-ram",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/ram/netac/basic-ddr3-4gb-1600mhz/basic-ddr3-4gb-1600mhz-01-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:53:55.986320+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "Netac",
+      "category": "Storage",
+      "title": "Netac N930ES 128GB M.2 NVMe PCIe 2242 SSD",
+      "oldPrice": 4500,
+      "newPrice": 3800,
+      "discountPercent": 16,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/netac-n930es-128gb-m-2-nvme-pcie-ssd",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/n930es/n930es-01-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:00.291734+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "Pantum",
+      "category": "Printer",
+      "title": "Pantum P2500W Single Function Mono Laser Printer",
+      "oldPrice": 12500,
+      "newPrice": 11500,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/pantum-p2500w-laser-printer",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/printer/pantum/p2500/pantum-p2500-01-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:02.562775+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "Lenovo",
+      "category": "Laptop",
+      "title": "Lenovo IdeaPad 1 15AMN7 Ryzen 5 7520U 15.6\" FHD Laptop",
+      "oldPrice": 105000,
+      "newPrice": 88000,
+      "discountPercent": 16,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/lenovo-ideapad-1-15amn7-ryzen-5-laptop",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-1-15ada7/ideapad-1-15ada7-04-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:04.517129+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "Gigasonic",
+      "category": "Monitor",
+      "title": "Gigasonic RB-G185S-300C 18.5\" HD LED Monitor",
+      "oldPrice": 5900,
+      "newPrice": 4300,
+      "discountPercent": 27,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/gigasonic-rb-g185s-300c-monitor",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/monitor/gigasonic/rb-g195s-300c/rb-g195s-300c-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:06.570240+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "Seagate",
+      "category": "Accessories",
+      "title": "Seagate SkyHawk 2TB 3.5\" Surveillance Hard Drive",
+      "oldPrice": 18500,
+      "newPrice": 16599,
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/seagate-skyhawk-2tb-hdd",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/hdd/seagate/skyhawk/2tb-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:53:58.179829+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "Hoco",
+      "category": "Trimmer",
+      "title": "Hoco HP33 Electric Nose Hair Trimmer",
+      "oldPrice": 1500,
+      "newPrice": 900,
+      "discountPercent": 40,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/hoco-hp33-nose-hair-trimmer",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/hoco/hp33/hp33-01-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:53:53.673342+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "KingBank",
+      "category": "RAM",
+      "title": "KingBank KJXB 8GB DDR4 3200MHz Desktop RAM",
+      "oldPrice": 7500,
+      "newPrice": 6800,
+      "discountPercent": 9,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/kingbank-kjxb-8gb-ddr4-ram",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/ram/kingbank/kjxb/kjxb-8gb-02-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:53:55.987147+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "OCPC",
+      "category": "Storage",
+      "title": "OCPC XTL-200 128GB SATA III SSD",
+      "oldPrice": 3800,
+      "newPrice": 3300,
+      "discountPercent": 13,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/ocpc-xtl-200-128gb-ssd",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/ssd/ocpc/xtl-200/xtl-200-01-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:00.291397+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "Canon",
+      "category": "Printer",
+      "title": "Canon Pixma MG2570S Inkjet Multifunction Printer",
+      "oldPrice": 6000,
+      "newPrice": 5600,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/canon-pixma-mg2570s-printer",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/printer/canon/pixma-mg2570s/pixma-mg2570s-01-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:02.560979+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Star Tech",
+      "brand": "Lenovo",
+      "category": "Laptop",
+      "title": "Lenovo IdeaPad Slim 3 15AMN8 Ryzen 5 40 16GB RAM 15.6\" FHD Laptop",
+      "oldPrice": 99000,
+      "newPrice": 91999,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.startech.com.bd/lenovo-ideapad-slim-3-15amn8-ryzen-5-40-laptop",
+      "imageUrl": "https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-15abr8/ideapad-slim-3-15abr8-arctic-grey-01-228x228.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:04.517433+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "APACER",
+      "category": "RAM",
+      "title": "APACER NOX RGB AURA2 8GB DDR4 3200MHz Desktop RAM",
+      "oldPrice": 12200,
+      "newPrice": 7300,
+      "discountPercent": 40,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/apacer-aura2-8gb-ddr4-3200mhz-nox-desktop-ram",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/Apacer/apacer-aura2-8gb-ddr4-3200mhz-nox-desktop-ram-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:52.704601+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "Transcend",
+      "category": "Storage",
+      "title": "Transcend Storejet 25M3 2TB USB 3.1 Military Green Slim External HDD",
+      "oldPrice": 19500,
+      "newPrice": 17500,
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/transcend-storejet-25m3-2tb-usb-3-1",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/Transcend/transcend-storejet-25m3-2tb-usb-3-1-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:57.325697+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "HP",
+      "category": "Printer",
+      "title": "HP LaserJet Pro 4003n Laser Printer",
+      "oldPrice": 35000,
+      "newPrice": 30500,
+      "discountPercent": 13,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/hp-laserjet-pro-4003n-printer",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/HP/hp-printers-laserjet-pro-4003n-cover-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:48.318649+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "Asus",
+      "category": "Laptop",
+      "title": "Asus Vivobook Core i3 1315U 8GB RAM 512GB SSD 14 Inch FHD Quite Blue Laptop Model X1404VA",
+      "oldPrice": 80000,
+      "newPrice": 66000,
+      "discountPercent": 18,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/asus-vivobook-x1404va-nk468-laptop",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/072026/om_1761129200fjpnoyka-4bd3cfa4-228x228.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:09.954051+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "Dahua",
+      "category": "Monitor",
+      "title": "Dahua DHI-LM22-A220 21.45\" 144Hz FHD VA Monitor",
+      "oldPrice": 9500,
+      "newPrice": 8500,
+      "discountPercent": 11,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/21-45-led-va-monitor",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/102026/dhi-lm22-a220-500x500-9dd18350-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:14.054335+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "Intel",
+      "category": "PC Components",
+      "title": "JINGSHA H61M-K Intel Chip DDR3 Motherboard",
+      "oldPrice": 4200,
+      "newPrice": 3500,
+      "discountPercent": 17,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/jingsha-h61m-k-intel-chip-ddr3-motherboard",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/products_2025/49904c0d-fc19-4cfa-af9e-c76c69c0bb92-Jingsha20DDR3202nd3rd20Motherboard-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:48.315963+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "Hoco",
+      "category": "Audio",
+      "title": "Hoco EQ34 Plus True Wireless Earbuds",
+      "oldPrice": 1150,
+      "newPrice": 900,
+      "discountPercent": 22,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/hoco-eq34-plus-true-wireless-earbuds",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/072026/eq34-plus-02-500x500-af62336d-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:48.317431+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "Mikrotik",
+      "category": "Accessories",
+      "title": "Mikrotik CRS310-1G-5S-4S+IN 10 Port Router Switch",
+      "oldPrice": 26500,
+      "newPrice": 25500,
+      "discountPercent": 4,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/mikrotik-crs310-1g-5s-4s-in-network-switch",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/082026/mikrotik-crs310-1g-5s-4sin-10-port-route-934233f3-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:48.319238+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "OSCOO",
+      "category": "Storage",
+      "title": "OSCOO ON900 128GB Gen3 M.2 NVME PCIE SSD",
+      "oldPrice": 4800,
+      "newPrice": 4400,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/oscoo-on900-128gb-m2-ssd",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/products_2026/OSCOO-ON900-128GB-Gen3-M.2-NVME-PCIE-SSD-550x550.jpg-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:01.563473+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "Rongta",
+      "category": "Printer",
+      "title": "Rongta RP582 58mm Thermal Receipt Printer",
+      "oldPrice": 4345,
+      "newPrice": 3800,
+      "discountPercent": 13,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/rongta-rp582-58mm-thermal-receipt-printer-price-in-bd",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/Rongta/rp582-1-500x500-228x228.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:05.828072+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "Dell",
+      "category": "Laptop",
+      "title": "Dell Vostro 3530 Core i3 13th Gen 15.6 INCH FHD Laptop",
+      "oldPrice": 80000,
+      "newPrice": 67000,
+      "discountPercent": 16,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/dell-vostro-3530-core-i3-13th-gen-156-inch-fhd-laptop",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/products_2026/bv-228x228w.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:54:48.320679+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Computer Village",
+      "brand": "Hikvision",
+      "category": "Monitor",
+      "title": "Hikvision DS-D5022F2-2P2 21.45 Inch Full HD Monitor",
+      "oldPrice": 8300,
+      "newPrice": 8100,
+      "discountPercent": 2,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.computervillage.com.bd/hikvision-ds-d5022f2-2p2-full-hd-monitor",
+      "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/Hikvision/hikvision-ds-d5022f2-2p2-full-hd-monitor-228x228.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:14.053911+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Lexar",
+      "category": "RAM",
+      "title": "Lexar Thor 32GB 6000Bus DDR5 RGB Desktop RAM",
+      "oldPrice": 88000,
+      "newPrice": 65000,
+      "discountPercent": 26,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/lexar-thor-32gb-6000bus-ddr5-rgb-ram",
+      "imageUrl": "https://potakait.com/image/cache/catalog/ram/THOR RGB DDR5 32Gb-228x238.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:56.565073+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Samsung",
+      "category": "Storage",
+      "title": "Samsung 990 EVO PLUS 2TB PCIe Gen 4.0 M.2 SSD",
+      "oldPrice": 62000,
+      "newPrice": 43000,
+      "discountPercent": 31,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/samsung-990-evo-plus-2tb-pcie-gen-40-m2-ssd",
+      "imageUrl": "https://potakait.com/image/cache/catalog/ssd/samsung/evo 2tb plus-228x238.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:02.708841+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Epson",
+      "category": "Printer",
+      "title": "Epson EcoTank L3210 Multifunction InkTank Printer",
+      "oldPrice": 24750,
+      "newPrice": 19999,
+      "discountPercent": 19,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/epson-ecotank-l3210-multifunction-inktank-printer",
+      "imageUrl": "https://potakait.com/image/cache/catalog/products/office-equipments/epson-printer/epson-ecotank-l3210 (1)-228x238.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:06.216846+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Acer",
+      "category": "Laptop",
+      "title": "Acer Aspire 3 A325-42-V2 Ryzen 3 5300U 8GB RAM 15.6\" FHD laptop",
+      "oldPrice": 60000,
+      "newPrice": 57000,
+      "discountPercent": 5,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/acer-aspire-3-a325-42-v2-ryzen-3-laptop",
+      "imageUrl": "https://potakait.com/image/cache/catalog/laptop/acer/aspire-3-a325-42-v2/acer-aspire-3-a325-42-v2-ryzen-3-laptop-200x200.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:53.500016+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "LG",
+      "category": "Monitor",
+      "title": "LG UltraGear 34GS95QE-B 34 Inch 240Hz OLED Curved Gaming Monitor",
+      "oldPrice": 289000,
+      "newPrice": 266000,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/lg-ultragear-34gs95qe-b-34inch-oled-gaming-monitor",
+      "imageUrl": "https://potakait.com/image/cache/catalog/Monitor/LG Mo/60312-200x200.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:53.493870+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Tharmal",
+      "category": "PC Components",
+      "title": "Tharmal TH-TP500-Wood Gaming Casing",
+      "oldPrice": 6000,
+      "newPrice": 3500,
+      "discountPercent": 42,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/tharmal-th-tp500-wood-gaming-casing",
+      "imageUrl": "https://potakait.com/image/cache/catalog/casing/tharmal/TH-TP500_wood/1 (2)-200x200.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:53.492982+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Thermalright",
+      "category": "Accessories",
+      "title": "Thermalright Trofeo Vision 9.16 Customizable LCD",
+      "oldPrice": 6500,
+      "newPrice": 6000,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/thermalright-trofeo-vision-916-customizable-lcd",
+      "imageUrl": "https://potakait.com/image/cache/catalog/monitor/thermalright/9.16-200x200.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:53.499390+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Team",
+      "category": "RAM",
+      "title": "TEAM T-FORCE DELTA RGB DDR5 16GB 6000MHz CL28 RAM",
+      "oldPrice": 52500,
+      "newPrice": 40500,
+      "discountPercent": 23,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/team-t-force-delta-rgb-ddr5-16gb-6000mhz-cl28-ram",
+      "imageUrl": "https://potakait.com/image/cache/catalog/ram/team/cl28 team-228x238.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:56.562315+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Western Digital",
+      "category": "Storage",
+      "title": "Western Digital Black SN770 250GB M.2 2280 PCIe Gen4 NVMe SSD",
+      "oldPrice": 9900,
+      "newPrice": 7600,
+      "discountPercent": 23,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/western-digital-black-sn770-250gb-nvme-ssd",
+      "imageUrl": "https://potakait.com/image/cache/catalog/products/components/ssd/sn770-250gb/wd-black-sn770-250gb-m2-2280-ssd-2-228x238.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:02.707048+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Epson",
+      "category": "Printer",
+      "title": "Epson L130 Inktank Printer",
+      "oldPrice": 21500,
+      "newPrice": 17999,
+      "discountPercent": 16,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/epson-l130-inkjet-printer",
+      "imageUrl": "https://potakait.com/image/cache/catalog/products/office-equipments/epson-printer/epson-l130-printer (2)-228x238.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:06.216560+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "LG",
+      "category": "Monitor",
+      "title": "LG UltraGear 45GS95QE-B OLED WQHD 45-inch 240Hz 800R Curved Gaming Monitor",
+      "oldPrice": 250000,
+      "newPrice": 230000,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/lg-ultragear-oled-wqhd-45-inch-240hz-800r-curved-gaming-monitor",
+      "imageUrl": "https://potakait.com/image/cache/catalog/monitor/lgg/lg-ultragear-oled-wqhd-45-inch-240hz-800r/lg-ultragear-oled-wqhd-45-inch-240hz-800r-curved-gaming-monitor-200x200.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:53.494299+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Potaka IT",
+      "brand": "Thermalright",
+      "category": "PC Components",
+      "title": "Thermalright TR-SP1000 80 Plus Platinum Full-Modular Power Supply",
+      "oldPrice": 15500,
+      "newPrice": 11000,
+      "discountPercent": 29,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://potakait.com/thermalright-tr-sp1000-full-modular-power-supply",
+      "imageUrl": "https://potakait.com/image/cache/catalog/power supply/Thermalright/thermalright-tr-sp1000/1-200x200.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:55:53.495059+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Oraimo",
+      "category": "Trimmer",
+      "title": "Oraimo EasyCut Electric Trimmer Adjustable Hair Clipper OCL-230",
+      "oldPrice": 2499,
+      "newPrice": 1910,
+      "discountPercent": 24,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/oraimo-easycut-electric-trimmer-ocl-230",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/178746682344.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:15.657693+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Oraimo",
+      "category": "Trimmer",
+      "title": "Oraimo SmartTrimmer 2 Pro 7000RPM Powerful Trimmer OTR-280",
+      "oldPrice": 3500,
+      "newPrice": 2910,
+      "discountPercent": 17,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/oraimo-smarttrimmer-2-pro-7000rpm-trimmer-otr-280",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/178747485654.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:15.658042+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Oraimo",
+      "category": "Trimmer",
+      "title": "Oraimo OPC-TR12 Smart Trimmer 2",
+      "oldPrice": 2299,
+      "newPrice": 1970,
+      "discountPercent": 14,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/oraimo-opc-tr12-smart-trimmer-2",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/178746788948.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:15.657888+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "Export",
+      "category": "Shoe",
+      "title": "100% Export Premium Quality Formal Shoe",
+      "oldPrice": 2300,
+      "newPrice": 999,
+      "discountPercent": 57,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/100-export-premium-quality-formal-shoe/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2025/06/3-6-450x367.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:24.008963+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "Imported",
+      "category": "Shoe",
+      "title": "100% Imported Sneakers",
+      "oldPrice": 2200,
+      "newPrice": 1099,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/100-imported-sneakers-3/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2025/06/1-14-450x367.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:29.542252+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "High",
+      "category": "Shoe",
+      "title": "High Quality 100% Leather Casual Shoe",
+      "oldPrice": 2650,
+      "newPrice": 1350,
+      "discountPercent": 49,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/high-quality-100-leather-casual-shoe-4/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2026/11/0d9acfb2-73cc-4cb1-80de-379aa17ab88c-clean-450x367.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:23.960223+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "Pierre",
+      "category": "Shoe",
+      "title": "Pierre Cardin 100% Leather Export Formal Shoes",
+      "oldPrice": 2150,
+      "newPrice": 1099,
+      "discountPercent": 49,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/pierre-cardin-100-leather-export-formal-shoes/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2026/11/70a575dc-ad79-4cb9-bbfa-9f53fe894f19-clean-450x367.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:23.969842+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "Choronjugol",
+      "category": "Shoe",
+      "title": "Choronjugol Leather Sandal Shoe",
+      "oldPrice": 2150,
+      "newPrice": 1099,
+      "discountPercent": 49,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/choronjugol-leather-sandal-shoe/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2026/10/CJSN-450x367.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:23.979673+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "Suede",
+      "category": "Shoe",
+      "title": "100% Suede Leather Choronjugol New Version Formal Shoes",
+      "oldPrice": 2450,
+      "newPrice": 1250,
+      "discountPercent": 49,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/100-leather-choronjugol-new-version-formal-shoes/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2025/04/17-12-450x367.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:29.554335+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "High",
+      "category": "Shoe",
+      "title": "High Quality 100% Leather Casual Shoe",
+      "oldPrice": 2350,
+      "newPrice": 1250,
+      "discountPercent": 47,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/high-quality-100-leather-casual-shoe-6/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2026/11/bc2d0cda-540b-478d-a6a2-bb717b11cbf6-clean-450x367.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:23.959578+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "ECCO",
+      "category": "Shoe",
+      "title": "ECCO 100% Leather Sandals",
+      "oldPrice": 2150,
+      "newPrice": 1150,
+      "discountPercent": 47,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/ecco-100-leather-sandals/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2026/11/ECCOO-450x367.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:23.972198+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "Shoe",
+      "category": "Shoe",
+      "title": "Shoe Crease (Anti-Wrinkle Shield)",
+      "oldPrice": 150,
+      "newPrice": 80,
+      "discountPercent": 47,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/shoe-crease-anti-wrinkle-shield/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2025/10/1-6-450x367.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:29.604922+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "Asics",
+      "category": "Shoe",
+      "title": "Asics High Quality Daily And Running Use Shoe",
+      "oldPrice": 2850,
+      "newPrice": 1550,
+      "discountPercent": 46,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/asics-quality-daily-and-running-use-shoe-3/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2026/11/563a7b9c-4e8e-4ec3-979f-699c8e53ef9e-clean-450x367.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:23.960692+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "Leather",
+      "category": "Shoe",
+      "title": "100% Leather sandal",
+      "oldPrice": 1400,
+      "newPrice": 750,
+      "discountPercent": 46,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/100-leather-sandal-4/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2026/04/Dr1-450x367.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:29.550486+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "ChoronJugol",
+      "brand": "Leather",
+      "category": "Shoe",
+      "title": "100% Leather stylish Loafer",
+      "oldPrice": 1850,
+      "newPrice": 999,
+      "discountPercent": 46,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://choronjugol.com/product/100-leather-stylish-loafer-2/",
+      "imageUrl": "https://choronjugol.com/wp-content/uploads/2026/09/BLL-450x367.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T20:56:29.553478+06:00",
+      "isReal": true
+    }
+  ]
+}

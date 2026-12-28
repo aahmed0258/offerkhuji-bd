@@ -895,7 +895,9 @@ def main():
             ("collect_restaurants", "collect_restaurants", "restaurant"),
             ("collect_resorts", "collect_resorts", "resort/hotel"),
             ("collect_transport", "collect_transport", "transport"),
-            ("collect_gadgets", "collect_gadgets", "gadget")]:
+            ("collect_gadgets", "collect_gadgets", "gadget"),
+            ("collect_tech", "collect_tech", "tech"),
+            ("collect_vehicles", "collect_vehicles", "vehicle")]:
         try:
             mod = __import__(mod_name)
             payload = getattr(mod, fn_name)()

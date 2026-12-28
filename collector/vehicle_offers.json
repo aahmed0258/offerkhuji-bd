@@ -1,0 +1,253 @@
+{
+  "generatedAt": "2026-12-28T21:09:18.496667+06:00",
+  "note": "Real vehicle (car/bike/electric bike) purchase offers fetched from official BD distributor sites; oldPrice/newPrice/validFrom/validTo=null means the page did not state it. Most BD vehicle campaigns are announced on Facebook only, so counts may be low. Proton is now Rancon Cars (PHP moved to Perodua).",
+  "siteReport": {
+    "Yamaha Bangladesh (ACI Motors Ltd)": {
+      "brand": "Yamaha",
+      "type": "Bike",
+      "base": "https://www.yamahabd.com/",
+      "robots": {
+        "yamahabd.com": "robots.txt unreadable (RemoteDisconnected)",
+        "acimotors-bd.com": "rules read"
+      },
+      "fetch_errors": [
+        "https://www.yamahabd.com/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "detail_pages_found": 1,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://www.yamahabd.com/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Bangladesh Honda Private Limited": {
+      "brand": "Honda",
+      "type": "Bike",
+      "base": "https://www.bdhonda.com/",
+      "robots": {
+        "bdhonda.com": "rules read"
+      },
+      "detail_pages_found": 1,
+      "offers_extracted": 0,
+      "status": "no current stated purchase offers found in fetched official pages (campaigns may be Facebook-only)"
+    },
+    "Bajaj Bangladesh (Uttara Motors Ltd)": {
+      "brand": "Bajaj",
+      "type": "Bike",
+      "base": "https://www.uttaramotorsltd.com/",
+      "robots": {
+        "uttaramotorsltd.com": "rules read",
+        "bajajauto.com": "rules read"
+      },
+      "detail_pages_found": 2,
+      "offers_extracted": 0,
+      "status": "no current stated purchase offers found in fetched official pages (campaigns may be Facebook-only)"
+    },
+    "TVS Auto Bangladesh Ltd": {
+      "brand": "TVS",
+      "type": "Bike",
+      "base": "https://tvsabl.com/",
+      "robots": {
+        "tvsabl.com": "robots.txt unreadable (RemoteDisconnected)",
+        "bangladesh.tvsmotor.com": "rules read"
+      },
+      "fetch_errors": [
+        "https://tvsabl.com/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://tvsabl.com/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Hero Bangladesh (Niloy Motors Ltd)": {
+      "brand": "Hero",
+      "type": "Bike",
+      "base": "https://niloyhero.com/",
+      "robots": {
+        "niloyhero.com": "robots.txt unreadable (RemoteDisconnected)"
+      },
+      "fetch_errors": [
+        "https://niloyhero.com/: RemoteDisconnected Remote end closed connection without response",
+        "https://niloyhero.com/zeropercent: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "detail_pages_found": 1,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://niloyhero.com/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Runner Automobiles PLC": {
+      "brand": "Runner",
+      "type": "Bike",
+      "base": "https://www.runnerautomobiles.com/",
+      "robots": {
+        "runnerautomobiles.com": "no rules found"
+      },
+      "fetch_errors": [
+        "https://www.runnerautomobiles.com/: little/no text in fetched HTML (JS-rendered?)"
+      ],
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://www.runnerautomobiles.com/: little/no text in fetched HTML (JS-rendered?)"
+    },
+    "Walton Plaza (Takyon E-Bike)": {
+      "brand": "Walton Takyon",
+      "type": "Electric Bike",
+      "base": "https://www.waltonplaza.com.bd/",
+      "robots": {
+        "waltonplaza.com.bd": "rules read"
+      },
+      "fetch_errors": [
+        "https://www.waltonplaza.com.bd/global-product/list/e-bike?uid=C-JYG8YM&type=category: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://www.waltonplaza.com.bd/global-product/list/e-bike?uid=C-JYG8YM&type=category: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Yadea Bangladesh (Runner Automobiles)": {
+      "brand": "Yadea",
+      "type": "Electric Bike",
+      "base": "https://yadearunner.com/",
+      "robots": {
+        "yadearunner.com": "rules read"
+      },
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "no current stated purchase offers found in fetched official pages (campaigns may be Facebook-only)"
+    },
+    "Suzuki Bangladesh (Rancon Motorbikes Ltd)": {
+      "brand": "Suzuki",
+      "type": "Bike",
+      "base": "https://suzuki.com.bd/",
+      "robots": {
+        "suzuki.com.bd": "rules read"
+      },
+      "fetch_errors": [
+        "https://suzuki.com.bd/: HTTPError HTTP Error 500: Internal Server Error"
+      ],
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://suzuki.com.bd/: HTTPError HTTP Error 500: Internal Server Error"
+    },
+    "Toyota Bangladesh (Navana Limited)": {
+      "brand": "Toyota",
+      "type": "Car",
+      "base": "https://navanalimited.com/",
+      "robots": {
+        "navanalimited.com": "robots.txt unreadable (RemoteDisconnected)"
+      },
+      "fetch_errors": [
+        "https://navanalimited.com/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://navanalimited.com/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Mitsubishi Motors Bangladesh (Rangs Ltd)": {
+      "brand": "Mitsubishi",
+      "type": "Car",
+      "base": "https://mitsubishi-bd.com/",
+      "robots": {
+        "mitsubishi-bd.com": "rules read"
+      },
+      "detail_pages_found": 2,
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Proton Bangladesh (Rancon Cars Ltd)": {
+      "brand": "Proton",
+      "type": "Car",
+      "base": "https://www.proton-bangladesh.com/",
+      "robots": {
+        "proton-bangladesh.com": "robots.txt unreadable (RemoteDisconnected)"
+      },
+      "fetch_errors": [
+        "https://www.proton-bangladesh.com/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://www.proton-bangladesh.com/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Perodua Bangladesh (PHP Motors Ltd)": {
+      "brand": "Perodua",
+      "type": "Car",
+      "base": "https://www.phpautomobiles.com/",
+      "robots": {
+        "phpautomobiles.com": "rules read"
+      },
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "no current stated purchase offers found in fetched official pages (campaigns may be Facebook-only)"
+    },
+    "Kia Bangladesh (Meghna Automobiles Ltd)": {
+      "brand": "Kia",
+      "type": "Car",
+      "base": "https://www.kiabangladesh.com/",
+      "robots": {
+        "kiabangladesh.com": "robots.txt unreadable (HTTPError)"
+      },
+      "fetch_errors": [
+        "https://www.kiabangladesh.com/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://www.kiabangladesh.com/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Hyundai Bangladesh (Fair Technology Ltd)": {
+      "brand": "Hyundai",
+      "type": "Car",
+      "base": "https://hyundai-bd.com/",
+      "robots": {
+        "hyundai-bd.com": "rules read"
+      },
+      "detail_pages_found": 9,
+      "offers_extracted": 0,
+      "status": "no current stated purchase offers found in fetched official pages (campaigns may be Facebook-only)"
+    },
+    "MG Bangladesh (Rancon British Motors Ltd)": {
+      "brand": "MG",
+      "type": "Car",
+      "base": "https://mgmotor.com.bd/",
+      "robots": {
+        "mgmotor.com.bd": "robots.txt unreadable (RemoteDisconnected)"
+      },
+      "fetch_errors": [
+        "https://mgmotor.com.bd/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "detail_pages_found": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://mgmotor.com.bd/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Chery Bangladesh (Asian Motorspex Ltd)": {
+      "brand": "Chery",
+      "type": "Car",
+      "base": "https://www.cherybd.com/",
+      "robots": {
+        "cherybd.com": "rules read"
+      },
+      "detail_pages_found": 1,
+      "offers_extracted": 0,
+      "status": "no current stated purchase offers found in fetched official pages (campaigns may be Facebook-only)"
+    }
+  },
+  "offers": [
+    {
+      "id": "vehicle-mitsubishi-xpander-refer-reward-campaign-up-to-bdt-1-00-000-cashback-40a1b6",
+      "segment": "vehicle",
+      "type": "Car",
+      "brand": "Mitsubishi",
+      "provider": "Mitsubishi Motors Bangladesh (Rangs Ltd)",
+      "title": "Xpander Refer & Reward Campaign — up to BDT 1,00,000 cashback",
+      "description": "Eligible customers can stand a chance to win up to BDT 1,00,000 cashback through the campaign Scratch Card.",
+      "detail": "Eligible customers can stand a chance to win up to BDT 1,00,000 cashback through the campaign Scratch Card.",
+      "discountText": "up to BDT 1,00,000 cashback",
+      "discountPercent": null,
+      "oldPrice": null,
+      "newPrice": null,
+      "price": null,
+      "validFrom": null,
+      "validTo": null,
+      "url": "https://mitsubishi-bd.com/xpander-refer-campaign/",
+      "sourceUrl": "https://mitsubishi-bd.com/xpander-refer-campaign/",
+      "imageUrl": "https://mitsubishi-bd.com/wp-content/uploads/2026/09/xpander-refereral-campagin.jpeg",
+      "source": "Mitsubishi Motors Bangladesh (Rangs Ltd)",
+      "logoDomain": "mitsubishi-bd.com",
+      "lastChecked": "2026-12-28 21:07 (Asia/Dhaka)",
+      "isReal": true
+    }
+  ]
+}
