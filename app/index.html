@@ -160,24 +160,52 @@
   .sample-banner{background:linear-gradient(90deg,#fff7e0,#ffedb5,#fff7e0);color:var(--amber-ink)}
   #backTop{position:fixed;right:16px;bottom:18px;z-index:45;width:48px;height:48px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--green-mid),var(--green-dark));color:#fff;font-size:1.25rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow-lg);display:none}
   @media(max-width:560px){.logo{font-size:1.8rem}.offer-grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:11px}h2{font-size:1.3rem}}
+
+  /* --- Segment pages / short homepage --- */
+  [hidden]{display:none!important}
+  .logo a{color:#fff;text-decoration:none}
+  .hero-badge{text-decoration:none}
+  .topnav a.active{background:var(--green);color:#fff}
+  .segment-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .segment-tile{position:relative;display:block;overflow:hidden;text-decoration:none;color:#fff;border-radius:20px;padding:22px;min-height:150px;box-shadow:var(--shadow-lg);transition:transform .18s,box-shadow .18s}
+  .segment-tile:hover{transform:translateY(-4px)}
+  .segment-tile .seg-icon{font-size:2.35rem;line-height:1}
+  .segment-tile .seg-title{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-size:1.42rem;font-weight:800;margin-top:10px}
+  .segment-tile .seg-sub{opacity:.92;font-size:.92rem;margin-top:2px;max-width:88%}
+  .segment-tile .seg-count{display:inline-block;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 12px;font-weight:800;margin-top:12px}
+  .segment-tile .seg-arrow{position:absolute;right:18px;bottom:14px;font-size:1.5rem;font-weight:800}
+  .seg-fashion{background:linear-gradient(135deg,#00875f,#003d2b)}
+  .seg-card{background:linear-gradient(135deg,#1d4ed8,#172554)}
+  .seg-gadget{background:linear-gradient(135deg,#7c3aed,#3b0764)}
+  .seg-restaurant{background:linear-gradient(135deg,#ea580c,#7c2d12)}
+  .seg-resort{background:linear-gradient(135deg,#0891b2,#164e63)}
+  .seg-transport{background:linear-gradient(135deg,#be185d,#500724)}
+  .seg-jewellery{background:linear-gradient(135deg,#b45309,#451a03)}
+  .back-home{display:inline-flex;align-items:center;gap:6px;margin-top:22px;background:var(--card);border:2px solid var(--line);color:var(--green-dark);text-decoration:none;font-weight:800;border-radius:999px;padding:9px 18px;box-shadow:var(--shadow)}
+  .back-home:hover{border-color:var(--green);background:var(--chip)}
+  .view>section:first-of-type{margin-top:18px}
+  .see-all-link{display:inline-block;margin-top:14px;font-weight:800;text-decoration:none}
+  @media(max-width:820px){.segment-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.segment-grid{grid-template-columns:1fr 1fr;gap:10px}.segment-tile{padding:16px;min-height:138px}.segment-tile .seg-title{font-size:1.12rem}.segment-tile .seg-sub{display:none}.segment-tile .seg-icon{font-size:1.9rem}}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <div class="logo">OfferKhuji<span class="dot">.</span>BD</div>
+    <div class="logo"><a href="#/" aria-label="OfferKhuji BD home">OfferKhuji<span class="dot">.</span>BD</a></div>
     <div class="tagline">বাংলাদেশের সব discount offer এক জায়গায় — brand shop, Facebook page, Daraz/Cartup সবখান থেকে।</div>
     <div class="search-box" style="margin-top:16px;max-width:640px"><input type="search" id="heroSearch" placeholder="কী খুঁজছেন? jeans, buffet, Cox's Bazar hotel…" aria-label="Search offers"></div>
-    <div class="hero-badges"><span class="hero-badge">👕 Fashion</span><span class="hero-badge">💳 Card &amp; MFS</span><span class="hero-badge">🍽️ Restaurant</span><span class="hero-badge">🏨 Resort &amp; Hotel</span><span class="hero-badge">✈️ Transport</span><span class="hero-badge">প্রতি ৬ ঘণ্টায় update</span></div>
+    <div class="hero-badges"><a class="hero-badge" href="#/fashion">👕 Fashion</a><a class="hero-badge" href="#/card">💳 Card &amp; MFS</a><a class="hero-badge" href="#/gadget">📱 Gadget</a><a class="hero-badge" href="#/restaurant">🍽️ Restaurant</a><a class="hero-badge" href="#/resort">🏨 Resort &amp; Hotel</a><a class="hero-badge" href="#/transport">✈️ Transport</a><span class="hero-badge">প্রতি ৬ ঘণ্টায় update</span></div>
   </div>
 </header>
-<nav class="topnav"><div class="wrap">
-  <a href="#brands">👕 Fashion Brand</a><a href="#categories">Category</a><a href="#search">🔎 Search</a><a href="#gadgetOffers">📱 Gadget</a><a href="#cardOffers">💳 Card &amp; MFS</a><a href="#restaurantOffers">🍽️ Restaurant</a><a href="#resortOffers">🏨 Resort &amp; Hotel</a><a href="#transportOffers">✈️ Transport</a><a href="#offers">সব Offer</a>
+<nav class="topnav" aria-label="Offer segments"><div class="wrap">
+  <a href="#/" data-route="home">🏠 হোম</a><a href="#/fashion" data-route="fashion">👕 Fashion</a><a href="#/card" data-route="card">💳 Card &amp; MFS</a><a href="#/gadget" data-route="gadget">📱 Gadget</a><a href="#/restaurant" data-route="restaurant">🍽️ Restaurant</a><a href="#/resort" data-route="resort">🏨 Resort &amp; Hotel</a><a href="#/transport" data-route="transport">✈️ Transport</a><a href="#/jewellery" data-route="jewellery">💎 Jewellery</a>
 </div></nav>
 <div class="sample-banner" id="sampleBanner">প্রতিদিন update হওয়া আসল discount offer — পছন্দের offer-এ click করলেই সরাসরি shop-এর page-এ যাবেন।</div>
 
 <main class="wrap">
+<div class="view" id="view-home" data-view="home">
 
   <section id="bestToday">
     <h2>🔥 আজকের সেরা Offer</h2>
@@ -195,6 +223,57 @@
     <p class="sub">মেয়াদ শেষের পথে — দেরি করলে miss!</p>
     <div class="offer-grid" id="endingGrid"></div>
   </section>
+
+  <section id="segments">
+    <h2>🎯 কোন offer খুঁজছেন?</h2>
+    <p class="sub">পছন্দের segment-এ click করুন — ভিতরে সব offer আর filter পাবেন।</p>
+    <div class="segment-grid">
+      <a class="segment-tile seg-fashion" href="#/fashion"><div class="seg-icon">👕</div><div class="seg-title">Fashion</div><div class="seg-sub">Brand clothing, shoes ও watch offer</div><span class="seg-count" id="count-fashion">196টা offer</span><span class="seg-arrow">→</span></a>
+      <a class="segment-tile seg-card" href="#/card"><div class="seg-icon">💳</div><div class="seg-title">Card &amp; MFS</div><div class="seg-sub">সব ব্যাংকের card ও mobile banking offer</div><span class="seg-count" id="count-card">159টা offer</span><span class="seg-arrow">→</span></a>
+      <a class="segment-tile seg-gadget" href="#/gadget"><div class="seg-icon">📱</div><div class="seg-title">Gadget</div><div class="seg-sub">Phone, audio, power bank ও accessories</div><span class="seg-count" id="count-gadget">48টা offer</span><span class="seg-arrow">→</span></a>
+      <a class="segment-tile seg-restaurant" href="#/restaurant"><div class="seg-icon">🍽️</div><div class="seg-title">Restaurant</div><div class="seg-sub">BOGO, platter, buffet ও food discount</div><span class="seg-count" id="count-restaurant">17টা offer</span><span class="seg-arrow">→</span></a>
+      <a class="segment-tile seg-resort" href="#/resort"><div class="seg-icon">🏨</div><div class="seg-title">Resort &amp; Hotel</div><div class="seg-sub">Stay, package ও hotel dining offer</div><span class="seg-count" id="count-resort">37টা offer</span><span class="seg-arrow">→</span></a>
+      <a class="segment-tile seg-transport" href="#/transport"><div class="seg-icon">✈️</div><div class="seg-title">Transport</div><div class="seg-sub">Plane, ship ও travel ticket offer</div><span class="seg-count" id="count-transport">19টা offer</span><span class="seg-arrow">→</span></a>
+      <a class="segment-tile seg-jewellery" href="#/jewellery"><div class="seg-icon">💎</div><div class="seg-title">Jewellery</div><div class="seg-sub">সোনা ও diamond jewellery offer</div><span class="seg-count">শীঘ্রই আসছে</span><span class="seg-arrow">→</span></a>
+    </div>
+  </section>
+
+  <section id="homeBrands">
+    <h2>Search by Brand — জনপ্রিয় ব্র্যান্ড</h2>
+    <p class="sub">Brand-এ click করলেই Fashion page-এ সেই brand-এর offer দেখাবে।</p>
+    <div class="brand-grid" id="homeBrandGrid"></div>
+    <a class="see-all-link" href="#/fashion">সব brand ও fashion offer দেখুন →</a>
+  </section>
+
+  <section id="homeCategories">
+    <h2>Shop by Category — ক্যাটাগরি</h2>
+    <p class="sub">Jeans, panjabi, saree, shoes, watch — বেছে নিন।</p>
+    <div class="chip-row" id="homeCategoryChips"></div>
+  </section>
+  <!-- Submit offer -->
+  <section id="submit">
+    <h2>Shop Owner? Offer জমা দিন</h2>
+    <p class="sub">আপনার shop/page-এর offer এখানে দেখাতে চাইলে জমা দিন — যাচাইয়ের পর প্রকাশ হবে।</p>
+    <form class="form-card" id="submitForm">
+      <div class="form-grid">
+        <div class="field"><label for="subShop">Shop-এর নাম</label><input id="subShop" required></div>
+        <div class="field"><label for="subCity">শহর</label><select id="subCity"></select></div>
+        <div class="field"><label for="subCategory">Category</label><select id="subCategory"></select></div>
+        <div class="field"><label for="subProduct">Product / Offer-এর নাম</label><input id="subProduct" required></div>
+        <div class="field"><label for="subOld">আগের দাম (৳)</label><input id="subOld" type="number" min="1" required></div>
+        <div class="field"><label for="subNew">Discount দাম (৳)</label><input id="subNew" type="number" min="1" required></div>
+        <div class="field"><label for="subExpiry">মেয়াদ শেষ</label><input id="subExpiry" type="date" required></div>
+        <div class="field"><label for="subLink">Website / Facebook page link</label><input id="subLink" type="url" placeholder="https://…"></div>
+      </div>
+      <button class="submit-btn" type="submit">Offer জমা দিন</button>
+      <div class="success-msg" id="submitSuccess"></div>
+    </form>
+  </section>
+
+</div>
+
+<div class="view" id="view-fashion" data-view="fashion" hidden>
+  <a class="back-home" href="#/">← হোমে ফিরুন</a>
 
   <!-- 1. Search by Brand -->
   <section id="brands">
@@ -220,59 +299,6 @@
   </section>
 
 
-  <!-- Gadget -->
-  <section id="gadgetOffers">
-    <h2>📱 Gadget Offers — গ্যাজেট অফার</h2>
-    <p class="sub">Mobile phone, headphone, power bank, accessories — যাচাই করা discount, click করলেই shop-এর page-এ।</p>
-    <div class="chip-row" id="gadgetCatChips"></div>
-    <p class="result-count" id="gadgetResultCount"></p>
-    <div class="offer-grid" id="gadgetGrid"></div>
-    <div class="empty" id="gadgetEmpty" style="display:none">এই category-তে এখন কোনো offer নেই।</div>
-  </section>
-
-  <!-- Card & MFS -->
-  <section id="cardOffers">
-    <h2>💳 Card &amp; MFS Offers — কার্ড ও মোবাইল ব্যাংকিং অফার</h2>
-    <p class="sub">ব্যাংক credit/debit card আর bKash, Nagad, Upay, Rocket-এর BOGO, cashback, discount offer — ব্যাংক অনুযায়ী সাজানো, click করলেই official page-এ।</p>
-    <div class="chip-row" id="cardProviderChips"></div>
-    <div class="chip-row" id="cardTypeChips" style="margin-top:8px"></div>
-    <p class="result-count" id="cardResultCount"></p>
-    <div id="cardOfferGrid"></div>
-    <div class="empty" id="cardEmptyState" style="display:none">এই filter-এ কোনো card/MFS offer নেই।</div>
-  </section>
-
-  <!-- Restaurant -->
-  <section id="restaurantOffers">
-    <h2>🍽️ Restaurant Offers — রেস্টুরেন্ট অফার</h2>
-    <p class="sub">Discount, BOGO, platter, buffet — শহর অনুযায়ী খুঁজুন, click করলেই official page-এ।</p>
-    <div class="chip-row" id="restCityChips"></div>
-    <div class="chip-row" id="restTypeChips" style="margin-top:8px"></div>
-    <p class="result-count" id="restResultCount"></p>
-    <div class="offer-grid" id="restOfferGrid"></div>
-    <div class="empty" id="restEmptyState" style="display:none">এই filter-এ কোনো restaurant offer নেই।</div>
-  </section>
-
-  <!-- Resort & Hotel -->
-  <section id="resortOffers">
-    <h2>🏨 Resort &amp; Hotel Offers — রিসোর্ট ও হোটেল অফার</h2>
-    <p class="sub">Stay, package আর hotel dining offer — tourist spot অনুযায়ী খুঁজুন।</p>
-    <div class="chip-row" id="resortPlaceChips"></div>
-    <div class="chip-row" id="resortTypeChips" style="margin-top:8px"></div>
-    <p class="result-count" id="resortResultCount"></p>
-    <div class="offer-grid" id="resortOfferGrid"></div>
-    <div class="empty" id="resortEmptyState" style="display:none">এই filter-এ কোনো resort/hotel offer নেই।</div>
-  </section>
-
-  <!-- Transport -->
-  <section id="transportOffers">
-    <h2>✈️ Transport Offers — টিকিট ও যাতায়াত অফার</h2>
-    <p class="sub">Plane, bus, train, ship ticket-এর offer — click করলেই official page-এ।</p>
-    <div class="chip-row" id="transTypeChips"></div>
-    <p class="result-count" id="transResultCount"></p>
-    <div class="offer-grid" id="transOfferGrid"></div>
-    <div class="empty" id="transEmptyState" style="display:none">এই filter-এ কোনো transport offer নেই।</div>
-  </section>
-
   <!-- All fashion offers -->
   <section id="offers">
     <h2>👕 সব Offer — All Discounts</h2>
@@ -291,6 +317,83 @@
     <div class="empty" id="emptyState" style="display:none">কোনো offer পাওয়া যায়নি — filter বদলে দেখুন।</div>
   </section>
 
+</div>
+
+<div class="view" id="view-gadget" data-view="gadget" hidden>
+  <a class="back-home" href="#/">← হোমে ফিরুন</a>
+  <!-- Gadget -->
+  <section id="gadgetOffers">
+    <h2>📱 Gadget Offers — গ্যাজেট অফার</h2>
+    <p class="sub">Mobile phone, headphone, power bank, accessories — যাচাই করা discount, click করলেই shop-এর page-এ।</p>
+    <div class="chip-row" id="gadgetCatChips"></div>
+    <p class="result-count" id="gadgetResultCount"></p>
+    <div class="offer-grid" id="gadgetGrid"></div>
+    <div class="empty" id="gadgetEmpty" style="display:none">এই category-তে এখন কোনো offer নেই।</div>
+  </section>
+
+</div>
+
+<div class="view" id="view-card" data-view="card" hidden>
+  <a class="back-home" href="#/">← হোমে ফিরুন</a>
+  <!-- Card & MFS -->
+  <section id="cardOffers">
+    <h2>💳 Card &amp; MFS Offers — কার্ড ও মোবাইল ব্যাংকিং অফার</h2>
+    <p class="sub">ব্যাংক credit/debit card আর bKash, Nagad, Upay, Rocket-এর BOGO, cashback, discount offer — ব্যাংক অনুযায়ী সাজানো, click করলেই official page-এ।</p>
+    <div class="chip-row" id="cardProviderChips"></div>
+    <div class="chip-row" id="cardTypeChips" style="margin-top:8px"></div>
+    <p class="result-count" id="cardResultCount"></p>
+    <div id="cardOfferGrid"></div>
+    <div class="empty" id="cardEmptyState" style="display:none">এই filter-এ কোনো card/MFS offer নেই।</div>
+  </section>
+
+</div>
+
+<div class="view" id="view-restaurant" data-view="restaurant" hidden>
+  <a class="back-home" href="#/">← হোমে ফিরুন</a>
+  <!-- Restaurant -->
+  <section id="restaurantOffers">
+    <h2>🍽️ Restaurant Offers — রেস্টুরেন্ট অফার</h2>
+    <p class="sub">Discount, BOGO, platter, buffet — শহর অনুযায়ী খুঁজুন, click করলেই official page-এ।</p>
+    <div class="chip-row" id="restCityChips"></div>
+    <div class="chip-row" id="restTypeChips" style="margin-top:8px"></div>
+    <p class="result-count" id="restResultCount"></p>
+    <div class="offer-grid" id="restOfferGrid"></div>
+    <div class="empty" id="restEmptyState" style="display:none">এই filter-এ কোনো restaurant offer নেই।</div>
+  </section>
+
+</div>
+
+<div class="view" id="view-resort" data-view="resort" hidden>
+  <a class="back-home" href="#/">← হোমে ফিরুন</a>
+  <!-- Resort & Hotel -->
+  <section id="resortOffers">
+    <h2>🏨 Resort &amp; Hotel Offers — রিসোর্ট ও হোটেল অফার</h2>
+    <p class="sub">Stay, package আর hotel dining offer — tourist spot অনুযায়ী খুঁজুন।</p>
+    <div class="chip-row" id="resortPlaceChips"></div>
+    <div class="chip-row" id="resortTypeChips" style="margin-top:8px"></div>
+    <p class="result-count" id="resortResultCount"></p>
+    <div class="offer-grid" id="resortOfferGrid"></div>
+    <div class="empty" id="resortEmptyState" style="display:none">এই filter-এ কোনো resort/hotel offer নেই।</div>
+  </section>
+
+</div>
+
+<div class="view" id="view-transport" data-view="transport" hidden>
+  <a class="back-home" href="#/">← হোমে ফিরুন</a>
+  <!-- Transport -->
+  <section id="transportOffers">
+    <h2>✈️ Transport Offers — টিকিট ও যাতায়াত অফার</h2>
+    <p class="sub">Plane, bus, train, ship ticket-এর offer — click করলেই official page-এ।</p>
+    <div class="chip-row" id="transTypeChips"></div>
+    <p class="result-count" id="transResultCount"></p>
+    <div class="offer-grid" id="transOfferGrid"></div>
+    <div class="empty" id="transEmptyState" style="display:none">এই filter-এ কোনো transport offer নেই।</div>
+  </section>
+
+</div>
+
+<div class="view" id="view-jewellery" data-view="jewellery" hidden>
+  <a class="back-home" href="#/">← হোমে ফিরুন</a>
   <!-- Jewellery coming soon + alert -->
   <section id="comingSoon">
     <h2>আসছে শীঘ্রই</h2>
@@ -305,25 +408,7 @@
     </form>
   </section>
 
-  <!-- Submit offer -->
-  <section id="submit">
-    <h2>Shop Owner? Offer জমা দিন</h2>
-    <p class="sub">আপনার shop/page-এর offer এখানে দেখাতে চাইলে জমা দিন — যাচাইয়ের পর প্রকাশ হবে।</p>
-    <form class="form-card" id="submitForm">
-      <div class="form-grid">
-        <div class="field"><label for="subShop">Shop-এর নাম</label><input id="subShop" required></div>
-        <div class="field"><label for="subCity">শহর</label><select id="subCity"></select></div>
-        <div class="field"><label for="subCategory">Category</label><select id="subCategory"></select></div>
-        <div class="field"><label for="subProduct">Product / Offer-এর নাম</label><input id="subProduct" required></div>
-        <div class="field"><label for="subOld">আগের দাম (৳)</label><input id="subOld" type="number" min="1" required></div>
-        <div class="field"><label for="subNew">Discount দাম (৳)</label><input id="subNew" type="number" min="1" required></div>
-        <div class="field"><label for="subExpiry">মেয়াদ শেষ</label><input id="subExpiry" type="date" required></div>
-        <div class="field"><label for="subLink">Website / Facebook page link</label><input id="subLink" type="url" placeholder="https://…"></div>
-      </div>
-      <button class="submit-btn" type="submit">Offer জমা দিন</button>
-      <div class="success-msg" id="submitSuccess"></div>
-    </form>
-  </section>
+</div>
 
   <!-- ADSENSE_SLOT: AdSense approve হলে এখানে ad code বসবে (family-safe, কোনো adult content নয়) -->
   <footer>
@@ -4564,6 +4649,87 @@ function thumbColor(o){
   return BRAND_COLORS[sum % BRAND_COLORS.length];
 }
 
+
+/* ---------- Segment page routing (SPA hash routes) ---------- */
+var ROUTES = { "": "home", "/": "home", "/fashion": "fashion", "/card": "card",
+  "/gadget": "gadget", "/restaurant": "restaurant", "/resort": "resort",
+  "/transport": "transport", "/jewellery": "jewellery" };
+var LEGACY_ROUTES = { "#brands":"fashion", "#categories":"fashion", "#search":"fashion",
+  "#offers":"fashion", "#gadgetOffers":"gadget", "#cardOffers":"card",
+  "#restaurantOffers":"restaurant", "#resortOffers":"resort",
+  "#transportOffers":"transport", "#bestToday":"home", "#endingSoon":"home",
+  "#comingSoon":"jewellery", "#submit":"home" };
+var currentRoute = "home";
+function routeFromHash(){
+  var h = window.location.hash || "";
+  if (ROUTES.hasOwnProperty(h.replace(/^#/, ""))) return ROUTES[h.replace(/^#/, "")];
+  if (LEGACY_ROUTES[h]) return LEGACY_ROUTES[h];
+  return "home";
+}
+function applyRoute(){
+  var route = routeFromHash();
+  var changed = route !== currentRoute;
+  currentRoute = route;
+  Array.prototype.forEach.call(document.querySelectorAll(".view[data-view]"), function(view){
+    view.hidden = view.getAttribute("data-view") !== route;
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".topnav a[data-route]"), function(a){
+    var active = a.getAttribute("data-route") === route;
+    a.classList.toggle("active", active);
+    if (active) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+  if (changed){ try { window.scrollTo(0, 0); } catch(e){} }
+}
+function goToRoute(route){
+  var target = route === "home" ? "#/" : "#/" + route;
+  if (window.location.hash === target) applyRoute();
+  else window.location.hash = target;
+}
+window.addEventListener("hashchange", applyRoute);
+function updateSegmentCounts(){
+  function set(id, n){ var el = document.getElementById(id); if (el) el.textContent = bnNum(n) + "টা offer"; }
+  set("count-fashion", OFFERS.length);
+  if (typeof CARD_OFFERS !== "undefined") set("count-card", CARD_OFFERS.length);
+  if (typeof GADGET_OFFERS !== "undefined") set("count-gadget", GADGET_OFFERS.length);
+  if (typeof RESTAURANT_OFFERS !== "undefined") set("count-restaurant", RESTAURANT_OFFERS.length);
+  if (typeof RESORT_OFFERS !== "undefined") set("count-resort", RESORT_OFFERS.length);
+  if (typeof TRANSPORT_OFFERS !== "undefined") set("count-transport", TRANSPORT_OFFERS.length);
+}
+function renderHomePreview(){
+  var grid = document.getElementById("homeBrandGrid");
+  if (grid){
+    var brands = BRANDS.filter(function(b){ return OFFERS.some(function(o){ return o.brand === b; }); }).slice(0, 14);
+    grid.innerHTML = brands.map(function(b){ var i = BRANDS.indexOf(b);
+      var count = OFFERS.filter(function(o){ return o.brand === b; }).length;
+      var info = BRAND_INFO[b];
+      var avatar = '<div class="brand-avatar" style="background:' + BRAND_COLORS[i % BRAND_COLORS.length] +
+        (info ? ';display:none' : '') + '">' + esc(b.charAt(0)) + "</div>";
+      var logo = info ? '<img class="brand-logo" alt="' + esc(b) + ' logo" loading="lazy" ' +
+        'src="https://www.google.com/s2/favicons?domain=' + esc(info.domain) + '&sz=128" ' +
+        'onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'">' : "";
+      return '<div class="brand-tile" data-home-brand="' + esc(b) + '" role="button" tabindex="0" aria-label="' +
+        esc(b) + ' offer দেখুন">' + logo + avatar + '<div class="brand-name">' + esc(b) + "</div>" +
+        '<div class="brand-count">' + count + " offer</div></div>";
+    }).join("");
+    Array.prototype.forEach.call(grid.querySelectorAll("[data-home-brand]"), function(tile){
+      function open(){ state.brand = tile.getAttribute("data-home-brand"); state.category = ""; state.search = ""; state.collection = ""; document.getElementById("heroSearch").value = ""; document.getElementById("searchInput").value = ""; renderAll(); goToRoute("fashion"); }
+      tile.addEventListener("click", open);
+      tile.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " "){ e.preventDefault(); open(); } });
+    });
+  }
+  var row = document.getElementById("homeCategoryChips");
+  if (row){
+    row.innerHTML = CATEGORIES.map(function(c){
+      return '<button type="button" class="chip" data-home-cat="' + esc(c) + '">' + esc(c) + "</button>";
+    }).join("");
+    Array.prototype.forEach.call(row.querySelectorAll("[data-home-cat]"), function(chip){
+      chip.addEventListener("click", function(){
+        state.category = chip.getAttribute("data-home-cat"); state.brand = ""; state.search = ""; state.collection = ""; document.getElementById("heroSearch").value = ""; document.getElementById("searchInput").value = ""; renderAll(); goToRoute("fashion");
+      });
+    });
+  }
+}
+
 /* ---------- Brand tiles ---------- */
 function renderBrands(){
   var grid = document.getElementById("brandGrid");
@@ -4736,10 +4902,10 @@ fillSelect("subCategory", CATEGORIES, false);
 
 document.getElementById("citySelect").addEventListener("change", function(){ state.city = this.value; renderOffers(); });
 document.getElementById("sortSelect").addEventListener("change", function(){ state.sort = this.value; renderOffers(); });
-document.getElementById("searchInput").addEventListener("input", function(){ state.search = this.value; renderOffers(); });
+document.getElementById("searchInput").addEventListener("input", function(){ state.search = this.value; document.getElementById("heroSearch").value = this.value; renderOffers(); });
 document.getElementById("clearFilters").addEventListener("click", function(){
   state = { brand:"", category:"", search:"", city:"All", sort:"discount", collection:"" };
-  document.getElementById("searchInput").value = "";
+  document.getElementById("searchInput").value = ""; document.getElementById("heroSearch").value = ""; Array.prototype.forEach.call(document.querySelectorAll("[data-collection]"), function(b){ b.classList.remove("active"); });
   document.getElementById("citySelect").value = "All";
   document.getElementById("sortSelect").value = "discount";
   renderAll();
@@ -4778,6 +4944,7 @@ function cardValidity(o){
   return toTxt + " পর্যন্ত";
 }
 function renderCardOffers(){
+  updateSegmentCounts();
   var providers = [], types = [];
   CARD_OFFERS.forEach(function(o){
     if (providers.indexOf(o.provider) === -1) providers.push(o.provider);
@@ -4906,6 +5073,7 @@ function segPrice(o){
   return "";
 }
 function renderSegment(cfg){
+  updateSegmentCounts();
   var data = cfg.data(), state = cfg.state;
   function chips(elId, values, key, allLabel){
     var el = document.getElementById(elId); if (!el) return;
@@ -4986,7 +5154,7 @@ function loadLiveSegments(){
   loadLiveSegment(base+"transport_offers.json", function(v){TRANSPORT_OFFERS=v;}, TRANS_CFG);
 }
 
-function renderAll(){ renderBrands(); renderCategories(); renderOffers(); renderCardOffers(); renderSegments(); }
+function renderAll(){ renderBrands(); renderCategories(); renderOffers(); renderCardOffers(); renderSegments(); if (typeof renderStrips === "function") renderStrips(); renderHomePreview(); updateSegmentCounts(); }
 renderAll();
 
 /* ---------- Live offers ----------
@@ -5072,16 +5240,17 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-collection]"), fun
     state.collection = state.collection === btn.getAttribute("data-collection") ? "" : btn.getAttribute("data-collection");
     Array.prototype.forEach.call(document.querySelectorAll("[data-collection]"), function(b){ b.classList.toggle("active", b.getAttribute("data-collection")===state.collection); });
     renderOffers();
-    document.getElementById("offers").scrollIntoView({behavior:"smooth"});
+    goToRoute("fashion");
   });
 });
 document.getElementById("heroSearch").addEventListener("input", function(){
   state.search = this.value;
   document.getElementById("searchInput").value = this.value;
   renderOffers();
+  if (this.value.trim().length >= 2 && currentRoute !== "fashion") goToRoute("fashion");
 });
 document.getElementById("heroSearch").addEventListener("keydown", function(e){
-  if (e.key === "Enter") document.getElementById("offers").scrollIntoView({behavior:"smooth"});
+  if (e.key === "Enter") goToRoute("fashion");
 });
 renderStrips();
 
@@ -5089,6 +5258,7 @@ var GADGET_OFFERS = [{"shopName": "Star Tech", "brand": "iPhone", "category": "P
 
 var gadgetState = { cat:"" };
 function renderGadget(){
+  updateSegmentCounts();
   var cats = ["Phone","Audio","Power Bank","Accessories","Laptop","Other"].filter(function(c){
     return GADGET_OFFERS.some(function(o){ return o.category===c; }); });
   document.getElementById("gadgetCatChips").innerHTML =
@@ -5118,6 +5288,8 @@ if (window.fetch) fetch("https://raw.githubusercontent.com/aahmed0258/offerkhuji
   .then(function(r){ return r.ok ? r.json() : null; })
   .then(function(d){ if (d && Array.isArray(d.offers) && d.offers.length){ GADGET_OFFERS = d.offers; renderGadget(); } })
   .catch(function(){});
+applyRoute();
+updateSegmentCounts();
 </script>
 <button id="backTop" aria-label="উপরে যান">↑</button>
 </body>
