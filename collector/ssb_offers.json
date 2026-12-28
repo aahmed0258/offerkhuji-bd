@@ -1,0 +1,309 @@
+{
+  "generatedAt": "2026-12-28T22:06:48.908667+06:00",
+  "note": "Real SSB Leather offers fetched 2026-12-28 from official ssbleather.com listing pages; every kept offer has a visible sale price + struck-through old price matching the card's data-price/data-discount attributes, a product photo and a deep link. validTo is set only where the site's flash-sale countdown (data-offer-end) is a real future date; epoch (1970-01-01), blank or already-past countdown values are treated as no stated validity (validFrom/validTo=null), never invented. Capped at 12 extracted offers (project convention: 8-12/shop) from 106 verifiable candidates; 10 gift-voucher cards excluded. Bag category pages rendered 0 products server-side, so no bag offers are included.",
+  "siteReport": {
+    "SSB Leather": {
+      "segment": "fashion-leather",
+      "officialSite": "https://ssbleather.com/",
+      "listings": [
+        "https://ssbleather.com/",
+        "https://ssbleather.com/offered/product",
+        "https://ssbleather.com/shoes",
+        "https://ssbleather.com/wallet",
+        "https://ssbleather.com/belt",
+        "https://ssbleather.com/accessories-ivl0q",
+        "https://ssbleather.com/bags",
+        "https://ssbleather.com/bags/mens-bags/backpack",
+        "https://ssbleather.com/bags/womens-bags",
+        "https://ssbleather.com/bags/mens-bags/executive-bags",
+        "https://ssbleather.com/shop"
+      ],
+      "offers_extracted": 12,
+      "offers_found_total": 106,
+      "candidates_by_category": {
+        "Shoes": 90,
+        "Wallet": 9,
+        "Belt": 4,
+        "Accessories": 3,
+        "Bag": 0
+      },
+      "excluded": "10 SSB gift-voucher cards (face-value discount, not leather goods)",
+      "robots": "GET /robots.txt returned HTTP 404 (no robots.txt published = no crawl restrictions stated); fetched gently ~1 req/sec with honest UA, no bypass, no login",
+      "pages": [
+        {
+          "url": "https://ssbleather.com/",
+          "bytes": 1154152,
+          "cards": 70,
+          "unique_slugs": 53
+        },
+        {
+          "url": "https://ssbleather.com/offered/product",
+          "bytes": 1317790,
+          "cards": 90,
+          "unique_slugs": 90
+        },
+        {
+          "url": "https://ssbleather.com/shoes",
+          "bytes": 1040697,
+          "cards": 16,
+          "unique_slugs": 16
+        },
+        {
+          "url": "https://ssbleather.com/wallet",
+          "bytes": 464308,
+          "cards": 9,
+          "unique_slugs": 9
+        },
+        {
+          "url": "https://ssbleather.com/belt",
+          "bytes": 410996,
+          "cards": 4,
+          "unique_slugs": 4
+        },
+        {
+          "url": "https://ssbleather.com/accessories-ivl0q",
+          "bytes": 419562,
+          "cards": 3,
+          "unique_slugs": 3
+        },
+        {
+          "url": "https://ssbleather.com/bags",
+          "bytes": 398692,
+          "cards": 0,
+          "unique_slugs": 0
+        },
+        {
+          "url": "https://ssbleather.com/bags/mens-bags/backpack",
+          "bytes": 367931,
+          "cards": 0,
+          "unique_slugs": 0
+        },
+        {
+          "url": "https://ssbleather.com/bags/womens-bags",
+          "bytes": 374724,
+          "cards": 0,
+          "unique_slugs": 0
+        },
+        {
+          "url": "https://ssbleather.com/bags/mens-bags/executive-bags",
+          "bytes": 366637,
+          "cards": 0,
+          "unique_slugs": 0
+        },
+        {
+          "url": "https://ssbleather.com/shop",
+          "bytes": 1012676,
+          "cards": 0,
+          "unique_slugs": 0
+        }
+      ],
+      "status": "worked: 12 offers extracted from 106 verifiable old>new candidates; bags 0 (category pages show 'No products match your filters' in fetched HTML)"
+    }
+  },
+  "offers": [
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Shoes",
+      "title": "Leather Slide Sandal For Men SB-S1134",
+      "oldPrice": 2500,
+      "newPrice": 999,
+      "discountPercent": 60,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/leather-slide-sandal-for-men-sb-s1134",
+      "imageUrl": "https://ssbleather.com/media/productImages/wc-xwnHOfOTPAne.png",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Shoes",
+      "title": "Croco Embossed Design Comfort Half Shoes S1185",
+      "oldPrice": 3250,
+      "newPrice": 1490,
+      "discountPercent": 54,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/croco-embossed-design-comfort-half-shoes-s1185",
+      "imageUrl": "https://ssbleather.com/media/productImages/wc-d0ySDH8XJIkg.png",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Shoes",
+      "title": "Leather Loafer For Men SB-S1098",
+      "oldPrice": 2500,
+      "newPrice": 1250,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/leather-loafer-for-men-sb-s1098",
+      "imageUrl": "https://ssbleather.com/media/productImages/wc-qvFrLopqtGnf.jpg",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Wallet",
+      "title": "Agun Multifunctional Leather Long Wallet SB-W247",
+      "oldPrice": 1500,
+      "newPrice": 999,
+      "discountPercent": 33,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/agun-multifunctional-leather-long-wallet-sb-w247",
+      "imageUrl": "https://ssbleather.com/media/productImages/wc-zoWgPIhd9PMZ.png",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Belt",
+      "title": "Modern Plaited Leather Belt SB-FB138",
+      "oldPrice": 1499,
+      "newPrice": 999,
+      "discountPercent": 33,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/modern-plaited-leather-belt-sb-fb138",
+      "imageUrl": "https://ssbleather.com/media/productImages/wc-b7rse9zAcfrs.jpg",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Shoes",
+      "title": "Black Suede Leather Casual Shoes For Men's S1232",
+      "oldPrice": 2850,
+      "newPrice": 1990,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/black-suede-leather-casual-shoes-for-mens-s1232",
+      "imageUrl": "https://ssbleather.com/media/productImages/6Kpx01796126599-light-800x800.png",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Shoes",
+      "title": "Classic Black Leather Penny Formal Shoe For Men SB-S915",
+      "oldPrice": 2499,
+      "newPrice": 1899,
+      "discountPercent": 24,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/classic-black-leather-slip-on-shoes-for-men-sb-s915",
+      "imageUrl": "https://ssbleather.com/media/productImages/wc-XmEmhpQ5h3y6.jpg",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Wallet",
+      "title": "Cute Er Dibba Leather Short Wallet SB-W18",
+      "oldPrice": 899,
+      "newPrice": 699,
+      "discountPercent": 22,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/black-cute-er-dibba-short-leather-wallet-sb-w18",
+      "imageUrl": "https://ssbleather.com/media/productImages/wc-TWQDKEDWRnAf.jpg",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Shoes",
+      "title": "Men’s Brown Leather Chelsea Boots S1246",
+      "oldPrice": 3000,
+      "newPrice": 2450,
+      "discountPercent": 18,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/mens-brown-leather-chelsea-boots-s1246",
+      "imageUrl": "https://ssbleather.com/media/productImages/Zl6r71796558590-light-1000x1200.png",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Belt",
+      "title": "Men’s Classic Brown Leather Formal Belt B222",
+      "oldPrice": 1200,
+      "newPrice": 999,
+      "discountPercent": 17,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/mens-classic-brown-leather-formal-belt-b222",
+      "imageUrl": "https://ssbleather.com/media/productImages/aS4Gt1798124743-light-1000x1200.webp",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "Monfia",
+      "category": "Shoes",
+      "title": "Monfia Men’s Original Leather Sneaker MF26",
+      "oldPrice": 2650,
+      "newPrice": 2350,
+      "discountPercent": 11,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/monfia-mens-original-leather-sneaker-mf26",
+      "imageUrl": "https://ssbleather.com/media/productImages/wc-ubJI0Q9e3IGi.png",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "SSB Leather",
+      "brand": "SSB Leather",
+      "category": "Accessories",
+      "title": "Earbuds Leather Cover MF-ALC05",
+      "oldPrice": 499,
+      "newPrice": 450,
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "sourceType": "Website",
+      "sourceUrl": "https://ssbleather.com/product/earbuds-leather-cover-mf-alc05",
+      "imageUrl": "https://ssbleather.com/media/productImages/wc-jdeWzRx7REe0.png",
+      "conditions": "Flash sale — offer ends 2026-12-29 11:30 (site countdown). দাম ও মেয়াদ shop-এর page-এ যাচাই করুন।",
+      "lastChecked": "2026-12-28T22:06:38.262618+06:00",
+      "isReal": true
+    }
+  ]
+}

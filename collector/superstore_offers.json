@@ -1,0 +1,797 @@
+{
+ "generatedAt": "2026-12-28T22:15:58.212406+06:00",
+ "note": "Real superstore/grocery offers fetched from official shop websites; validFrom/validTo=null means the site did not state validity dates. Agora oldPrice = listed price + exact TK OFF badge. Category pages discovered from links on fetched pages; 403/bot-challenge shops skipped, never bypassed.",
+ "siteReport": {
+  "Wholesale Club": {
+   "status": "skipped/deferred: verified wholesaleclubltd.com; probed 2026-12-28 — /offer/all and /offer/price-cut-offer render no products/prices server-side (JS shell); deferred",
+   "offers_extracted": 0
+  },
+  "CSD": {
+   "status": "skipped/deferred: verified csdbangladesh.com; probed 2026-12-28 — super_shop page lists outlets/timings only, no product prices; deferred",
+   "offers_extracted": 0
+  },
+  "Shwapno": {
+   "listings": [
+    "https://www.shwapno.com/"
+   ],
+   "offers_extracted": 8,
+   "robots": "rules read",
+   "pages": [
+    {
+     "url": "https://www.shwapno.com/",
+     "finalUrl": "https://www.shwapno.com/",
+     "bytes": 2324364,
+     "offers_on_page": 26
+    },
+    {
+     "url": "https://www.shwapno.com/Hot-Deals",
+     "finalUrl": "https://www.shwapno.com/Hot-Deals",
+     "bytes": 973765,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://www.shwapno.com/fish",
+     "finalUrl": "https://www.shwapno.com/fish",
+     "bytes": 979555,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://www.shwapno.com/home-cleaning",
+     "finalUrl": "https://www.shwapno.com/home-cleaning",
+     "bytes": 993644,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://www.shwapno.com/personal-care",
+     "finalUrl": "https://www.shwapno.com/personal-care",
+     "bytes": 1008766,
+     "offers_on_page": 0
+    }
+   ],
+   "discovered": [
+    "offers: https://www.shwapno.com/Hot-Deals",
+    "meat: https://www.shwapno.com/fish",
+    "household: https://www.shwapno.com/home-cleaning",
+    "personal: https://www.shwapno.com/personal-care",
+    "grocery: https://www.shwapno.com/food"
+   ],
+   "offers_found_total": 26,
+   "status": "worked: 8 offers"
+  },
+  "Agora": {
+   "listings": [
+    "https://agorasuperstores.com/offerlist"
+   ],
+   "offers_extracted": 8,
+   "robots": "rules read",
+   "pages": [
+    {
+     "url": "https://agorasuperstores.com/offerlist",
+     "finalUrl": "https://agorasuperstores.com/offerlist",
+     "bytes": 874054,
+     "offers_on_page": 216
+    },
+    {
+     "url": "https://agorasuperstores.com/products/meat",
+     "finalUrl": "https://agorasuperstores.com/products/meat",
+     "bytes": 158040,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://agorasuperstores.com/products/cleaning-needs",
+     "finalUrl": "https://agorasuperstores.com/products/cleaning-needs",
+     "bytes": 744266,
+     "offers_on_page": 5
+    },
+    {
+     "url": "https://agorasuperstores.com/products/personal-care",
+     "finalUrl": "https://agorasuperstores.com/products/personal-care",
+     "bytes": 4001276,
+     "offers_on_page": 23
+    },
+    {
+     "url": "https://agorasuperstores.com/products/baby-food",
+     "finalUrl": "https://agorasuperstores.com/products/baby-food",
+     "bytes": 124223,
+     "offers_on_page": 0
+    }
+   ],
+   "discovered": [
+    "meat: https://agorasuperstores.com/products/meat",
+    "household: https://agorasuperstores.com/products/cleaning-needs",
+    "personal: https://agorasuperstores.com/products/personal-care",
+    "grocery: https://agorasuperstores.com/products/baby-food"
+   ],
+   "offers_found_total": 223,
+   "status": "worked: 8 offers"
+  },
+  "Meena Bazar": {
+   "listings": [
+    "https://www.meenabazar.com.bd/"
+   ],
+   "offers_extracted": 0,
+   "robots": "rules read; Content-Signal: search=yes,ai-train=no,use=reference",
+   "pages": [],
+   "discovered": [],
+   "offers_found_total": 0,
+   "fetch_errors": [
+    "https://www.meenabazar.com.bd/: HTTP Error 530: <none>"
+   ],
+   "status": "blocked/unreachable on listing pages — skipped, not bypassed"
+  },
+  "Daily Shopping": {
+   "listings": [
+    "https://dailyshoppingbd.com/"
+   ],
+   "offers_extracted": 0,
+   "robots": "rules read; Content-Signal: search=yes,ai-train=no,use=reference",
+   "pages": [
+    {
+     "url": "https://dailyshoppingbd.com/",
+     "finalUrl": "https://othoba.com/daily-shopping",
+     "bytes": 308007,
+     "offers_on_page": 0
+    }
+   ],
+   "discovered": [],
+   "offers_found_total": 0,
+   "status": "fetched OK but no verifiable old>new price pairs in server-rendered HTML (JS-rendered or single-price)"
+  },
+  "Bengal Meat": {
+   "listings": [
+    "https://bengalmeat.com/"
+   ],
+   "offers_extracted": 0,
+   "robots": "no robots.txt (HTML/SPA shell returned); no rules to read",
+   "pages": [
+    {
+     "url": "https://bengalmeat.com/",
+     "finalUrl": "https://bengalmeat.com/",
+     "bytes": 44279,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://bengalmeat.com/beef",
+     "finalUrl": "https://bengalmeat.com/beef",
+     "bytes": 22449,
+     "offers_on_page": 0
+    }
+   ],
+   "discovered": [
+    "meat: https://bengalmeat.com/beef"
+   ],
+   "offers_found_total": 0,
+   "status": "fetched OK but no verifiable old>new price pairs in server-rendered HTML (JS-rendered or single-price)"
+  },
+  "Unimart": {
+   "listings": [
+    "https://unimart.online/"
+   ],
+   "offers_extracted": 0,
+   "robots": "rules read",
+   "pages": [
+    {
+     "url": "https://unimart.online/",
+     "finalUrl": "https://unimart.online/",
+     "bytes": 5895,
+     "offers_on_page": 0
+    }
+   ],
+   "discovered": [],
+   "offers_found_total": 0,
+   "status": "fetched OK but no verifiable old>new price pairs in server-rendered HTML (JS-rendered or single-price)"
+  },
+  "Prince Bazar": {
+   "listings": [
+    "https://princebazarbd.com/"
+   ],
+   "offers_extracted": 0,
+   "robots": "rules read",
+   "pages": [
+    {
+     "url": "https://princebazarbd.com/",
+     "finalUrl": "https://princebazarbd.com/",
+     "bytes": 58388,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://princebazarbd.com/offers",
+     "finalUrl": "https://princebazarbd.com/offers",
+     "bytes": 74501,
+     "offers_on_page": 0
+    }
+   ],
+   "discovered": [
+    "offers: https://princebazarbd.com/offers"
+   ],
+   "offers_found_total": 0,
+   "status": "fetched OK but no verifiable old>new price pairs in server-rendered HTML (JS-rendered or single-price)"
+  },
+  "Khulshi Mart": {
+   "listings": [
+    "https://khulshimart.com/shop"
+   ],
+   "offers_extracted": 0,
+   "robots": "rules read",
+   "pages": [
+    {
+     "url": "https://khulshimart.com/shop",
+     "finalUrl": "https://khulshimart.com/shop",
+     "bytes": 478606,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://khulshimart.com/shop/home-and-cleaning",
+     "finalUrl": "https://khulshimart.com/shop/home-and-cleaning",
+     "bytes": 46530,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://khulshimart.com/shop/beauty-and-health",
+     "finalUrl": "https://khulshimart.com/shop/beauty-and-health",
+     "bytes": 202112,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://khulshimart.com/shop/food",
+     "finalUrl": "https://khulshimart.com/shop/food",
+     "bytes": 275452,
+     "offers_on_page": 0
+    }
+   ],
+   "discovered": [
+    "household: https://khulshimart.com/shop/home-and-cleaning",
+    "personal: https://khulshimart.com/shop/beauty-and-health",
+    "grocery: https://khulshimart.com/shop/food"
+   ],
+   "offers_found_total": 0,
+   "status": "fetched OK but no verifiable old>new price pairs in server-rendered HTML (JS-rendered or single-price)"
+  },
+  "Lavender Super Store": {
+   "listings": [
+    "https://www.lavendersuperstore.com.bd/"
+   ],
+   "offers_extracted": 1,
+   "robots": "no robots.txt (404)",
+   "pages": [
+    {
+     "url": "https://www.lavendersuperstore.com.bd/",
+     "finalUrl": "https://www.lavendersuperstore.com.bd/",
+     "bytes": 197984,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://www.lavendersuperstore.com.bd/flash-deals",
+     "finalUrl": "https://www.lavendersuperstore.com.bd/flash-deals",
+     "bytes": 101310,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://www.lavendersuperstore.com.bd/category/meat",
+     "finalUrl": "https://www.lavendersuperstore.com.bd/category/meat",
+     "bytes": 218861,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://www.lavendersuperstore.com.bd/category/household",
+     "finalUrl": "https://www.lavendersuperstore.com.bd/category/household",
+     "bytes": 221625,
+     "offers_on_page": 1
+    },
+    {
+     "url": "https://www.lavendersuperstore.com.bd/category/personal-care",
+     "finalUrl": "https://www.lavendersuperstore.com.bd/category/personal-care",
+     "bytes": 148578,
+     "offers_on_page": 0
+    }
+   ],
+   "discovered": [
+    "offers: https://www.lavendersuperstore.com.bd/flash-deals",
+    "meat: https://www.lavendersuperstore.com.bd/category/meat",
+    "household: https://www.lavendersuperstore.com.bd/category/household",
+    "personal: https://www.lavendersuperstore.com.bd/category/personal-care",
+    "grocery: https://www.lavendersuperstore.com.bd/category/grocery"
+   ],
+   "offers_found_total": 1,
+   "status": "worked: 1 offers"
+  },
+  "Khaas Food": {
+   "listings": [
+    "https://www.khaasfood.com/"
+   ],
+   "offers_extracted": 7,
+   "robots": "rules read",
+   "pages": [
+    {
+     "url": "https://www.khaasfood.com/",
+     "finalUrl": "https://www.khaasfood.com/",
+     "bytes": 938778,
+     "offers_on_page": 2
+    },
+    {
+     "url": "https://www.khaasfood.com/product-category/combo-offer",
+     "finalUrl": "https://www.khaasfood.com/product-category/combo-offer",
+     "bytes": 423732,
+     "offers_on_page": 7
+    },
+    {
+     "url": "https://www.khaasfood.com/product-category/fish",
+     "finalUrl": "https://www.khaasfood.com/product-category/fish",
+     "bytes": 375642,
+     "offers_on_page": 0
+    },
+    {
+     "url": "https://www.khaasfood.com/product-category/super-foods",
+     "finalUrl": "https://www.khaasfood.com/product-category/super-foods",
+     "bytes": 688014,
+     "offers_on_page": 0
+    }
+   ],
+   "discovered": [
+    "offers: https://www.khaasfood.com/product-category/combo-offer",
+    "meat: https://www.khaasfood.com/product-category/fish",
+    "grocery: https://www.khaasfood.com/product-category/super-foods"
+   ],
+   "offers_found_total": 7,
+   "status": "worked: 7 offers"
+  }
+ },
+ "offers": [
+  {
+   "shopName": "Shwapno",
+   "brand": "Himalaya",
+   "category": "Personal Care",
+   "title": "Himalaya Anti Hair Fall Shampoo 375ml",
+   "oldPrice": 480,
+   "newPrice": 240,
+   "discountPercent": 50,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.shwapno.com/himalaya-anti-hair-fall-shampoo-375ml-2",
+   "imageUrl": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/65fa9828d61902ef23088435_Himalaya-Anti-Hair-Fall-Shampoo-375ml_1.webp?width=1920&format=webp",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:16.347214+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Shwapno",
+   "brand": "Surf",
+   "category": "Household",
+   "title": "Surf Excel Matic Liquid Top Load 1(±02)Ltr.",
+   "oldPrice": 400,
+   "newPrice": 250,
+   "discountPercent": 38,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.shwapno.com/surf-excel-matic-liquid-top-load-102-liter",
+   "imageUrl": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/677fd1909851c6facd80209d_Surf-Excel-Matic-Liquid-Top-Load-102L_1.webp?width=1920&format=webp",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:16.351712+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Shwapno",
+   "brand": "ACI",
+   "category": "Grocery",
+   "title": "ACI Pure Coriander (Dhonia) Powder 200gm",
+   "oldPrice": 110,
+   "newPrice": 80,
+   "discountPercent": 27,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.shwapno.com/aci-pure-coriander-dhonia-powder-200gm",
+   "imageUrl": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/6824744ea67440935db02075_ACI-Pure-Coriander-Dhonia-Powder-200gm_1.webp?width=1920&format=webp",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:16.354153+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Shwapno",
+   "brand": "Golden Harvest",
+   "category": "Meat",
+   "title": "Golden Harvest Chicken Meat Ball 400gm",
+   "oldPrice": 315,
+   "newPrice": 283.5,
+   "discountPercent": 10,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.shwapno.com/golden-harvest-chicken-meat-ball-400gm",
+   "imageUrl": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/68071de31c4ffc7f7499efb2_Golden-Harvest-Chicken-Meat-Ball-400gm_1.webp?width=1920&format=webp",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:16.351983+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Shwapno",
+   "brand": "Himalaya",
+   "category": "Personal Care",
+   "title": "Himalaya Men Acne Clear Neem Face Wash 100ml",
+   "oldPrice": 299,
+   "newPrice": 209,
+   "discountPercent": 30,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.shwapno.com/himalaya-men-pimple-clear-neem-facewash-100ml",
+   "imageUrl": "https://d2t8nl1y0ie1km.cloudfront.net/images/6a61cfbc881648e68a2ea894_Himalaya-Men-Acne-Clear-Neem-Face-Wash-100ml_1.webp?width=1920&format=webp",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:16.346596+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Shwapno",
+   "brand": "Fresh",
+   "category": "Household",
+   "title": "Domex Ocean Fresh Toilet Cleaner 750ml",
+   "oldPrice": 190,
+   "newPrice": 142,
+   "discountPercent": 25,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.shwapno.com/domex-ocean-fresh-toilet-cleaner-750ml",
+   "imageUrl": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/67dc0c6e03256a906b0237a9_Domex-Ocean-Fresh-Toilet-Cleaner-750ml_2.webp?width=1920&format=webp",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:16.350240+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Shwapno",
+   "brand": "ACI",
+   "category": "Grocery",
+   "title": "ACI Pure Turmeric (Holud) Powder 200gm",
+   "oldPrice": 130,
+   "newPrice": 105,
+   "discountPercent": 19,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.shwapno.com/aci-pure-turmeric-holud-powder-200gm",
+   "imageUrl": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/65fa95bb115075f231ecc95e_ACI-Pure-Turmeric-Holud-Powder-200gm_1.webp?width=1920&format=webp",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:16.353386+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Shwapno",
+   "brand": "Himalaya",
+   "category": "Personal Care",
+   "title": "Himalaya Brightening Vitamin-C Blueberry Face Wash 100ml",
+   "oldPrice": 220,
+   "newPrice": 159,
+   "discountPercent": 28,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.shwapno.com/himalaya-brigvc-blueberry-face-wash-100ml",
+   "imageUrl": "https://d2t8nl1y0ie1km.cloudfront.net/images/6abcca44d60394ce7704f9b9_Himalaya-Brightening-Vitamin-C-Blueberry-Face-Wash-100ml_1.webp?width=1920&format=webp",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:16.347025+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Agora",
+   "brand": "SHAN",
+   "category": "Grocery",
+   "title": "SHAN JELLY CRYSTALS ORANGE 80G BOX PK",
+   "oldPrice": 195,
+   "newPrice": 130,
+   "discountPercent": 33,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://agorasuperstores.com/product-details/jelly-crystals-orange?prod_id=10017442",
+   "imageUrl": "https://agorastorageacount.blob.core.windows.net/img/product/10017442.png",
+   "conditions": "65 TK OFF badge on Agora offer list; old price = listed price + TK off",
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:33.437564+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Agora",
+   "brand": "Pozzy",
+   "category": "Personal Care",
+   "title": "Pozzy hyg. baby wet towel wipes 90pcs",
+   "oldPrice": 235,
+   "newPrice": 188,
+   "discountPercent": 20,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://agorasuperstores.com/product-details/pozzy-hyg?prod_id=30008993",
+   "imageUrl": "https://agorastorageacount.blob.core.windows.net/img/product/30008993.png",
+   "conditions": "47 TK OFF badge on Agora offer list; old price = listed price + TK off",
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:33.486825+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Agora",
+   "brand": "MAMA",
+   "category": "Household",
+   "title": "MAMA LEMON LIQUID DISHWASH 400ML BD",
+   "oldPrice": 161,
+   "newPrice": 130,
+   "discountPercent": 19,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://agorasuperstores.com/product-details/liquid-dishwash?prod_id=30025031",
+   "imageUrl": "https://agorastorageacount.blob.core.windows.net/img/product/30025031.png",
+   "conditions": "31 TK OFF badge on Agora offer list; old price = listed price + TK off",
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:33.493889+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Agora",
+   "brand": "JHATPOT",
+   "category": "Meat",
+   "title": "JHATPOT CHICKEN STRIPS 250GM",
+   "oldPrice": 280,
+   "newPrice": 250,
+   "discountPercent": 11,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://agorasuperstores.com/product-details/chicken-strips?prod_id=10012485",
+   "imageUrl": "https://agorastorageacount.blob.core.windows.net/img/product/10012485.png",
+   "conditions": "30 TK OFF badge on Agora offer list; old price = listed price + TK off",
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:33.451807+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Agora",
+   "brand": "Fresh",
+   "category": "Grocery",
+   "title": "Fresh instant noodles masala 8x62g",
+   "oldPrice": 180,
+   "newPrice": 130,
+   "discountPercent": 28,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://agorasuperstores.com/product-details/fresh-instant?prod_id=10012864",
+   "imageUrl": "https://agorastorageacount.blob.core.windows.net/img/product/10012864.png",
+   "conditions": "50 TK OFF badge on Agora offer list; old price = listed price + TK off",
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:33.462144+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Agora",
+   "brand": "Savlon",
+   "category": "Personal Care",
+   "title": "SAVLON BABY DIAPER PANT M 6-12KG 50P BD",
+   "oldPrice": 1500,
+   "newPrice": 1200,
+   "discountPercent": 20,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://agorasuperstores.com/product-details/baby-diaper-pant?prod_id=30019000",
+   "imageUrl": "https://agorastorageacount.blob.core.windows.net/img/product/30019000.png",
+   "conditions": "300 TK OFF badge on Agora offer list; old price = listed price + TK off",
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:33.488978+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Agora",
+   "brand": "Harpic",
+   "category": "Household",
+   "title": "Harpic promo pack",
+   "oldPrice": 380,
+   "newPrice": 330,
+   "discountPercent": 13,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://agorasuperstores.com/product-details/harpic-promo?prod_id=30014220",
+   "imageUrl": "https://agorastorageacount.blob.core.windows.net/img/product/30014220.png",
+   "conditions": "50 TK OFF badge on Agora offer list; old price = listed price + TK off",
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:33.495455+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Agora",
+   "brand": "COUNTRY",
+   "category": "Meat",
+   "title": "COUNTRY NATURAL CHICKEN SAMOSA 300GM",
+   "oldPrice": 275,
+   "newPrice": 247.5,
+   "discountPercent": 10,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://agorasuperstores.com/product-details/natural-chicken?prod_id=10013144",
+   "imageUrl": "https://agorastorageacount.blob.core.windows.net/img/product/10013144.png",
+   "conditions": "27.49995 TK OFF badge on Agora offer list; old price = listed price + TK off",
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:14:33.447599+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Lavender Super Store",
+   "brand": "HIT",
+   "category": "Household",
+   "title": "HIT INSECT KILLER 400ml (AEROSOL)",
+   "oldPrice": 290,
+   "newPrice": 145,
+   "discountPercent": 50,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.lavendersuperstore.com.bd/product/hit-insect-killer-400ml-aerosol",
+   "imageUrl": "https://www.lavendersuperstore.com.bd/public/uploads/all/2h1tY7MEjnYo5xx7ngaqNgugRvwrApWe8XCkETbV.webp",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:15:40.993542+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Khaas Food",
+   "brand": "Shashroy",
+   "category": "Grocery",
+   "title": "Shashroy Plus Honey Combo",
+   "oldPrice": 4900,
+   "newPrice": 3920,
+   "discountPercent": 20,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.khaasfood.com/product/shashroy-plus",
+   "imageUrl": "https://www.khaasfood.com/_next/image?url=https%3A%2F%2Fcdn.khaasfood.com%2Fproducts%2Fproducts%2F2026%2F11%2F23%2Fb7432b76c62641b0867f528fb2307bde-catagory-image.jpg.jpeg&w=96&q=95",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:15:48.850494+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Khaas Food",
+   "brand": "Meat",
+   "category": "Meat",
+   "title": "Meat Cooking Combo",
+   "oldPrice": 1715,
+   "newPrice": 1640,
+   "discountPercent": 4,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.khaasfood.com/product/meat-cooking-combo",
+   "imageUrl": "https://www.khaasfood.com/_next/image?url=https%3A%2F%2Fcdn.khaasfood.com%2Fproducts%2Fproducts%2F2026%2F11%2F26%2F12623da372df407a9cbb959973b4737f-Artboard-1-copy-19-2x-100.jpg--2-.webp&w=96&q=95",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:15:51.911523+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Khaas Food",
+   "brand": "Shashroy",
+   "category": "Grocery",
+   "title": "Shashroy Honey Combo",
+   "oldPrice": 3080,
+   "newPrice": 2464,
+   "discountPercent": 20,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.khaasfood.com/product/shashroy-honey-combo",
+   "imageUrl": "https://www.khaasfood.com/_next/image?url=https%3A%2F%2Fcdn.khaasfood.com%2Fproducts%2Fproducts%2F2026%2F11%2F29%2F84cee11af4ac44da9aa93e6caa458eae-catagory-image-honey.jpg--1-.webp&w=96&q=95",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:15:48.850939+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Khaas Food",
+   "brand": "Tok",
+   "category": "Grocery",
+   "title": "Tok Jhal Misti Combo (টক ঝাল মিষ্টি)",
+   "oldPrice": 1010,
+   "newPrice": 890,
+   "discountPercent": 12,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.khaasfood.com/product/tok-jhal-misti-combo",
+   "imageUrl": "https://www.khaasfood.com/_next/image?url=https%3A%2F%2Fcdn.khaasfood.com%2Fproducts%2Fproducts%2F2026%2F12%2F01%2F311616dfd10f45858c9c777c3df48b99-Khaas-Food-Pickle-Jar-Collection.webp&w=96&q=95",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:15:51.912015+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Khaas Food",
+   "brand": "Complete",
+   "category": "Grocery",
+   "title": "Complete Monthly Masala Combo",
+   "oldPrice": 1810,
+   "newPrice": 1600,
+   "discountPercent": 12,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.khaasfood.com/product/complete-monthly-masala-combo",
+   "imageUrl": "https://www.khaasfood.com/_next/image?url=https%3A%2F%2Fcdn.khaasfood.com%2Fproducts%2Fproducts%2F2026%2F12%2F09%2F62944278056f403e8c1e1d59c1b3e041-spice-image.jpg--1-.webp&w=96&q=95",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:15:51.912811+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Khaas Food",
+   "brand": "Khaas",
+   "category": "Grocery",
+   "title": "Khaas Mashik Mosla Pack (মাসিক মসলা প্যাক)",
+   "oldPrice": 1085,
+   "newPrice": 965,
+   "discountPercent": 11,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.khaasfood.com/product/khaas-masik-mosla-pack",
+   "imageUrl": "https://www.khaasfood.com/_next/image?url=https%3A%2F%2Fcdn.khaasfood.com%2Fproducts%2Fproducts%2F2026%2F11%2F26%2Fe443982223064c7cb85325f71205562e-Artboard-1-copy-29-2x-100.jpg--2-.webp&w=96&q=95",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:15:51.913222+06:00",
+   "isReal": true
+  },
+  {
+   "shopName": "Khaas Food",
+   "brand": "Good",
+   "category": "Grocery",
+   "title": "Good Morning Combo",
+   "oldPrice": 1575,
+   "newPrice": 1420,
+   "discountPercent": 10,
+   "validFrom": null,
+   "validTo": null,
+   "sourceType": "Website",
+   "sourceUrl": "https://www.khaasfood.com/product/good-morning-combo",
+   "imageUrl": "https://www.khaasfood.com/_next/image?url=https%3A%2F%2Fcdn.khaasfood.com%2Fproducts%2Fproducts%2F2026%2F11%2F25%2F1b55eeb7de664e0d8ca58d259fa1850b-Artboard-1-copy-31-2x-100.jpg.webp&w=96&q=95",
+   "conditions": null,
+   "area": null,
+   "city": null,
+   "lastChecked": "2026-12-28T22:15:51.912400+06:00",
+   "isReal": true
+  }
+ ]
+}
