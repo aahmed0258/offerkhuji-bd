@@ -1,0 +1,2200 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OfferKhuji BD — Discount &amp; Offer Locator</title>
+<meta name="description" content="বাংলাদেশের সব discount offer এক জায়গায় — brand shop, Facebook page, Daraz/Cartup. Prototype with sample data.">
+<style>
+  :root{
+    --green:#006a4e; --green-dark:#004d38; --red:#d92b3a;
+    --bg:#f4f7f5; --card:#ffffff; --ink:#17211c; --muted:#5f6f66;
+    --line:#dde6e0; --chip:#e8f2ec; --amber:#b45309; --amber-bg:#fef3c7;
+    --radius:14px; --shadow:0 2px 10px rgba(0,60,40,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+  a{color:var(--green)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 16px 48px}
+
+  /* Header */
+  header{background:linear-gradient(135deg,var(--green),var(--green-dark));color:#fff;padding:22px 0 26px}
+  header .wrap{padding-bottom:0}
+  .logo{font-size:1.7rem;font-weight:800;letter-spacing:.2px}
+  .logo .dot{color:#f42a41}
+  .tagline{opacity:.92;margin-top:4px;font-size:.98rem}
+  .sample-banner{background:var(--amber-bg);color:var(--amber);text-align:center;font-weight:700;padding:9px 12px;font-size:.92rem;border-bottom:1px solid #f5d98a}
+
+  section{margin-top:26px}
+  h2{font-size:1.22rem;margin-bottom:4px}
+  .sub{color:var(--muted);font-size:.92rem;margin-bottom:14px}
+
+  /* Brand tiles */
+  .brand-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+  .brand-tile{position:relative;background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:14px 8px;text-align:center;cursor:pointer;box-shadow:var(--shadow);transition:border-color .15s,transform .15s;font:inherit;color:inherit;width:100%}
+  .brand-tile:hover{transform:translateY(-2px)}
+  .brand-tile.active{border-color:var(--green);background:var(--chip)}
+  .brand-avatar{width:44px;height:44px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:1.15rem}
+  .brand-logo{width:48px;height:48px;object-fit:contain;border-radius:10px;margin:0 auto 8px;display:block;background:#fff;padding:4px;box-sizing:border-box;border:1px solid var(--line)}
+  .brand-site-link{position:absolute;top:6px;right:6px;width:24px;height:24px;border-radius:50%;background:var(--chip);color:var(--green);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:.8rem;font-weight:800;border:1px solid var(--line);z-index:2}
+  .brand-site-link:hover{background:var(--green);color:#fff}
+  .brand-name{font-weight:700;font-size:.95rem}
+  .brand-count{color:var(--muted);font-size:.8rem}
+
+  /* Category chips */
+  .chip-row{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer;font:inherit;color:inherit;box-shadow:var(--shadow)}
+  .chip.active{background:var(--green);border-color:var(--green);color:#fff}
+
+  /* Search */
+  .search-box{display:flex;gap:10px}
+  .search-box input{flex:1;padding:15px 18px;font-size:1.05rem;border:2px solid var(--green);border-radius:999px;outline:none;background:#fff;font:inherit}
+  .search-box input:focus{box-shadow:0 0 0 3px rgba(0,106,78,.2)}
+
+  /* Coming soon */
+  .soon-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:560px){.soon-grid{grid-template-columns:1fr}}
+  .soon-card{background:linear-gradient(135deg,#eef4f0,#e2ede6);border:2px dashed #b9cfc2;border-radius:var(--radius);padding:20px;text-align:center;color:var(--muted)}
+  .soon-card .big{font-size:1.25rem;font-weight:800;color:var(--ink)}
+  .soon-badge{display:inline-block;background:var(--amber-bg);color:var(--amber);font-weight:700;border-radius:999px;padding:3px 12px;font-size:.82rem;margin-top:8px}
+
+  /* Filters */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+  .filter-bar label{font-weight:700;font-size:.92rem}
+  select{padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:#fff;font:inherit;font-weight:600}
+  .clear-btn{background:none;border:none;color:var(--red);font-weight:700;cursor:pointer;font:inherit;text-decoration:underline}
+  .result-count{color:var(--muted);font-size:.92rem;margin-bottom:12px}
+
+  /* Offer cards */
+  .offer-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+  .offer-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
+  .offer-card:hover{box-shadow:0 6px 18px rgba(0,60,40,.14)}
+  .offer-thumb{height:104px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.5rem;font-weight:800;position:relative;text-align:center;padding:8px}
+  .discount-badge{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-weight:800;border-radius:8px;padding:3px 9px;font-size:.88rem}
+  .real-badge{position:absolute;left:10px;bottom:10px;background:#047857;color:#fff;font-weight:800;font-size:.72rem;padding:4px 8px;border-radius:999px}
+  .source-badge{position:absolute;top:10px;right:10px;background:rgba(255,255,255,.94);color:var(--ink);font-weight:700;border-radius:8px;padding:3px 9px;font-size:.78rem}
+  .offer-body{padding:14px;display:flex;flex-direction:column;gap:5px;flex:1}
+  .offer-shop{font-weight:800}
+  .offer-title{font-size:.98rem}
+  .offer-meta{color:var(--muted);font-size:.86rem}
+  .price-row{display:flex;align-items:baseline;gap:9px;margin-top:4px}
+  .old-price{color:var(--muted);text-decoration:line-through}
+  .new-price{color:var(--green);font-weight:800;font-size:1.28rem}
+  .expiry{color:var(--red);font-weight:700;font-size:.88rem}
+  .visit-btn{margin-top:auto;display:block;text-align:center;background:var(--green);color:#fff;text-decoration:none;font-weight:800;padding:12px;border-radius:10px}
+  .visit-btn:hover{background:var(--green-dark)}
+  .empty{background:var(--card);border:2px dashed var(--line);border-radius:var(--radius);padding:34px;text-align:center;color:var(--muted)}
+
+  /* Forms */
+  .form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:560px){.form-grid{grid-template-columns:1fr}}
+  .field{display:flex;flex-direction:column;gap:5px}
+  .field.full{grid-column:1/-1}
+  .field label{font-weight:700;font-size:.9rem}
+  .field input,.field select{padding:11px 12px;border:2px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+  .submit-btn{margin-top:16px;background:var(--green);color:#fff;border:none;font-weight:800;padding:13px 26px;border-radius:10px;cursor:pointer;font:inherit}
+  .submit-btn:hover{background:var(--green-dark)}
+  .success-msg{display:none;margin-top:14px;background:var(--chip);border:1px solid #b9d8c6;color:var(--green-dark);border-radius:10px;padding:12px 14px;font-weight:700}
+
+  /* Modal */
+  .modal-overlay{display:none;position:fixed;inset:0;background:rgba(10,25,18,.55);z-index:50;align-items:flex-end;justify-content:center}
+  .modal-overlay.open{display:flex}
+  .modal{background:#fff;width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:24px}
+  @media(min-width:640px){.modal-overlay{align-items:center}.modal{border-radius:18px}}
+  .modal h3{font-size:1.3rem;margin-bottom:6px}
+  .modal .close-btn{float:right;background:var(--chip);border:none;width:36px;height:36px;border-radius:50%;font-size:1.1rem;cursor:pointer;font-weight:800}
+  .modal dl{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;margin:16px 0;font-size:.96rem}
+  .modal dt{font-weight:700;color:var(--muted)}
+  footer{margin-top:40px;text-align:center;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">OfferKhuji<span class="dot">.</span>BD</div>
+    <div class="tagline">বাংলাদেশের সব discount offer এক জায়গায় — brand shop, Facebook page, Daraz/Cartup সবখান থেকে।</div>
+  </div>
+</header>
+<div class="sample-banner">81টা আসল অফার (Apex, Bata, Ecstasy, Gentle Park, Infinity, Kay Kraft, Klubhaus, Le Reve, Richman, Sailor, Trendz, Twelve — যাচাই করা ২৮ ডিসেম্বর ২০২৬) + নমুনা ডেটা। সবুজ “আসল অফার” badge-ওয়ালা offer ও দাম সত্যিকারের; বাকিগুলো নমুনা।</div>
+
+<main class="wrap">
+
+  <!-- 1. Search by Brand -->
+  <section id="brands">
+    <h2>Search by Brand — ব্র্যান্ড অনুযায়ী খুঁজুন</h2>
+    <p class="sub">Top brand shop ও popular showroom — ট্যাপ করলেই সেই brand-এর offer দেখাবে।</p>
+    <div class="brand-grid" id="brandGrid"></div>
+  </section>
+
+  <!-- 2. Shop by Category -->
+  <section id="categories">
+    <h2>Shop by Category — ক্যাটাগরি অনুযায়ী</h2>
+    <p class="sub">কী কিনতে চান? Jeans, panjabi, saree — বেছে নিন।</p>
+    <div class="chip-row" id="categoryChips"></div>
+  </section>
+
+  <!-- 3. Search -->
+  <section id="search">
+    <h2>Search — নিজে খুঁজুন</h2>
+    <p class="sub">যেমন: jeans, panjabi, shoes, Aarong…</p>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="কী খুঁজছেন? / What are you looking for?" aria-label="Search offers">
+    </div>
+  </section>
+
+  <!-- 4. Gadget + Jewellery + Restaurant + Resort coming soon -->
+  <section id="comingSoon">
+    <h2>আসছে শীঘ্রই</h2>
+    <div class="soon-grid">
+      <div class="soon-card">
+        <div class="big">Gadget — গ্যাজেট</div>
+        <div>Phone, earbuds, smart watch — gadget page গুলোর offer</div>
+        <span class="soon-badge">Coming soon</span>
+      </div>
+      <div class="soon-card">
+        <div class="big">Jewellery — জুয়েলারি</div>
+        <div>সোনা-রুপার গহনায় discount ও making charge offer</div>
+        <span class="soon-badge">Coming soon</span>
+      </div>
+      <div class="soon-card">
+        <div class="big">Restaurant — রেস্টুরেন্ট</div>
+        <div>BOGO (Buy One Get One), buffet ও খাবারের discount offer</div>
+        <span class="soon-badge">Coming soon</span>
+      </div>
+      <div class="soon-card">
+        <div class="big">Resort — রিসোর্ট</div>
+        <div>Resort ও hotel-এর stay discount, package offer</div>
+        <span class="soon-badge">Coming soon</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. All offers -->
+  <section id="offers">
+    <h2>সব Offer — All Discounts</h2>
+    <p class="sub">মানুষ যা যা কেনে, সবকিছুর offer ধাপে ধাপে যোগ হবে। Click করলে সরাসরি shop-এর website বা Facebook/Instagram page-এ যাবেন — এখানে কেনাকাটা হয় না।</p>
+    <div class="filter-bar">
+      <label for="citySelect">শহর / City:</label>
+      <select id="citySelect"></select>
+      <label for="sortSelect">সাজান / Sort:</label>
+      <select id="sortSelect">
+        <option value="discount">বেশি discount আগে</option>
+        <option value="price">কম দাম আগে</option>
+        <option value="ending">শেষ হতে চলেছে আগে</option>
+      </select>
+      <button class="clear-btn" id="clearFilters" type="button">সব filter মুছুন</button>
+    </div>
+    <div class="result-count" id="resultCount"></div>
+    <div class="offer-grid" id="offerGrid"></div>
+    <div class="empty" id="emptyState" style="display:none">
+      এই filter-এ কোনো offer পাওয়া যায়নি। অন্য শহর বা category চেষ্টা করুন।
+    </div>
+  </section>
+
+  <!-- Alert signup -->
+  <section id="alerts">
+    <h2>Discount Alert — খবর পান</h2>
+    <p class="sub">যেমন: “jeans-এ discount এলে জানাও”</p>
+    <form class="form-card" id="alertForm">
+      <div class="form-grid">
+        <div class="field">
+          <label for="alertKeyword">কীসের discount চান?</label>
+          <input id="alertKeyword" required placeholder="jeans">
+        </div>
+        <div class="field">
+          <label for="alertContact">Phone / Email</label>
+          <input id="alertContact" required placeholder="01XXXXXXXXX">
+        </div>
+      </div>
+      <button class="submit-btn" type="submit">Alert চালু করুন</button>
+      <div class="success-msg" id="alertSuccess"></div>
+    </form>
+  </section>
+
+  <!-- Submit offer -->
+  <section id="submit">
+    <h2>Shop Owner? Offer জমা দিন</h2>
+    <p class="sub">আপনার shop/page-এর offer এখানে দেখাতে চাইলে জমা দিন — যাচাইয়ের পর প্রকাশ হবে।</p>
+    <form class="form-card" id="submitForm">
+      <div class="form-grid">
+        <div class="field"><label for="subShop">Shop-এর নাম</label><input id="subShop" required></div>
+        <div class="field"><label for="subCity">শহর</label><select id="subCity"></select></div>
+        <div class="field"><label for="subCategory">Category</label><select id="subCategory"></select></div>
+        <div class="field"><label for="subProduct">Product / Offer-এর নাম</label><input id="subProduct" required></div>
+        <div class="field"><label for="subOld">আগের দাম (৳)</label><input id="subOld" type="number" min="1" required></div>
+        <div class="field"><label for="subNew">Discount দাম (৳)</label><input id="subNew" type="number" min="1" required></div>
+        <div class="field"><label for="subExpiry">মেয়াদ শেষ</label><input id="subExpiry" type="date" required></div>
+        <div class="field"><label for="subLink">Website / Facebook page link</label><input id="subLink" type="url" placeholder="https://…"></div>
+      </div>
+      <button class="submit-btn" type="submit">Offer জমা দিন</button>
+      <div class="success-msg" id="submitSuccess"></div>
+    </form>
+  </section>
+
+  <footer>
+    OfferKhuji BD (prototype) — আমরা sell করি না, শুধু offer খুঁজে দিই। কেনাকাটা হবে shop-এর নিজের website/page-এ।
+  </footer>
+</main>
+
+<!-- Detail modal -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="close-btn" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* ============================================================
+   SAMPLE DATA — replace this array with collected/scraped data
+   later; the UI below needs no changes.
+   validFrom/validTo are generated relative to today so the
+   prototype validity range + countdown always look current;
+   real collected data will carry the offer's real dates
+   (e.g. 23-31 December, 40% off).
+   ============================================================ */
+function daysLater(n){ var d=new Date(); d.setDate(d.getDate()+n); return d.toISOString().slice(0,10); }
+function today(){ return new Date().toISOString().slice(0,10); }
+
+var BRANDS = ["Aarong","Bata","Apex","Infinity","Rise","Yellow","Sailor","Ecstasy","Le Reve","Richman","Cats Eye","Twelve","Kay Kraft","Trendz","Gentle Park","Klubhaus"];
+/* Official brand websites — ONLY domains verified as website_url in
+   shop-list.csv. Logo = brand's own site favicon/logo via Google's
+   favicon service, with letter-avatar fallback if it fails to load.
+   Bata (batabd.com), Apex (apex4u.com) and Rise (rise-brand.com)
+   domains were verified via web search on 2026-12-28. */
+var BRAND_INFO = {
+  "Aarong":    {domain:"aarong.com",          url:"https://www.aarong.com/"},
+  "Bata":      {domain:"batabd.com",          url:"https://www.batabd.com/"},
+  "Apex":      {domain:"apex4u.com",          url:"https://www.apex4u.com"},
+  "Infinity":  {domain:"infinitymegamall.com",url:"https://www.infinitymegamall.com/"},
+  "Rise":      {domain:"rise-brand.com",      url:"https://www.rise-brand.com/"},
+  "Yellow":    {domain:"yellowclothing.net",  url:"https://www.yellowclothing.net/"},
+  "Sailor":    {domain:"sailor.clothing",     url:"https://www.sailor.clothing/"},
+  "Ecstasy":   {domain:"ecstasybd.com",       url:"https://ecstasybd.com"},
+  "Le Reve":   {domain:"lerevecraze.com",     url:"https://www.lerevecraze.com/"},
+  "Richman":   {domain:"richmanbd.com",       url:"https://richmanbd.com/"},
+  "Cats Eye":  {domain:"catseye.com.bd",      url:"https://www.catseye.com.bd/"},
+  "Twelve":    {domain:"twelvebd.com",        url:"https://twelvebd.com/"},
+  "Kay Kraft": {domain:"kaykraft.com",        url:"https://www.kaykraft.com/"},
+  "Trendz":    {domain:"trendzbd.com",        url:"https://trendzbd.com/"},
+  "Gentle Park":{domain:"gentlepark.com",     url:"https://gentlepark.com"},
+  "Klubhaus":  {domain:"klubhaus.com.bd",     url:"https://klubhaus.com.bd"}
+};
+var CATEGORIES = ["Jeans","Shirt","Panjabi","Saree","Shoes","Dress"];
+var CITIES = ["All","Dhaka","Chattogram","Rajshahi","Khulna","Sylhet","Narayanganj","Bogura","Cumilla","Feni","Noakhali","Jashore","Barishal","Rangpur","Mymensingh","Online"];
+
+/* sourceUrl = DEEP LINK to the exact offer/product page on the
+   shop's website (or the exact Facebook/Instagram post), so clicking
+   "Shop-এ যান" lands the user directly on that offer — never just
+   the shop homepage. The collector fills this per offer when it
+   scrapes/collects the offer. Sample offers below use "#" as a
+   placeholder (no invented product URLs); "#" buttons do not
+   navigate anywhere. */
+/* REAL offers collected by collector/collect.py from brand websites
+   (see collector/offers.json). validFrom/validTo=null: sites stated no validity dates. */
+var REAL_OFFERS = [
+  {
+    "shopName": "Bata",
+    "brand": "Bata",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shoes",
+    "title": "Bata MERRELS Men's Toe-Ring Sandal",
+    "oldPrice": 799,
+    "newPrice": 559,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.batabd.com/products/bata-merrels-mens-toe-ring-sandal",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1001
+  },
+  {
+    "shopName": "Bata",
+    "brand": "Bata",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shoes",
+    "title": "North Star CONVERSE Sneaker for Men",
+    "oldPrice": 899,
+    "newPrice": 629,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.batabd.com/products/north-star-converse-sneaker-for-men",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1002
+  },
+  {
+    "shopName": "Bata",
+    "brand": "Bata",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shoes",
+    "title": "WEINBRENNER SHARJAH Boots for Men",
+    "oldPrice": 4299,
+    "newPrice": 3009,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.batabd.com/products/weinbrenner-sharjah-boots-for-men-1",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1003
+  },
+  {
+    "shopName": "Bata",
+    "brand": "Bata",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shoes",
+    "title": "Power Purple-Black Sporty Sneaker for Women",
+    "oldPrice": 3299,
+    "newPrice": 2309,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.batabd.com/products/power-purple-black-sporty-sneaker-for-women",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1004
+  },
+  {
+    "shopName": "Bata",
+    "brand": "Bata",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shoes",
+    "title": "Bata FIELDER Fisherman Sandal",
+    "oldPrice": 1699,
+    "newPrice": 1189,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.batabd.com/products/bata-fielder-fisherman-sandal",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1005
+  },
+  {
+    "shopName": "Bata",
+    "brand": "Bata",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shoes",
+    "title": "Power Slide Slipper For Women",
+    "oldPrice": 1699,
+    "newPrice": 1189,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.batabd.com/products/power-recycled-slipper-for-women-3",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1006
+  },
+  {
+    "shopName": "Bata",
+    "brand": "Bata",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shoes",
+    "title": "Navy Power Sporty Sneaker for Women",
+    "oldPrice": 3299,
+    "newPrice": 2309,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.batabd.com/products/navy-power-sporty-sneaker-for-women",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1007
+  },
+  {
+    "shopName": "Bata",
+    "brand": "Bata",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shoes",
+    "title": "North Star Nancy Canvas Sneaker for Women",
+    "oldPrice": 899,
+    "newPrice": 629,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.batabd.com/products/north-star-nancy-canvas-sneaker-for-women-2",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1008
+  },
+  {
+    "shopName": "Apex",
+    "brand": "Apex",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shoes",
+    "title": "Sprint Men's Sneaker",
+    "oldPrice": 4990,
+    "newPrice": 4242,
+    "discountPercent": 15,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://apex4u.com/product/copy-of-sprint-mens-sneaker",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1009
+  },
+  {
+    "shopName": "Infinity Mega Mall",
+    "brand": "Infinity",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Mens Slimfit Shirt Stripe Ss",
+    "oldPrice": 1790,
+    "newPrice": 1074,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.infinitymegamall.com/product/mens-slimfit-shirt-stripe-ss-1",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1010
+  },
+  {
+    "shopName": "Infinity Mega Mall",
+    "brand": "Infinity",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Gg-Mens Slimfit Shirt Check Ls",
+    "oldPrice": 1990,
+    "newPrice": 1194,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.infinitymegamall.com/product/gg-mens-slimfit-shirt-check-ls-3",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1011
+  },
+  {
+    "shopName": "Infinity Mega Mall",
+    "brand": "Infinity",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Mens Ultra Slimfit Printed Shirt Ls",
+    "oldPrice": 2343.25,
+    "newPrice": 937.3,
+    "discountPercent": 60,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.infinitymegamall.com/product/mens-ultra-slimfit-printed-shirt-ls-31",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1012
+  },
+  {
+    "shopName": "Infinity Mega Mall",
+    "brand": "Infinity",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Mens Slimfit Shirt Knit Ls",
+    "oldPrice": 2450,
+    "newPrice": 1470,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.infinitymegamall.com/product/mens-slimfit-shirt-knit-ls-3",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1013
+  },
+  {
+    "shopName": "Infinity Mega Mall",
+    "brand": "Infinity",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Mens Regular Fit Shirt Check Ls",
+    "oldPrice": 3050,
+    "newPrice": 1830,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.infinitymegamall.com/product/mens-regular-fit-shirt-check-ls-23",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1014
+  },
+  {
+    "shopName": "Infinity Mega Mall",
+    "brand": "Infinity",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Mens Regular Fit Shirt Check Ls",
+    "oldPrice": 2790,
+    "newPrice": 1674,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.infinitymegamall.com/product/mens-regular-fit-shirt-check-ls-22",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1015
+  },
+  {
+    "shopName": "Infinity Mega Mall",
+    "brand": "Infinity",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Mens Slimfit Shirt Dobby Ss",
+    "oldPrice": 1890,
+    "newPrice": 1134,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.infinitymegamall.com/product/mens-slimfit-shirt-dobby-ss",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1016
+  },
+  {
+    "shopName": "Infinity Mega Mall",
+    "brand": "Infinity",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Mens Jogger Pant",
+    "oldPrice": 2790,
+    "newPrice": 1395,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.infinitymegamall.com/product/mens-jogger-pant-2",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:57 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1017
+  },
+  {
+    "shopName": "Sailor",
+    "brand": "Sailor",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Womens knit short tops",
+    "oldPrice": 650,
+    "newPrice": 325,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://sailor.clothing/details/ns-wi58-owkst-00081-24005",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1018
+  },
+  {
+    "shopName": "Sailor",
+    "brand": "Sailor",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Newborn girls party dress",
+    "oldPrice": 1300,
+    "newPrice": 650,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://sailor.clothing/details/pr-wi58-nbgpd-02801-23720",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1019
+  },
+  {
+    "shopName": "Sailor",
+    "brand": "Sailor",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Other",
+    "title": "Boys woven shorts",
+    "oldPrice": 840,
+    "newPrice": 420,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://sailor.clothing/details/oy-fl58-gbws-01411-23057",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1020
+  },
+  {
+    "shopName": "Sailor",
+    "brand": "Sailor",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Womens woven short tops",
+    "oldPrice": 1850,
+    "newPrice": 925,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://sailor.clothing/details/jr-ea58-owwst-01701-22766",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1021
+  },
+  {
+    "shopName": "Sailor",
+    "brand": "Sailor",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Boys fusion kurta",
+    "oldPrice": 1490,
+    "newPrice": 745,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://sailor.clothing/details/oy-ea58-gbfk-01492-22677",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1022
+  },
+  {
+    "shopName": "Sailor",
+    "brand": "Sailor",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Womens knit short tops",
+    "oldPrice": 600,
+    "newPrice": 300,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://sailor.clothing/details/jr-ea58-owkst-01641-21853",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1023
+  },
+  {
+    "shopName": "Sailor",
+    "brand": "Sailor",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Boys premium kurta set",
+    "oldPrice": 3290,
+    "newPrice": 1645,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://sailor.clothing/details/oy-ef58-gbpks-01101-20261",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1024
+  },
+  {
+    "shopName": "Ecstasy",
+    "brand": "Ecstasy",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Other",
+    "title": "Zarzain Skirt - Women",
+    "oldPrice": 1870,
+    "newPrice": 935,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://ecstasybd.com?page=product-details&pid=6744",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1025
+  },
+  {
+    "shopName": "Ecstasy",
+    "brand": "Ecstasy",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Zarzain Pant - Women",
+    "oldPrice": 2178,
+    "newPrice": 1089,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://ecstasybd.com?page=product-details&pid=6292",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1026
+  },
+  {
+    "shopName": "Ecstasy",
+    "brand": "Ecstasy",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Zarzain Tops - Women",
+    "oldPrice": 1760,
+    "newPrice": 880,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://ecstasybd.com?page=product-details&pid=6261",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1027
+  },
+  {
+    "shopName": "Ecstasy",
+    "brand": "Ecstasy",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Zarzain Tops - Women",
+    "oldPrice": 2090,
+    "newPrice": 1045,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://ecstasybd.com?page=product-details&pid=6244",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1028
+  },
+  {
+    "shopName": "Ecstasy",
+    "brand": "Ecstasy",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Zarzain Shirt - Women",
+    "oldPrice": 2618,
+    "newPrice": 1309,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://ecstasybd.com?page=product-details&pid=6193",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:58 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1029
+  },
+  {
+    "shopName": "Le Reve",
+    "brand": "Le Reve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Magenta Anarkali style Gown with Dupatta",
+    "oldPrice": 10879,
+    "newPrice": 5440,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.lerevecraze.com/product/skd16345/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1030
+  },
+  {
+    "shopName": "Le Reve",
+    "brand": "Le Reve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Pink Muslin and Georgette Gown",
+    "oldPrice": 10135,
+    "newPrice": 5067,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.lerevecraze.com/product/lgn14146/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1031
+  },
+  {
+    "shopName": "Le Reve",
+    "brand": "Le Reve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Burgundy and Golden Kameez with Shrug",
+    "oldPrice": 8367,
+    "newPrice": 4184,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.lerevecraze.com/product/lkz16844/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1032
+  },
+  {
+    "shopName": "Le Reve",
+    "brand": "Le Reve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Grayish Blue A-line Long Tunic",
+    "oldPrice": 6972,
+    "newPrice": 3486,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.lerevecraze.com/product/llpt14191/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1033
+  },
+  {
+    "shopName": "Le Reve",
+    "brand": "Le Reve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Pink Georgette Salwar Kameez",
+    "oldPrice": 6879,
+    "newPrice": 3440,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.lerevecraze.com/product/skd15966/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1034
+  },
+  {
+    "shopName": "Le Reve",
+    "brand": "Le Reve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Black Crepe Straight Salwar Kameez",
+    "oldPrice": 6591,
+    "newPrice": 3296,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.lerevecraze.com/product/skd17060/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1035
+  },
+  {
+    "shopName": "Le Reve",
+    "brand": "Le Reve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Salwar Kameez",
+    "oldPrice": 6441,
+    "newPrice": 3221,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.lerevecraze.com/product/skd17010/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1036
+  },
+  {
+    "shopName": "Le Reve",
+    "brand": "Le Reve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Blue Georgette Salwar Kameez",
+    "oldPrice": 6042,
+    "newPrice": 3021,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.lerevecraze.com/product/skd15701/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1037
+  },
+  {
+    "shopName": "Richman",
+    "brand": "Richman",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Richman Men's Olive Color Joggers Pant",
+    "oldPrice": 2790,
+    "newPrice": 1395,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://richmanbd.com/product/richman-mens-olive-color-joggers-pant/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1038
+  },
+  {
+    "shopName": "Richman",
+    "brand": "Richman",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Richman Men's Black Color Jogger Pant",
+    "oldPrice": 2790,
+    "newPrice": 1395,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://richmanbd.com/product/richman-mens-black-color-jogger-pant/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1039
+  },
+  {
+    "shopName": "Richman",
+    "brand": "Richman",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Richman Men's Ultra Slim Fit Blue Printed Casual Shirt",
+    "oldPrice": 2343,
+    "newPrice": 1172,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://richmanbd.com/product/richman-mens-ultra-slim-fit-blue-printed-casual-shirt/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1040
+  },
+  {
+    "shopName": "Richman",
+    "brand": "Richman",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Richman Men's Half Sleeve Pink Stripe Slimfit Shirt",
+    "oldPrice": 1790,
+    "newPrice": 895,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://richmanbd.com/product/richman-mens-half-sleeve-pink-stripe-slimfit-shirt/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1041
+  },
+  {
+    "shopName": "Richman",
+    "brand": "Richman",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Richman Men's Round Neck Lite Sky T-Shirt",
+    "oldPrice": 860,
+    "newPrice": 430,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://richmanbd.com/product/richman-mens-round-neck-lite-sky-drop-shoulder-t-shirt/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1042
+  },
+  {
+    "shopName": "Richman",
+    "brand": "Richman",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Richman Men’s Grey Color Stripe Premium Polo Shirt",
+    "oldPrice": 1690,
+    "newPrice": 845,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://richmanbd.com/product/richman-mens-grey-color-stripe-premium-polo-shirt/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1043
+  },
+  {
+    "shopName": "Richman",
+    "brand": "Richman",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Richman Men’s Navy Color Stripe Premium Polo Shirt",
+    "oldPrice": 1690,
+    "newPrice": 845,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://richmanbd.com/product/richman-mens-navy-color-stripe-premium-polo-shirt/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1044
+  },
+  {
+    "shopName": "Twelve Clothing",
+    "brand": "Twelve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Mens Two Piece Set",
+    "oldPrice": 9609,
+    "newPrice": 5765.4,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://twelvebd.com/products/ph-pan2p-tm24-04f-49101-golden",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1045
+  },
+  {
+    "shopName": "Twelve Clothing",
+    "brand": "Twelve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Mens Two Piece Set",
+    "oldPrice": 9608.5,
+    "newPrice": 5765.1,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://twelvebd.com/products/ph-pan2p-tm24-04f-49101-white",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1046
+  },
+  {
+    "shopName": "Twelve Clothing",
+    "brand": "Twelve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Womens Three Piece Set",
+    "oldPrice": 8899,
+    "newPrice": 5339.4,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://twelvebd.com/products/sb-3pcs-tw26-03ef-108555-mint",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1047
+  },
+  {
+    "shopName": "Twelve Clothing",
+    "brand": "Twelve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Womens Three Piece Set",
+    "oldPrice": 8459,
+    "newPrice": 5075.4,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://twelvebd.com/products/ra-3pcsp-tw25-04ef-86790-multicolor",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1048
+  },
+  {
+    "shopName": "Twelve Clothing",
+    "brand": "Twelve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Saree",
+    "title": "Womens Pant Saree with Jacket",
+    "oldPrice": 7909,
+    "newPrice": 4745.4,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://twelvebd.com/products/sb-sar-tw26-03ef-109705-black",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1049
+  },
+  {
+    "shopName": "Twelve Clothing",
+    "brand": "Twelve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Womens Three Piece Set",
+    "oldPrice": 7909,
+    "newPrice": 4745.4,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://twelvebd.com/products/sb-3pcss-tw25-04ef-82612-purple",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1050
+  },
+  {
+    "shopName": "Twelve Clothing",
+    "brand": "Twelve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Womens Three Piece Set",
+    "oldPrice": 7810,
+    "newPrice": 4686,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://twelvebd.com/products/ra-3pcsp-tw26-03ef-109090-navy-blue",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1051
+  },
+  {
+    "shopName": "Twelve Clothing",
+    "brand": "Twelve",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Womens Three Piece Set",
+    "oldPrice": 7799,
+    "newPrice": 4679.4,
+    "discountPercent": 40,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://twelvebd.com/products/ra-3pcsp-tw26-03ef-110063-black",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 14:59 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1052
+  },
+  {
+    "shopName": "Kay Kraft",
+    "brand": "Kay Kraft",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Georgette Printed & Embroidered Kurti",
+    "oldPrice": 2050,
+    "newPrice": 1025,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.kaykraft.com/product/georgette-printed-embroidered-kurti/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:00 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1053
+  },
+  {
+    "shopName": "Kay Kraft",
+    "brand": "Kay Kraft",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Linen Embroidered & Printed Kurti",
+    "oldPrice": 1925,
+    "newPrice": 962.5,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.kaykraft.com/product/linen-embroidered-printed-kurti/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:00 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1054
+  },
+  {
+    "shopName": "Kay Kraft",
+    "brand": "Kay Kraft",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Off-white Georgette Embroidered Gown",
+    "oldPrice": 3500,
+    "newPrice": 1750,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.kaykraft.com/product/off-white-georgette-embroidered-gown/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:00 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1055
+  },
+  {
+    "shopName": "Kay Kraft",
+    "brand": "Kay Kraft",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Georgette Embroidered Kurti",
+    "oldPrice": 2230,
+    "newPrice": 1115,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.kaykraft.com/product/georgette-embroidered-tops-with-tassel/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:00 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1056
+  },
+  {
+    "shopName": "Kay Kraft",
+    "brand": "Kay Kraft",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Black Georgette Printed & Hand Embroidered Kurti",
+    "oldPrice": 2550,
+    "newPrice": 1275,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.kaykraft.com/product/black-georgette-printed-hand-embroidered-kurti/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:00 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1057
+  },
+  {
+    "shopName": "Kay Kraft",
+    "brand": "Kay Kraft",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Yellow Voile Printed Embroidered & Tie dyed Coaty",
+    "oldPrice": 2150,
+    "newPrice": 1075,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.kaykraft.com/product/yellow-voile-printed-embroidered-tie-dyed-coaty/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:00 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1058
+  },
+  {
+    "shopName": "Kay Kraft",
+    "brand": "Kay Kraft",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Panjabi",
+    "title": "Pastel Green Cotton Panjabi",
+    "oldPrice": 1830,
+    "newPrice": 915,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.kaykraft.com/product/pastel-green-cotton-panjabi/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:00 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1059
+  },
+  {
+    "shopName": "Kay Kraft",
+    "brand": "Kay Kraft",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Sky Blue Cotton Casual Shirt",
+    "oldPrice": 1825,
+    "newPrice": 912.5,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://www.kaykraft.com/product/sky-blue-cotton-casual-shirt/",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:00 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1060
+  },
+  {
+    "shopName": "Trendz",
+    "brand": "Trendz",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Panjabi",
+    "title": "Mens punjabi slim fit",
+    "oldPrice": 2851,
+    "newPrice": 1996,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://trendzbd.com/product-detail/mens-punjabi-slim-fit-51",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:01 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing card (product page price is JS-rendered; deep link from listing)",
+    "isReal": true,
+    "id": 1061
+  },
+  {
+    "shopName": "Trendz",
+    "brand": "Trendz",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Panjabi",
+    "title": "Mens punjabi slim fit",
+    "oldPrice": 2051,
+    "newPrice": 1436,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://trendzbd.com/product-detail/mens-punjabi-slim-fit-50",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:01 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing card (product page price is JS-rendered; deep link from listing)",
+    "isReal": true,
+    "id": 1062
+  },
+  {
+    "shopName": "Trendz",
+    "brand": "Trendz",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Panjabi",
+    "title": "Mens punjabi slim fit",
+    "oldPrice": 2250,
+    "newPrice": 1575,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://trendzbd.com/product-detail/mens-punjabi-slim-fit-49",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:01 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing card (product page price is JS-rendered; deep link from listing)",
+    "isReal": true,
+    "id": 1063
+  },
+  {
+    "shopName": "Trendz",
+    "brand": "Trendz",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Panjabi",
+    "title": "Mens punjabi trendz psf 26128",
+    "oldPrice": 2250,
+    "newPrice": 1575,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://trendzbd.com/product-detail/mens-punjabi-trendz-psf-26128",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:01 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing card (product page price is JS-rendered; deep link from listing)",
+    "isReal": true,
+    "id": 1064
+  },
+  {
+    "shopName": "Trendz",
+    "brand": "Trendz",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Panjabi",
+    "title": "Mens punjabi trendz psf 26121",
+    "oldPrice": 2051,
+    "newPrice": 1436,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://trendzbd.com/product-detail/mens-punjabi-trendz-psf-26121",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:01 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing card (product page price is JS-rendered; deep link from listing)",
+    "isReal": true,
+    "id": 1065
+  },
+  {
+    "shopName": "Gentle Park",
+    "brand": "Gentle Park",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Men's Charcoal Grey Textured Blazer",
+    "oldPrice": 5991,
+    "newPrice": 4194,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://gentlepark.com/products/productsmens-charcoal-grey-textured-cotton-mixed-blazer",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1066
+  },
+  {
+    "shopName": "Gentle Park",
+    "brand": "Gentle Park",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Men's Navy Blue Quarter-Zip Sweater High Neck",
+    "oldPrice": 2091,
+    "newPrice": 1464,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://gentlepark.com/products/productsmens-navy-blue-quarter-zip-cotton-mixed-sweater-high-neck",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1067
+  },
+  {
+    "shopName": "Gentle Park",
+    "brand": "Gentle Park",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Men's Charcoal Black Herringbone Blazer",
+    "oldPrice": 5991,
+    "newPrice": 4194,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://gentlepark.com/products/productsmens-charcoal-black-herringbone-cotton-mixed-blazer",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1068
+  },
+  {
+    "shopName": "Gentle Park",
+    "brand": "Gentle Park",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Men's Lavender Micro-Striped Formal Shirt Full",
+    "oldPrice": 2191,
+    "newPrice": 1534,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://gentlepark.com/products/productsmens-lavender-micro-striped-cotton-mixed-formal-shirt-full",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1069
+  },
+  {
+    "shopName": "Gentle Park",
+    "brand": "Gentle Park",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Men's Midnight Navy Formal Shirt Full",
+    "oldPrice": 2191,
+    "newPrice": 1534,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://gentlepark.com/products/productsmens-midnight-navy-cotton-mixed-formal-shirt-full",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1070
+  },
+  {
+    "shopName": "Gentle Park",
+    "brand": "Gentle Park",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Men's Navy Blue Textured Formal Shirt Full",
+    "oldPrice": 2391,
+    "newPrice": 1673,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://gentlepark.com/products/productsmens-navy-blue-textured-cotton-mixed-formal-shirt-full",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1071
+  },
+  {
+    "shopName": "Gentle Park",
+    "brand": "Gentle Park",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Shirt",
+    "title": "Men's White Micro-Patterned Formal Shirt Full",
+    "oldPrice": 2491,
+    "newPrice": 1744,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://gentlepark.com/products/productsmens-white-micro-patterned-cotton-mixed-formal-shirt-full",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1072
+  },
+  {
+    "shopName": "Gentle Park",
+    "brand": "Gentle Park",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Men's Slate Grey Men's Track Suite",
+    "oldPrice": 3491,
+    "newPrice": 2444,
+    "discountPercent": 30,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://gentlepark.com/products/productsmens-slate-grey-cotton-mixed-mens-track-suite",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked listing + product page fetch",
+    "isReal": true,
+    "id": 1073
+  },
+  {
+    "shopName": "Klubhaus",
+    "brand": "Klubhaus",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Panjabi",
+    "title": "Men's Panjabi",
+    "oldPrice": 6718,
+    "newPrice": 3359,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://klubhaus.com.bd/products/mens-panjabi-copy-78",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1074
+  },
+  {
+    "shopName": "Klubhaus",
+    "brand": "Klubhaus",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Panjabi",
+    "title": "Men's Panjabi",
+    "oldPrice": 3991,
+    "newPrice": 1995.5,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://klubhaus.com.bd/products/mens-panjabi-copy-75",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1075
+  },
+  {
+    "shopName": "Klubhaus",
+    "brand": "Klubhaus",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Comfortable Grey Printed 3 Piece Suit Klubhaus",
+    "oldPrice": 3991,
+    "newPrice": 1995.5,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://klubhaus.com.bd/products/womens-3-piece-suit-copy-78",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1076
+  },
+  {
+    "shopName": "Klubhaus",
+    "brand": "Klubhaus",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Women's 3 Piece Suit",
+    "oldPrice": 7536,
+    "newPrice": 3768,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://klubhaus.com.bd/products/womens-3-piece-suit-copy-39",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1077
+  },
+  {
+    "shopName": "Klubhaus",
+    "brand": "Klubhaus",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Women's 3 Piece Suit",
+    "oldPrice": 4082,
+    "newPrice": 2041,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://klubhaus.com.bd/products/womens-3-piece-suit-copy-67",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1078
+  },
+  {
+    "shopName": "Klubhaus",
+    "brand": "Klubhaus",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Women's 3 Piece Suit",
+    "oldPrice": 6355,
+    "newPrice": 3177.5,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://klubhaus.com.bd/products/womens-3-piece-suit-copy-65",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1079
+  },
+  {
+    "shopName": "Klubhaus",
+    "brand": "Klubhaus",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Women's 3 Piece Suit",
+    "oldPrice": 7264,
+    "newPrice": 3632,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://klubhaus.com.bd/products/womens-3-piece-suit-copy-35",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1080
+  },
+  {
+    "shopName": "Klubhaus",
+    "brand": "Klubhaus",
+    "city": "Online",
+    "area": "Online shop",
+    "category": "Dress",
+    "title": "Women's 3 Piece Suit",
+    "oldPrice": 8264,
+    "newPrice": 4132,
+    "discountPercent": 50,
+    "validFrom": null,
+    "validTo": null,
+    "sourceType": "Website",
+    "sourceUrl": "https://klubhaus.com.bd/products/womens-3-piece-suit-copy-46",
+    "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+    "lastChecked": "2026-12-28 15:02 (Asia/Dhaka)",
+    "method": "collector: robots-checked Shopify public collection feed (compare_at_price vs price, available variant)",
+    "isReal": true,
+    "id": 1081
+  }
+];
+var SAMPLE_OFFERS = [
+  {id:1, shopName:"Aarong", brand:"Aarong", city:"Dhaka", area:"Gulshan", category:"Panjabi", title:"Men's Cotton Panjabi — ঈদ কালেকশন", oldPrice:2850, newPrice:1995, validFrom:daysLater(-5), validTo:daysLater(6), sourceType:"Website", sourceUrl:"#", conditions:"Selected styles only. In-store & online.", lastChecked:today()},
+  {id:2, shopName:"Aarong", brand:"Aarong", city:"Chattogram", area:"GEC Circle", category:"Saree", title:"Half Silk Saree — তাঁত কালেকশন", oldPrice:6500, newPrice:4550, validFrom:daysLater(-2), validTo:daysLater(9), sourceType:"Website", sourceUrl:"#", conditions:"While stock lasts.", lastChecked:today()},
+  {id:3, shopName:"Bata", brand:"Bata", city:"Dhaka", area:"Bashundhara City", category:"Shoes", title:"Men's Leather Formal Shoes", oldPrice:3999, newPrice:2799, validFrom:daysLater(-4), validTo:daysLater(4), sourceType:"Website", sourceUrl:"#", conditions:"Selected models. Exchange within 7 days.", lastChecked:today()},
+  {id:4, shopName:"Bata", brand:"Bata", city:"Khulna", area:"Khulna Sadar", category:"Shoes", title:"Women's Sandal — Clearance", oldPrice:1899, newPrice:1139, validFrom:daysLater(0), validTo:daysLater(3), sourceType:"Website", sourceUrl:"#", conditions:"Clearance stock, sizes limited.", lastChecked:today()},
+  {id:5, shopName:"Apex", brand:"Apex", city:"Rajshahi", area:"Shaheb Bazar", category:"Shoes", title:"Running Shoes — Sports Sale", oldPrice:3490, newPrice:2443, validFrom:daysLater(-6), validTo:daysLater(7), sourceType:"Website", sourceUrl:"#", conditions:"Online & outlet both.", lastChecked:today()},
+  {id:6, shopName:"Infinity Mega Mall", brand:"Infinity", city:"Dhaka", area:"Banani", category:"Jeans", title:"Slim Fit Denim Jeans", oldPrice:2450, newPrice:1470, validFrom:daysLater(-3), validTo:daysLater(5), sourceType:"Website", sourceUrl:"#", conditions:"Buy 1 get 40% off on selected denim.", lastChecked:today()},
+  {id:7, shopName:"Infinity Mega Mall", brand:"Infinity", city:"Sylhet", area:"Zindabazar", category:"Shirt", title:"Formal Shirt — 2টা কিনলে ছাড়", oldPrice:1850, newPrice:1295, validFrom:daysLater(-1), validTo:daysLater(8), sourceType:"Facebook", sourceUrl:"#", conditions:"In-store only.", lastChecked:today()},
+  {id:8, shopName:"Rise", brand:"Rise", city:"Dhaka", area:"Uttara", category:"Jeans", title:"Stretch Skinny Jeans — Winter Sale", oldPrice:1990, newPrice:1194, validFrom:daysLater(-5), validTo:daysLater(2), sourceType:"Website", sourceUrl:"#", conditions:"Winter sale, selected items.", lastChecked:today()},
+  {id:9, shopName:"Yellow", brand:"Yellow", city:"Chattogram", area:"Khulshi", category:"Dress", title:"Women's Kurti Dress", oldPrice:3200, newPrice:2240, validFrom:daysLater(-7), validTo:daysLater(10), sourceType:"Website", sourceUrl:"#", conditions:"New season offer.", lastChecked:today()},
+  {id:10, shopName:"Sailor", brand:"Sailor", city:"Jashore", area:"Jashore Sadar", category:"Panjabi", title:"Premium Panjabi — জুমা কালেকশন", oldPrice:2750, newPrice:1925, validFrom:daysLater(-2), validTo:daysLater(6), sourceType:"Website", sourceUrl:"#", conditions:"All outlets.", lastChecked:today()},
+  {id:11, shopName:"Ecstasy", brand:"Ecstasy", city:"Dhaka", area:"Dhanmondi", category:"Shirt", title:"Casual Checked Shirt", oldPrice:1650, newPrice:990, validFrom:daysLater(-4), validTo:daysLater(4), sourceType:"Website", sourceUrl:"#", conditions:"Flat 40% on selected shirts.", lastChecked:today()},
+  {id:12, shopName:"Le Reve", brand:"Le Reve", city:"Cumilla", area:"Kandirpar", category:"Dress", title:"Three Piece Dress Set", oldPrice:4200, newPrice:2940, validFrom:daysLater(-8), validTo:daysLater(11), sourceType:"Facebook", sourceUrl:"#", conditions:"Order via page inbox.", lastChecked:today()},
+  {id:13, shopName:"Richman", brand:"Richman", city:"Bogura", area:"Satmatha", category:"Jeans", title:"Regular Fit Jeans — Denim Fest", oldPrice:2150, newPrice:1505, validFrom:daysLater(-3), validTo:daysLater(7), sourceType:"Website", sourceUrl:"#", conditions:"Denim fest offer.", lastChecked:today()},
+  {id:14, shopName:"Cats Eye", brand:"Cats Eye", city:"Dhaka", area:"Banani", category:"Shirt", title:"Premium Formal Shirt", oldPrice:2950, newPrice:2065, validFrom:daysLater(-6), validTo:daysLater(9), sourceType:"Website", sourceUrl:"#", conditions:"Selected colours.", lastChecked:today()},
+  {id:15, shopName:"Twelve", brand:"Twelve", city:"Jashore", area:"MK Road", category:"Jeans", title:"Cargo Jeans — New Arrival Offer", oldPrice:1890, newPrice:1323, validFrom:daysLater(-2), validTo:daysLater(5), sourceType:"Instagram", sourceUrl:"#", conditions:"DM to order.", lastChecked:today()},
+  {id:16, shopName:"Daraz (sample seller)", brand:"", city:"Online", area:"সারা দেশে delivery", category:"Jeans", title:"Men's Stretch Jeans — 11.11 Sale", oldPrice:1299, newPrice:649, validFrom:daysLater(0), validTo:daysLater(1), sourceType:"Daraz", sourceUrl:"#", conditions:"Delivery charge আলাদা। Seller rating দেখে কিনুন।", lastChecked:today()},
+  {id:17, shopName:"Cartup (sample seller)", brand:"", city:"Online", area:"সারা দেশে delivery", category:"Shoes", title:"Sneakers — Flash Sale", oldPrice:2499, newPrice:1499, validFrom:daysLater(-1), validTo:daysLater(2), sourceType:"Cartup", sourceUrl:"#", conditions:"Flash sale, limited stock.", lastChecked:today()},
+  {id:18, shopName:"Noakhali Fashion House", brand:"", city:"Noakhali", area:"Maijdee", category:"Saree", title:"Jamdani Saree — বিয়ের মৌসুম", oldPrice:8500, newPrice:5950, validFrom:daysLater(-9), validTo:daysLater(12), sourceType:"Facebook", sourceUrl:"#", conditions:"Page-এ message করে order করুন।", lastChecked:today()},
+  {id:19, shopName:"Feni Style Corner", brand:"", city:"Feni", area:"Trunk Road", category:"Dress", title:"Girls' Frock Dress", oldPrice:1450, newPrice:870, validFrom:daysLater(-4), validTo:daysLater(6), sourceType:"Instagram", sourceUrl:"#", conditions:"Cash on delivery available.", lastChecked:today()},
+  {id:20, shopName:"Rangpur Panjabi Ghar", brand:"", city:"Rangpur", area:"Station Road", category:"Panjabi", title:"Handloom Panjabi — হাতে বোনা", oldPrice:1650, newPrice:1155, validFrom:daysLater(-5), validTo:daysLater(8), sourceType:"Facebook", sourceUrl:"#", conditions:"In-store & page order.", lastChecked:today()},
+  {id:21, shopName:"Barishal Saree Bitan", brand:"", city:"Barishal", area:"Sadar Road", category:"Saree", title:"Cotton Saree — গরমের আরাম", oldPrice:2200, newPrice:1540, validFrom:daysLater(-7), validTo:daysLater(10), sourceType:"Facebook", sourceUrl:"#", conditions:"Selected designs.", lastChecked:today()},
+  {id:22, shopName:"Mymensingh Shoe Gallery", brand:"", city:"Mymensingh", area:"Ganginarpar", category:"Shoes", title:"School Shoes — Back to School", oldPrice:1150, newPrice:805, validFrom:daysLater(-10), validTo:daysLater(13), sourceType:"Facebook", sourceUrl:"#", conditions:"Kids sizes only.", lastChecked:today()},
+  {id:23, shopName:"Narayanganj Denim Point", brand:"", city:"Narayanganj", area:"Chashara", category:"Jeans", title:"Export Quality Jeans", oldPrice:1600, newPrice:960, validFrom:daysLater(-3), validTo:daysLater(3), sourceType:"Instagram", sourceUrl:"#", conditions:"Export surplus, sizes limited.", lastChecked:today()}
+];
+/* ================= end sample data ================= */
+var OFFERS = REAL_OFFERS.concat(SAMPLE_OFFERS);
+
+var state = { brand:"", category:"", search:"", city:"All", sort:"discount" };
+var BRAND_COLORS = ["#006a4e","#b91c1c","#1d4ed8","#7c3aed","#b45309","#0f766e","#be185d","#374151","#15803d","#9a3412","#4338ca","#a21caf"];
+
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function taka(n){ return "৳" + Number(n).toLocaleString("en-IN"); }
+function discountPct(o){ return Math.round((1 - o.newPrice / o.oldPrice) * 100); }
+function daysLeft(o){
+  if (!o.validTo) return null;
+  var end = new Date(o.validTo + "T23:59:59");
+  return Math.ceil((end - new Date()) / 86400000);
+}
+function expiryText(o){
+  if (!o.validTo) return "মেয়াদ shop-এর page-এ দেখুন";
+  var d = daysLeft(o);
+  if (d < 0) return "মেয়াদ শেষ";
+  if (d === 0) return "আজই শেষ দিন!";
+  if (d === 1) return "আর ১ দিন বাকি";
+  return "আর " + d + " দিন বাকি";
+}
+var BN_DIGITS = ["০","১","২","৩","৪","৫","৬","৭","৮","৯"];
+var BN_MONTHS = ["জানুয়ারি","ফেব্রুয়ারি","মার্চ","এপ্রিল","মে","জুন","জুলাই","আগস্ট","সেপ্টেম্বর","অক্টোবর","নভেম্বর","ডিসেম্বর"];
+function bnNum(n){ return String(n).replace(/[0-9]/g, function(d){ return BN_DIGITS[Number(d)]; }); }
+function parseDate(iso){ var p = iso.split("-"); return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2])); }
+function validityText(o){
+  if (!o.validTo) return "মেয়াদ shop-এর page-এ দেখুন";
+  var from = parseDate(o.validFrom), to = parseDate(o.validTo);
+  if (from.getFullYear() === to.getFullYear() && from.getMonth() === to.getMonth()){
+    return bnNum(from.getDate()) + "–" + bnNum(to.getDate()) + " " + BN_MONTHS[to.getMonth()] + " পর্যন্ত";
+  }
+  return bnNum(from.getDate()) + " " + BN_MONTHS[from.getMonth()] + " – " +
+         bnNum(to.getDate()) + " " + BN_MONTHS[to.getMonth()] + " পর্যন্ত";
+}
+function validityFullText(o){
+  if (!o.validTo) return "shop মেয়াদের তারিখ জানায়নি — page-এ দেখুন";
+  var from = parseDate(o.validFrom), to = parseDate(o.validTo);
+  function full(d){ return bnNum(d.getDate()) + " " + BN_MONTHS[d.getMonth()] + " " + bnNum(d.getFullYear()); }
+  return full(from) + " – " + full(to);
+}
+function thumbColor(o){
+  var i = BRANDS.indexOf(o.brand);
+  if (i >= 0) return BRAND_COLORS[i % BRAND_COLORS.length];
+  var sum = 0; for (var k=0;k<o.shopName.length;k++) sum += o.shopName.charCodeAt(k);
+  return BRAND_COLORS[sum % BRAND_COLORS.length];
+}
+
+/* ---------- Brand tiles ---------- */
+function renderBrands(){
+  var grid = document.getElementById("brandGrid");
+  grid.innerHTML = BRANDS.map(function(b, i){
+    var count = OFFERS.filter(function(o){ return o.brand === b; }).length;
+    var info = BRAND_INFO[b];
+    var avatar = '<div class="brand-avatar" style="background:' + BRAND_COLORS[i % BRAND_COLORS.length] +
+      (info ? ';display:none' : '') + '">' + esc(b.charAt(0)) + "</div>";
+    var logo = info
+      ? '<img class="brand-logo" alt="' + esc(b) + ' logo" loading="lazy" ' +
+        'src="https://www.google.com/s2/favicons?domain=' + esc(info.domain) + '&sz=128" ' +
+        'onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'">'
+      : "";
+    var siteLink = info
+      ? '<a class="brand-site-link" href="' + esc(info.url) + '" target="_blank" rel="noopener" ' +
+        'title="' + esc(b) + ' official website" aria-label="' + esc(b) + ' official website">↗</a>'
+      : "";
+    return '<div class="brand-tile' + (state.brand === b ? " active" : "") + '" data-brand="' + esc(b) +
+      '" role="button" tabindex="0" aria-label="Filter by ' + esc(b) + '">' +
+      siteLink + logo + avatar +
+      '<div class="brand-name">' + esc(b) + "</div>" +
+      '<div class="brand-count">' + count + " offer</div></div>";
+  }).join("");
+  Array.prototype.forEach.call(grid.querySelectorAll(".brand-tile"), function(tile){
+    function toggle(){
+      var b = tile.getAttribute("data-brand");
+      state.brand = (state.brand === b) ? "" : b;
+      renderAll();
+      document.getElementById("offers").scrollIntoView({behavior:"smooth"});
+    }
+    tile.addEventListener("click", function(e){
+      if (e.target.closest(".brand-site-link")) return; /* official-site link opens separately */
+      toggle();
+    });
+    tile.addEventListener("keydown", function(e){
+      if (e.key === "Enter" || e.key === " "){ e.preventDefault(); toggle(); }
+    });
+  });
+}
+
+/* ---------- Category chips ---------- */
+function renderCategories(){
+  var row = document.getElementById("categoryChips");
+  row.innerHTML = CATEGORIES.map(function(c){
+    return '<button type="button" class="chip' + (state.category === c ? " active" : "") + '" data-cat="' + esc(c) + '">' + esc(c) + "</button>";
+  }).join("");
+  Array.prototype.forEach.call(row.querySelectorAll(".chip"), function(chip){
+    chip.addEventListener("click", function(){
+      var c = chip.getAttribute("data-cat");
+      state.category = (state.category === c) ? "" : c;
+      renderAll();
+      document.getElementById("offers").scrollIntoView({behavior:"smooth"});
+    });
+  });
+}
+
+/* "Shop-এ যান" deep-links to the exact offer page (sourceUrl).
+   Sample offers have sourceUrl "#" — those buttons must not navigate. */
+function visitBtn(o){
+  if (o.sourceUrl && o.sourceUrl !== "#"){
+    return '<a class="visit-btn" href="' + esc(o.sourceUrl) + '" target="_blank" rel="noopener">Shop-এ যান / Visit shop</a>';
+  }
+  return '<a class="visit-btn" href="#" data-sample-link="1" title="Sample data — আসল offer link collector বসাবে">Shop-এ যান / Visit shop</a>';
+}
+document.addEventListener("click", function(e){
+  var a = e.target.closest("[data-sample-link]");
+  if (a) e.preventDefault();
+});
+
+/* ---------- Offers ---------- */
+function filteredOffers(){
+  var q = state.search.trim().toLowerCase();
+  var list = OFFERS.filter(function(o){
+    if (state.brand && o.brand !== state.brand) return false;
+    if (state.category && o.category !== state.category) return false;
+    if (state.city !== "All" && o.city !== state.city) return false;
+    if (q){
+      var hay = (o.shopName + " " + o.brand + " " + o.category + " " + o.title + " " + o.city + " " + o.area).toLowerCase();
+      if (hay.indexOf(q) === -1) return false;
+    }
+    return true;
+  });
+  list.sort(function(a, b){
+    if (!!b.isReal !== !!a.isReal) return b.isReal ? 1 : -1; /* real offers first */
+    if (state.sort === "price") return a.newPrice - b.newPrice;
+    if (state.sort === "ending"){
+      var da = daysLeft(a), db = daysLeft(b);
+      if (da === null && db === null) return 0;
+      if (da === null) return 1;
+      if (db === null) return -1;
+      return da - db;
+    }
+    return discountPct(b) - discountPct(a);
+  });
+  return list;
+}
+
+function renderOffers(){
+  var list = filteredOffers();
+  var grid = document.getElementById("offerGrid");
+  document.getElementById("emptyState").style.display = list.length ? "none" : "block";
+  var parts = [];
+  if (state.brand) parts.push(state.brand);
+  if (state.category) parts.push(state.category);
+  if (state.city !== "All") parts.push(state.city);
+  if (state.search.trim()) parts.push('"' + state.search.trim() + '"');
+  document.getElementById("resultCount").textContent =
+    list.length + "টা offer পাওয়া গেছে" + (parts.length ? " — " + parts.join(" · ") : "");
+
+  grid.innerHTML = list.map(function(o){
+    return '<article class="offer-card" data-id="' + o.id + '">' +
+      '<div class="offer-thumb" style="background:linear-gradient(135deg,' + thumbColor(o) + ',' + thumbColor(o) + 'cc)">' +
+        '<span class="discount-badge">-' + discountPct(o) + '%</span>' +
+        '<span class="source-badge">' + esc(o.sourceType) + "</span>" +
+        (o.isReal ? '<span class="real-badge">আসল অফার — যাচাই করা</span>' : '') +
+        esc(o.category) +
+      "</div>" +
+      '<div class="offer-body">' +
+        '<div class="offer-shop">' + esc(o.shopName) + "</div>" +
+        '<div class="offer-title">' + esc(o.title) + "</div>" +
+        '<div class="offer-meta">' + esc(o.city) + " · " + esc(o.area) + "</div>" +
+        '<div class="price-row"><span class="old-price">' + taka(o.oldPrice) + '</span>' +
+        '<span class="new-price">' + taka(o.newPrice) + "</span></div>" +
+        '<div class="expiry">' + (o.validTo ? 'অফার: ' + validityText(o) + " · " + expiryText(o) : expiryText(o)) + "</div>" +
+        visitBtn(o) +
+      "</div></article>";
+  }).join("");
+
+  Array.prototype.forEach.call(grid.querySelectorAll(".offer-card"), function(card){
+    card.addEventListener("click", function(e){
+      if (e.target.closest(".visit-btn")) return;
+      openModal(Number(card.getAttribute("data-id")));
+    });
+  });
+}
+
+/* ---------- Modal ---------- */
+function openModal(id){
+  var o = OFFERS.filter(function(x){ return x.id === id; })[0];
+  if (!o) return;
+  document.getElementById("modalContent").innerHTML =
+    "<h3>" + esc(o.title) + "</h3>" +
+    '<div class="offer-meta">' + esc(o.shopName) + " · " + esc(o.city) + ", " + esc(o.area) + "</div>" +
+    '<div class="price-row"><span class="old-price">' + taka(o.oldPrice) + '</span>' +
+    '<span class="new-price">' + taka(o.newPrice) + "</span>" +
+    '<span class="discount-badge" style="position:static">-' + discountPct(o) + "%</span></div>" +
+    "<dl>" +
+      "<dt>Category</dt><dd>" + esc(o.category) + "</dd>" +
+      "<dt>Source</dt><dd>" + esc(o.sourceType) + "</dd>" +
+      "<dt>অফারের মেয়াদ</dt><dd>" + validityFullText(o) + " (" + expiryText(o) + ")</dd>" +
+      "<dt>শর্ত</dt><dd>" + esc(o.conditions) + "</dd>" +
+      "<dt>শেষ যাচাই</dt><dd>" + esc(o.lastChecked) + "</dd>" +
+    "</dl>" +
+    visitBtn(o) +
+    '<p class="offer-meta" style="margin-top:10px">' + (o.isReal ? 'আসল অফার — ' + esc(o.lastChecked) + ' যাচাই করা। দাম বদলাতে পারে, কেনার আগে shop-এর page-এ দেখে নিন।' : 'Sample data — আসল offer নয়।') + ' কেনাকাটা shop-এর নিজের website/page-এ হবে।</p>';
+  document.getElementById("modalOverlay").classList.add("open");
+}
+function closeModal(){ document.getElementById("modalOverlay").classList.remove("open"); }
+document.getElementById("modalClose").addEventListener("click", closeModal);
+document.getElementById("modalOverlay").addEventListener("click", function(e){
+  if (e.target === this) closeModal();
+});
+document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeModal(); });
+
+/* ---------- Controls ---------- */
+function fillSelect(id, values, skipFirst){
+  var sel = document.getElementById(id);
+  sel.innerHTML = values.filter(function(v){ return !(skipFirst && v === "All"); })
+    .map(function(v){ return '<option value="' + esc(v) + '">' + esc(v) + "</option>"; }).join("");
+}
+fillSelect("citySelect", CITIES, false);
+fillSelect("subCity", CITIES, true);
+fillSelect("subCategory", CATEGORIES, false);
+
+document.getElementById("citySelect").addEventListener("change", function(){ state.city = this.value; renderOffers(); });
+document.getElementById("sortSelect").addEventListener("change", function(){ state.sort = this.value; renderOffers(); });
+document.getElementById("searchInput").addEventListener("input", function(){ state.search = this.value; renderOffers(); });
+document.getElementById("clearFilters").addEventListener("click", function(){
+  state = { brand:"", category:"", search:"", city:"All", sort:"discount" };
+  document.getElementById("searchInput").value = "";
+  document.getElementById("citySelect").value = "All";
+  document.getElementById("sortSelect").value = "discount";
+  renderAll();
+});
+
+/* ---------- Forms (local only, no backend yet) ---------- */
+document.getElementById("alertForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var kw = document.getElementById("alertKeyword").value.trim();
+  var msg = document.getElementById("alertSuccess");
+  msg.textContent = "ধন্যবাদ! “" + kw + "”-এ discount এলে আপনাকে জানানো হবে। (Prototype — এখনো আসল alert পাঠানো হয় না।)";
+  msg.style.display = "block";
+  this.reset();
+});
+document.getElementById("submitForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var shop = document.getElementById("subShop").value.trim();
+  var msg = document.getElementById("submitSuccess");
+  msg.textContent = "ধন্যবাদ, " + shop + "! আপনার offer জমা হয়েছে — যাচাইয়ের পর প্রকাশ হবে। (Prototype — data এখনো কোথাও পাঠানো হয় না।)";
+  msg.style.display = "block";
+  this.reset();
+});
+
+function renderAll(){ renderBrands(); renderCategories(); renderOffers(); }
+renderAll();
+</script>
+</body>
+</html>
