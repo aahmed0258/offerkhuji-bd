@@ -219,10 +219,87 @@
     </div>
   </section>
 
-  <!-- 4. Gadget + Jewellery coming soon -->
+
+  <!-- Gadget -->
+  <section id="gadgetOffers">
+    <h2>📱 Gadget Offers — গ্যাজেট অফার</h2>
+    <p class="sub">Mobile phone, headphone, power bank, accessories — যাচাই করা discount, click করলেই shop-এর page-এ।</p>
+    <div class="chip-row" id="gadgetCatChips"></div>
+    <p class="result-count" id="gadgetResultCount"></p>
+    <div class="offer-grid" id="gadgetGrid"></div>
+    <div class="empty" id="gadgetEmpty" style="display:none">এই category-তে এখন কোনো offer নেই।</div>
+  </section>
+
+  <!-- Card & MFS -->
+  <section id="cardOffers">
+    <h2>💳 Card &amp; MFS Offers — কার্ড ও মোবাইল ব্যাংকিং অফার</h2>
+    <p class="sub">ব্যাংক credit/debit card আর bKash, Nagad, Upay, Rocket-এর BOGO, cashback, discount offer — ব্যাংক অনুযায়ী সাজানো, click করলেই official page-এ।</p>
+    <div class="chip-row" id="cardProviderChips"></div>
+    <div class="chip-row" id="cardTypeChips" style="margin-top:8px"></div>
+    <p class="result-count" id="cardResultCount"></p>
+    <div id="cardOfferGrid"></div>
+    <div class="empty" id="cardEmptyState" style="display:none">এই filter-এ কোনো card/MFS offer নেই।</div>
+  </section>
+
+  <!-- Restaurant -->
+  <section id="restaurantOffers">
+    <h2>🍽️ Restaurant Offers — রেস্টুরেন্ট অফার</h2>
+    <p class="sub">Discount, BOGO, platter, buffet — শহর অনুযায়ী খুঁজুন, click করলেই official page-এ।</p>
+    <div class="chip-row" id="restCityChips"></div>
+    <div class="chip-row" id="restTypeChips" style="margin-top:8px"></div>
+    <p class="result-count" id="restResultCount"></p>
+    <div class="offer-grid" id="restOfferGrid"></div>
+    <div class="empty" id="restEmptyState" style="display:none">এই filter-এ কোনো restaurant offer নেই।</div>
+  </section>
+
+  <!-- Resort & Hotel -->
+  <section id="resortOffers">
+    <h2>🏨 Resort &amp; Hotel Offers — রিসোর্ট ও হোটেল অফার</h2>
+    <p class="sub">Stay, package আর hotel dining offer — tourist spot অনুযায়ী খুঁজুন।</p>
+    <div class="chip-row" id="resortPlaceChips"></div>
+    <div class="chip-row" id="resortTypeChips" style="margin-top:8px"></div>
+    <p class="result-count" id="resortResultCount"></p>
+    <div class="offer-grid" id="resortOfferGrid"></div>
+    <div class="empty" id="resortEmptyState" style="display:none">এই filter-এ কোনো resort/hotel offer নেই।</div>
+  </section>
+
+  <!-- Transport -->
+  <section id="transportOffers">
+    <h2>✈️ Transport Offers — টিকিট ও যাতায়াত অফার</h2>
+    <p class="sub">Plane, bus, train, ship ticket-এর offer — click করলেই official page-এ।</p>
+    <div class="chip-row" id="transTypeChips"></div>
+    <p class="result-count" id="transResultCount"></p>
+    <div class="offer-grid" id="transOfferGrid"></div>
+    <div class="empty" id="transEmptyState" style="display:none">এই filter-এ কোনো transport offer নেই।</div>
+  </section>
+
+  <!-- All fashion offers -->
+  <section id="offers">
+    <h2>👕 সব Offer — All Discounts</h2>
+    <p class="sub">সব fashion brand-এর চলমান discount — শহর ও sort বেছে নিন।</p>
+    <div class="filter-bar">
+      <label>শহর <select id="citySelect"></select></label>
+      <label>Sort <select id="sortSelect">
+        <option value="discount">সবচেয়ে বড় discount</option>
+        <option value="price">সবচেয়ে কম দাম</option>
+        <option value="ending">শেষ হতে চলেছে</option>
+      </select></label>
+      <button type="button" class="clear-btn" id="clearFilters">Filter মুছুন</button>
+    </div>
+    <p class="result-count" id="resultCount"></p>
+    <div class="offer-grid" id="offerGrid"></div>
+    <div class="empty" id="emptyState" style="display:none">কোনো offer পাওয়া যায়নি — filter বদলে দেখুন।</div>
+  </section>
+
+  <!-- Jewellery coming soon + alert -->
   <section id="comingSoon">
     <h2>আসছে শীঘ্রই</h2>
     <div class="soon-grid">
+      <div class="soon-card"><div class="soon-badge">💎 Jewellery</div><p>সোনা ও diamond jewellery-র discount offer শীঘ্রই আসছে।</p></div>
+    </div>
+    <form class="form-card" id="alertForm" style="margin-top:16px">
+      <div class="field"><label for="alertKeyword">কোন জিনিসের discount এলে জানতে চান?</label>
+      <input id="alertKeyword" placeholder="যেমন: jeans, buffet, Cox's Bazar hotel" required></div>
       <button class="submit-btn" type="submit">Alert চালু করুন</button>
       <div class="success-msg" id="alertSuccess"></div>
     </form>
@@ -3536,7 +3613,7 @@ function renderGadget(){
   }).join("");
 }
 renderGadget();
-fetch("https://raw.githubusercontent.com/aahmed0258/offerkhuji-bd/main/collector/gadget_offers.json",{cache:"no-cache"})
+if (window.fetch) fetch("https://raw.githubusercontent.com/aahmed0258/offerkhuji-bd/main/collector/gadget_offers.json",{cache:"no-cache"})
   .then(function(r){ return r.ok ? r.json() : null; })
   .then(function(d){ if (d && Array.isArray(d.offers) && d.offers.length){ GADGET_OFFERS = d.offers; renderGadget(); } })
   .catch(function(){});
