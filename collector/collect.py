@@ -2,7 +2,7 @@
 """
 OfferKhuji BD — real-offer collector (free, Python stdlib only).
 
-Fetches ~24 Bangladeshi brand websites gently:
+Fetches ~46 Bangladeshi brand websites gently:
 - robots.txt checked first (and per product/feed URL) and respected;
   a site whose robots.txt disallows a path is never fetched there.
 - ~1 request/second, few pages per site, honest user-agent,
@@ -104,6 +104,55 @@ SITES = [
      "listings": ["https://www.aranya.com.bd/"]},
     {"brand": "Sadakalo", "base": "http://sadakalo.net",
      "listings": ["http://sadakalo.net"]},
+    # --- batch 2 (2026-12-28): remaining CSV brands + discovered popular
+    # brands. Domains verified from brands' own posts/search:
+    # fabrilife.com, blucheez.fashion, adjectivebd.com, noirbd.com,
+    # saralifestyle.com, rang-bd.com, lubnanbd.com, ilyn.global,
+    # jatrabangladesh.com, sogo.com.bd, peplos.shop. ---
+    {"brand": "Fabrilife", "base": "https://fabrilife.com/",
+     "listings": ["https://fabrilife.com/shop/men"]},
+    {"brand": "Blucheez", "base": "https://blucheez.fashion/", "adapter": "shopify_json",
+     "listings": ["https://blucheez.fashion/collections/sale/products.json?limit=24"]},
+    {"brand": "Adjective", "base": "https://adjectivebd.com/",
+     "listings": ["https://adjectivebd.com/shop/"]},
+    {"brand": "Noir", "base": "https://noirbd.com/",
+     "listings": ["https://noirbd.com/kurta"]},
+    {"brand": "SaRa Lifestyle", "base": "https://saralifestyle.com/",
+     "listings": ["https://saralifestyle.com/"]},
+    {"brand": "Rang", "base": "https://www.rang-bd.com/",
+     "listings": ["https://www.rang-bd.com/collections"]},
+    {"brand": "Lubnan", "base": "https://lubnanbd.com/",
+     "listings": ["https://lubnanbd.com/product-category/flat-50-sale/"]},
+    {"brand": "ILLIYEEN", "base": "https://www.ilyn.global/",
+     "listings": ["https://www.ilyn.global/"]},
+    {"brand": "Jatra", "base": "https://www.jatrabangladesh.com/",
+     "listings": ["https://www.jatrabangladesh.com/"]},
+    {"brand": "SOGO", "base": "https://sogo.com.bd/",
+     "listings": ["https://sogo.com.bd/shop?category=winter"]},
+    {"brand": "Nogordola", "base": "http://www.nogordolabd.com/",
+     "listings": ["http://www.nogordolabd.com/"]},
+    {"brand": "NogorPolli", "base": "https://www.nogorpolli.com/",
+     "listings": ["https://www.nogorpolli.com/shop/"]},
+    {"brand": "Grameen Uniqlo", "base": "https://www.grameenuniqlo.com/",
+     "listings": ["https://www.grameenuniqlo.com/"]},
+    {"brand": "Menz Klub", "base": "https://www.menzklub.com/",
+     "listings": ["https://www.menzklub.com/"]},
+    {"brand": "Mens World", "base": "https://mensworld.com.bd/",
+     "listings": ["https://mensworld.com.bd/shop"]},
+    {"brand": "Westecs", "base": "http://westecs.com/",
+     "listings": ["http://westecs.com/"]},
+    {"brand": "Smartex", "base": "https://smartex-bd.com/",
+     "listings": ["https://smartex-bd.com/product-category/men-wear/"]},
+    {"brand": "Fit Elegance", "base": "https://fitelegance.com/",
+     "listings": ["https://fitelegance.com/category/men-collection/shirt/"]},
+    {"brand": "Lavender", "base": "https://www.lavenderbd.com/",
+     "listings": ["https://www.lavenderbd.com/"]},
+    {"brand": "Nabila", "base": "http://www.nabila.com.bd/",
+     "listings": ["http://www.nabila.com.bd/"]},
+    {"brand": "Peplos", "base": "https://peplos.shop/",
+     "listings": ["https://peplos.shop/product-category/men/"]},
+    {"brand": "Artisan Outfitters", "base": "https://theartisanclothing.com/",
+     "listings": ["https://theartisanclothing.com/"]},
 ]
 
 PRODUCT_LINK = re.compile(
@@ -306,7 +355,26 @@ def extract_prices(page_html):
             new, old = float(m.group(1)), float(m.group(2))
             if old > new > 0:
                 return old, new
-    # 4) A lone current price (JSON-LD/meta) is not a discount claim.
+    # 4) Explicit current/strike price elements (SOGO product pages):
+    #    id="productDetailCurrentPrice" + id="productDetailStrikePrice"
+    cur = re.search(r'id=["\']productDetailCurrentPrice["\'][^>]*>(.*?)</', page_html, re.I | re.S)
+    strike = re.search(r'id=["\']productDetailStrikePrice["\'][^>]*>(.*?)</', page_html, re.I | re.S)
+    if cur and strike:
+        new_v = amounts(strip_tags(cur.group(1)), bare=True)
+        old_v = amounts(strip_tags(strike.group(1)), bare=True)
+        if old_v and new_v and old_v[0] > new_v[0]:
+            return old_v[0], new_v[0]
+    # 5) JSON-LD offer price + ListPrice priceSpecification (Fabrilife):
+    #    "price":2450 ... "priceType":"https://schema.org/ListPrice","price":3300
+    list_m = re.search(r'"priceType"\s*:\s*"[^"]*(?:ListPrice|StrikethroughPrice)"\s*,\s*"price"\s*:\s*([\d.]+)', page_html)
+    if list_m:
+        before = page_html[:list_m.start()]
+        prices = re.findall(r'"price"\s*:\s*([\d.]+)', before)
+        if prices:
+            old_v, new_v = float(list_m.group(1)), float(prices[-1])
+            if old_v > new_v > 0:
+                return old_v, new_v
+    # 6) A lone current price (JSON-LD/meta) is not a discount claim.
     return None, None
 
 
@@ -332,7 +400,60 @@ def guess_category(title, product_type=""):
     return "Other"
 
 
-def make_offer(site, title, old, new, source_url, checked, method, product_type=""):
+def clean_image_url(raw, page_url):
+    """Absolute https image URL from the shop's own site/CDN, or None."""
+    if not raw:
+        return None
+    url = urllib.parse.urljoin(page_url, html.unescape(str(raw).strip()))
+    if url.startswith("http://"):
+        url = "https://" + url[7:]
+    if not url.startswith("https://"):
+        return None
+    if re.search(r"(logo|favicon|icon|placeholder|sprite|payment|bkash|"
+                 r"nagad|visa|mastercard|\.svg(\?|$))", url, re.I):
+        return None
+    return url
+
+
+def extract_image(page_html, page_url):
+    """Product photo: og:image / twitter:image / JSON-LD / img tags."""
+    for pattern in (
+            r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',
+            r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)',
+            r'"image"\s*:\s*\[?\s*"(https?:[^"]+)"',
+            r'"imageUrl"\s*:\s*"(https?:[^"]+)"',
+            r'"featured_image"\s*:\s*\{[^}]*"src"\s*:\s*"([^"]+)"'):
+        m = re.search(pattern, page_html, re.I)
+        if m:
+            url = clean_image_url(m.group(1).replace("\\/", "/"), page_url)
+            if url:
+                return url
+    # <img> tags: prefer product/upload paths, data-src/srcset aware
+    candidates = []
+    for tag in re.findall(r"(?is)<img\b[^>]*>", page_html):
+        src = None
+        for attr in ("data-src", "data-lazy-src", "data-original", "src"):
+            m = re.search(attr + r'=["\']([^"\']+)', tag, re.I)
+            if m and not m.group(1).startswith("data:"):
+                src = m.group(1)
+                break
+        if not src:
+            m = re.search(r'(?:data-)?srcset=["\']([^"\']+)', tag, re.I)
+            if m:
+                parts = [p.strip().split(" ")[0] for p in m.group(1).split(",")]
+                src = parts[-1] if parts else None
+        url = clean_image_url(src, page_url)
+        if url:
+            score = 2 if re.search(r"(product|upload|cdn|media|images?/)", url, re.I) else 0
+            candidates.append((score, url))
+    if candidates:
+        candidates.sort(key=lambda c: -c[0])
+        return candidates[0][1]
+    return None
+
+
+def make_offer(site, title, old, new, source_url, checked, method, product_type="", image_url=None):
     pct = round((1 - new / old) * 100)
     if not (1 <= pct <= 90) or not title:
         return None
@@ -350,6 +471,7 @@ def make_offer(site, title, old, new, source_url, checked, method, product_type=
         "validTo": None,
         "sourceType": "Website",
         "sourceUrl": source_url,
+        "imageUrl": image_url,
         "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
         "lastChecked": checked.strftime("%Y-%m-%d %H:%M") + " (Asia/Dhaka)",
         "method": method,
@@ -403,11 +525,18 @@ def collect_shopify_json(site, robots, report):
                 seen.add(key)
                 deep_link = urllib.parse.urljoin(
                     site["base"], "/products/" + product["handle"])
+                img = None
+                images = product.get("images") or []
+                if images and isinstance(images[0], dict):
+                    img = images[0].get("src")
+                if not img and isinstance(variant.get("featured_image"), dict):
+                    img = variant["featured_image"].get("src")
                 offer = make_offer(
                     site, title, old, new, deep_link, checked,
                     "collector: robots-checked Shopify public collection feed "
                     "(compare_at_price vs price, available variant)",
-                    product.get("product_type", ""))
+                    product.get("product_type", ""),
+                    clean_image_url(img, site["base"]))
                 if offer:
                     offers.append(offer)
                 break  # one offer per product
@@ -444,10 +573,12 @@ def extract_listing_offers(site, listing_html, listing_url, checked):
         old, new = extract_prices(segment)
         if old is None:
             continue
+        img = extract_image(window, listing_url) or extract_image(
+            listing_html[match.end():match.end() + 1200], listing_url)
         offer = make_offer(
             site, clean_title(title, site["brand"]), old, new, url, checked,
             "collector: robots-checked listing card (product page price "
-            "is JS-rendered; deep link from listing)")
+            "is JS-rendered; deep link from listing)", "", img)
         if offer:
             seen_urls.add(url)
             offers.append(offer)
@@ -503,7 +634,8 @@ def collect_html(site, robots, report):
             continue
         offer = make_offer(
             site, title, old, new, final_url, checked,
-            "collector: robots-checked listing + product page fetch")
+            "collector: robots-checked listing + product page fetch", "",
+            extract_image(page, final_url))
         if offer and not any(
                 o["title"] == offer["title"] and o["oldPrice"] == offer["oldPrice"]
                 and o["newPrice"] == offer["newPrice"] for o in offers):

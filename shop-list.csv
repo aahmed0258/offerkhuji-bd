@@ -9,9 +9,9 @@ Richman,brand,Dhaka; major cities; online,https://richmanbd.com/,verify (@richma
 Cats Eye,brand,Dhaka; online (verify outlets),https://www.catseye.com.bd/,verify,verify (@catseyebd per search),website_scrape,1,Menswear since 1980; robots.txt disallows /catalog/ product paths - do not collect product pages
 Twelve Clothing,brand,Dhaka; Jashore; online,https://twelvebd.com/,https://www.facebook.com/Twelvebd/,verify,website_scrape,1,Jashore outlet found; men/women/kids
 Easy Fashion,brand,Dhaka; online nationwide (verify outlets),https://easyfashion.com.bd/,verify (easyfashionltd.bd post found),verify,website_scrape,1,Affordable; jeans prices in FB comments
-Fabrilife,online,Online nationwide (verify outlets),verify (fabrilife.com per search),verify,verify,website_scrape,1,Graphic tees/streetwear
-Blucheez,brand,Dhaka; Khulna; online (verify),verify,verify (blucheezbd post found),verify,social_permission,1,Khulna opening found; denim/casual
-Adjective Bangladesh,brand,Khulna; online (verify),verify,verify (ADJECTIVE page post found),verify (@adjectivebangladesh per search),social_permission,1,Khulna outlet; jeans/cargo/streetwear; discount posts
+Fabrilife,online,Online nationwide (verify outlets),https://fabrilife.com/,verify,verify,website_scrape,1,Domain verified 2026-12-28; 8 offers collected (JSON-LD strikethrough price)
+Blucheez,brand,Dhaka; Khulna; online (verify),https://blucheez.fashion/,verify (blucheezbd post found),verify,website_scrape,1,"Domain verified from brand posts 2026-12-28; Shopify sale collection, 8 offers"
+Adjective Bangladesh,brand,Khulna; online (verify),https://adjectivebd.com/,verify (ADJECTIVE page post found),verify (@adjectivebangladesh per search),website_scrape,1,Domain verified from brand posts 2026-12-28; site returned 403 to collector - not bypassed
 Daraz Bangladesh,online,Online nationwide,https://www.daraz.com.bd,verify,verify,merchant_submit,2,"Marketplace; scraping likely restricted - use affiliate/API/permission; affiliate program exists (daraz.com.bd affiliate page, up to 12% per Daraz); Open Platform API is seller-only; do not scrape"
 PriyoShop,online,Online nationwide,https://www.priyoshop.com,verify,verify,website_scrape,2,Marketplace fashion
 Bagdoom,online,Online nationwide,https://www.bagdoom.com,verify,verify,website_scrape,2,Lifestyle/fashion; status verify
@@ -20,32 +20,32 @@ AjkerDeal,online,Online nationwide,verify (ajkerdeal.com.bd per search),verify,v
 Anjan's,brand,Dhaka; Barishal mentioned; online (verify outlets),http://www.anjans.com,verify (anjans.bd post found),verify (@anjansbd per search),website_scrape,2,Ethnic; sale posts with expiry - good extraction example; bot-challenge page on 2026-12-28 - not bypassed
 Kay Kraft,brand,Dhaka; online (verify outlets),https://www.kaykraft.com/,verify,verify (@kaykraftbd per search),website_scrape,2,Handloom/ethnic
 Dorjibari,brand,Dhaka; online (verify outlets),http://www.dorjibaribd.com/,verify,verify (@dorjibaribd per search),website_scrape,2,Panjabi/casual; domain variants in sources - verify; connection closed/no response 2026-12-28
-Rang,brand,Dhaka/Narayanganj; online (verify),verify (www.rang-bd.com per search),verify,verify,website_scrape,2,Handcrafted
+Rang,brand,Dhaka/Narayanganj; online (verify),https://www.rang-bd.com/,verify,verify,website_scrape,2,"Domain verified 2026-12-28; JS-rendered collections, no product links in HTML"
 Bishwo Rang,brand,Dhaka; online (verify),"verify (bishworang.com redirects to unrelated gambling site - DO NOT USE, checked 2026-12-28)",verify,verify,social_permission,2,Handloom; domain appears expired/hijacked
 Bibiana,brand,Dhaka; online (verify),verify (bibiana.com.bd / bibianabd.com conflict - verify),https://www.facebook.com/bibianaonline/,verify (@bibiana2001 per search),social_permission,2,Ethnic/bridal; price+discount in posts
-Noir,brand,Dhaka; online (verify),verify (www.noirbd.com per search),verify,verify,website_scrape,2,Jeans/chinos/shirts per search
-SaRa Lifestyle,brand,Dhaka; 15 stores reported (verify cities),verify (saralifestyle.com per search),verify,verify,website_scrape,2,Fast fashion; DHEU sub-brand
+Noir,brand,Dhaka; online (verify),https://www.noirbd.com/,verify,verify,website_scrape,2,"Domain verified from brand posts 2026-12-28; JS-rendered, no products in fetched HTML"
+SaRa Lifestyle,brand,Dhaka; 15 stores reported (verify cities),https://saralifestyle.com/,verify,verify,website_scrape,2,Domain verified from brand posts 2026-12-28; collector fetch blocked/disconnected
 Texmart,brand,Dhaka; online (verify),http://www.texmartfashion.com/,verify,verify,website_scrape,2,Giant Group; HTTP 403 on 2026-12-28
 Trendz,brand,Dhaka; online (verify),https://trendzbd.com/,verify,verify,website_scrape,2,Menswear
-Lubnan,brand,Dhaka; online (verify),verify (lubnanbd.com per old source),https://www.facebook.com/Lubnanbd/,verify,social_permission,2,Richman/Infinity group
+Lubnan,brand,Dhaka; online (verify),https://lubnanbd.com/,https://www.facebook.com/Lubnanbd/,verify,website_scrape,2,"Domain verified from brand posts 2026-12-28; flat-50-sale category, 8 offers"
 Tanjim,brand,Dhaka (verify),verify,https://www.facebook.com/tanjim74/,verify,social_permission,2,Ecstasy-related menswear
 RISE,brand,Dhaka; online (verify),https://www.rise-brand.com/,verify,verify,website_scrape,2,Streetwear; domain verified via search 2026-12-28 (Shopify); sale collection empty that day
 Deshal,brand,Dhaka; online (verify),https://deshal.net/,https://www.facebook.com/deshal.bd/,verify,website_scrape,2,Minimalist
 Aranya,brand,Dhaka; online (verify),https://www.aranya.com.bd/,verify,verify,website_scrape,3,"Ethnic/craft; /shop/ returned 404 on 2026-12-28, base loads JS shell"
-Jatra,brand,Dhaka; online (verify),verify (jatrabangladesh.com per search),https://www.facebook.com/JatraWorld/,verify,social_permission,3,Ethnic/lifestyle
-Nogordola,brand,Dhaka; online (verify),http://www.nogordolabd.com/,https://www.facebook.com/nogordolaBD/,verify,website_scrape,3,Ethnic
+Jatra,brand,Dhaka; online (verify),https://www.jatrabangladesh.com/,https://www.facebook.com/JatraWorld/,verify,website_scrape,3,"Domain per search 2026-12-28; JS-rendered, no products in fetched HTML"
+Nogordola,brand,Dhaka; online (verify),http://www.nogordolabd.com/,https://www.facebook.com/nogordolaBD/,verify,website_scrape,3,Ethnic; collector fetch failed/disconnected 2026-12-28
 NogorPolli,online,Online (verify),https://www.nogorpolli.com/,verify,verify,website_scrape,3,Ladies dress per search
 Sadakalo,brand,Dhaka; online (verify),http://sadakalo.net,verify,verify,website_scrape,3,Black-white ethnic; HTTP 523 (origin down) 2026-12-28
-Grameen Uniqlo,brand,Dhaka; online (verify current status),https://www.grameenuniqlo.com,verify,verify,website_scrape,3,Verify still operating
+Grameen Uniqlo,brand,Dhaka; online (verify current status),https://www.grameenuniqlo.com,verify,verify,website_scrape,3,Verify still operating; collector fetch failed/disconnected 2026-12-28
 Gentle Park,brand,Dhaka; online (verify),https://gentlepark.com,verify,verify,website_scrape,3,Menswear
 Klubhaus,brand,Dhaka; online (verify),https://klubhaus.com.bd,verify,verify,website_scrape,3,Menswear
-Menz Klub,brand,Dhaka; online (verify),https://www.menzklub.com/,verify,verify,website_scrape,3,Menswear
+Menz Klub,brand,Dhaka; online (verify),https://www.menzklub.com/,verify,verify,website_scrape,3,Menswear; collector fetch failed/disconnected 2026-12-28
 Mens World,online,Online (verify),https://mensworld.com.bd,verify,verify,website_scrape,3,Menswear
-Artisan Outfitters,brand,Dhaka (verify),verify (theartisanclothing.com per old source),https://www.facebook.com/artisanoutfitters/,verify,social_permission,3,Menswear
-ILLIYEEN,brand,Dhaka (verify),verify,https://www.facebook.com/ILYNLifeStyle/,verify,social_permission,3,Menswear/lifestyle
-Westecs,brand,Dhaka; online (verify),http://westecs.com/,verify,verify,website_scrape,3,Fashion
-Smartex,brand,Dhaka; online (verify),http://smartex-bd.com/,verify,verify,website_scrape,3,Casual
-Fit Elegance,brand,Dhaka; online (verify),https://www.fitelegance.com,verify,verify,website_scrape,3,Fashion
+Artisan Outfitters,brand,Dhaka (verify),verify (theartisanclothing.com per old source),https://www.facebook.com/artisanoutfitters/,verify,social_permission,3,Menswear; collector fetch failed/disconnected 2026-12-28
+ILLIYEEN,brand,Dhaka (verify),https://www.ilyn.global/,https://www.facebook.com/ILYNLifeStyle/,verify,website_scrape,3,Domain verified from brand posts 2026-12-28; robots.txt disallows listing - respected
+Westecs,brand,Dhaka; online (verify),http://westecs.com/,verify,verify,website_scrape,3,Fashion; collector fetch failed/disconnected 2026-12-28
+Smartex,brand,Dhaka; online (verify),http://smartex-bd.com/,verify,verify,website_scrape,3,Casual; 6 offers collected 2026-12-28
+Fit Elegance,brand,Dhaka; online (verify),https://www.fitelegance.com,verify,verify,website_scrape,3,Fashion; 8 offers collected 2026-12-28
 Lavender,brand,Dhaka; online (verify),http://www.lavenderbd.com,verify,verify,website_scrape,3,Fashion house
 Nabila,brand,Dhaka; online (verify),http://www.nabila.com.bd,verify,verify,website_scrape,3,Boutique/ladies
 Ahang,facebook-based,Dhaka (verify),verify,https://www.facebook.com/Ahangfashion/,verify,social_permission,3,Fashion house FB-first
@@ -56,7 +56,7 @@ Cracker Jack,facebook-based,Bangladesh (verify city),verify,https://www.facebook
 Doors Fashion House,facebook-based,Bangladesh (verify city),verify (doors-fashion.com per old source),https://www.facebook.com/Doors.Fashion.House/,verify,social_permission,3,FB-first
 Vasavi,facebook-based,Bangladesh (verify city),verify (vasavifashions.com.bd per old source),https://www.facebook.com/vasavifashionbd/,verify,social_permission,3,FB-first
 Zarif Fashion House,facebook-based,Dhaka (verify),verify (zariffashion.com per old source),https://www.facebook.com/zariffashionhouse/,verify,social_permission,3,FB-first
-Peplos,online,Dhaka Uttara; online nationwide,verify (peplos.shop per FB post),verify (@peplos.shop per search),verify,social_permission,2,Jeans-focused; 10% multi-item discount example; COD
+Peplos,online,Dhaka Uttara; online nationwide,https://peplos.shop/,verify (@peplos.shop per search),verify,website_scrape,2,Jeans-focused; 10% multi-item discount example; COD; JS/no product links in fetched HTML 2026-12-28
 Eoraha Fashion,facebook-based,Dhaka Uttara; online,verify,verify (FB post found),verify,social_permission,3,Peplos sister concern; jeans
 LTM Fashion,facebook-based,Bangladesh (verify city),verify,verify (ltmfashion post found),verify,social_permission,3,Denim mega discount example
 Sharmin's Flow,non-brand,Jashore,verify,verify,https://www.instagram.com/sharminsflow,social_permission,3,Jashore fashion house; IG-first
@@ -67,3 +67,4 @@ Bata,brand,Nationwide; online,https://www.batabd.com/,https://www.facebook.com/b
 Apex,brand,Nationwide; online,https://www.apex4u.com,https://www.facebook.com/apex4u,verify,website_scrape,1,Domain verified via search 2026-12-28; apexfootwearltd.com is corporate site
 Pickaboo,online,Online nationwide,https://www.pickaboo.com,verify,verify,merchant_submit,2,"Affiliate Partner Programme exists (creator/code based, Jan 2026 posts); robots disallows /catalog/ and query URLs; do not scrape - affiliate/permission route"
 Cartup,online,Online nationwide,https://www.cartup.com,verify,verify,merchant_submit,2,Affiliate program reported at cartup.affise.com; robots disallows search/query URLs; do not scrape - affiliate/permission route
+SOGO,brand,Dhaka; online,https://sogo.com.bd/,verify,verify,website_scrape,2,Discovered 2026-12-28; official store title on site; 6 offers collected
