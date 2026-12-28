@@ -82,8 +82,9 @@ SITES = [
      "listings": ["https://twelvebd.com/collections/super-sale-40-off/products.json?limit=24"]},
     {"brand": "Easy Fashion", "base": "https://easyfashion.com.bd/",
      "listings": ["https://easyfashion.com.bd/shop/"]},
-    {"brand": "Anjan's", "base": "http://www.anjans.com",
-     "listings": ["https://www.anjans.com/"]},
+    {"brand": "Anjan's", "base": "https://www.anjans.com/",
+     "adapter": "listing_cards",
+     "listings": ["https://www.anjans.com/index.php?route=product/special"]},
     {"brand": "Kay Kraft", "base": "https://www.kaykraft.com/",
      "listings": ["https://www.kaykraft.com/product-category/sale/"]},
     {"brand": "Dorjibari", "base": "http://www.dorjibaribd.com/",
@@ -118,7 +119,8 @@ SITES = [
     {"brand": "Noir", "base": "https://noirbd.com/",
      "listings": ["https://noirbd.com/kurta"]},
     {"brand": "SaRa Lifestyle", "base": "https://saralifestyle.com/",
-     "listings": ["https://saralifestyle.com/"]},
+     "adapter": "sara_feed",
+     "listings": ["https://saralifestyle.com/api/feeds/catalog"]},
     {"brand": "Rang", "base": "https://www.rang-bd.com/",
      "listings": ["https://www.rang-bd.com/collections"]},
     {"brand": "Lubnan", "base": "https://lubnanbd.com/",
@@ -153,10 +155,46 @@ SITES = [
      "listings": ["https://peplos.shop/product-category/men/"]},
     {"brand": "Artisan Outfitters", "base": "https://theartisanclothing.com/",
      "listings": ["https://theartisanclothing.com/"]},
+    # --- batch 3 (2026-12-28): missing popular shops (missing-shops.csv).
+    # Shoes/watch/clothing with verified websites + stated sale prices.
+    # Skipped (no verifiable discount): Bay, Orion, Raw Nation,
+    # Plus Point, Top Ten Mart, HOOR, Manfare, Fascino, Tangail Saree
+    # Kutir, ILLIYEEN, Rang, Yellow/Rise (0 compare-at in feeds). ---
+    {"brand": "Step", "shopName": "Step Footwear",
+     "base": "https://stepfootwear.com/", "adapter": "listing_cards",
+     "defaultCategory": "Shoes",
+     "listings": ["https://stepfootwear.com/special/discounts"]},
+    {"brand": "Lotto", "shopName": "Lotto BD",
+     "base": "https://www.lottobd.com/", "adapter": "shopify_json",
+     "defaultCategory": "Shoes",
+     "listings": ["https://www.lottobd.com/collections/hot-deals/products.json?limit=24"]},
+    {"brand": "Vibrant", "base": "https://www.vibrantbd.com/",
+     "adapter": "shopify_json", "defaultCategory": "Shoes",
+     "listings": ["https://www.vibrantbd.com/collections/flash-deal/products.json?limit=24"]},
+    {"brand": "Valor", "base": "https://valor.com.bd/",
+     "adapter": "shopify_json", "defaultCategory": "Panjabi",
+     "listings": ["https://valor.com.bd/collections/clearance-sale/products.json?limit=24"]},
+    {"brand": "Freeland", "base": "https://www.freeland.com.bd/",
+     "adapter": "listing_cards",
+     "listings": ["https://www.freeland.com.bd/offers/man"]},
+    {"brand": "Watch Shop BD", "base": "https://watchshopbd.com/",
+     "adapter": "listing_cards", "defaultCategory": "Watch",
+     "listings": ["https://watchshopbd.com/"]},
+    {"brand": "Watch Zone BD", "base": "https://watchzonebd.com/",
+     "adapter": "listing_cards", "defaultCategory": "Watch",
+     "listings": ["https://watchzonebd.com/sale"]},
+    {"brand": "Watches World", "shopName": "Watches World BD",
+     "base": "https://watchesworldbd.com/", "adapter": "listing_cards",
+     "defaultCategory": "Watch",
+     "listings": ["https://watchesworldbd.com/sale/"]},
+    {"brand": "Time Access", "base": "https://timeaccess-store.com/",
+     "adapter": "shopify_json", "defaultCategory": "Watch",
+     "listings": ["https://timeaccess-store.com/collections/on-sale-now/products.json?limit=24"]},
 ]
 
 PRODUCT_LINK = re.compile(
-    r"(/product/|/products/|/product-detail/|/details/|page=product-details)", re.I)
+    r"(/product/|/products/|/product-detail/|/product-details/|/details/|"
+    r"page=product-details|route=product/product|/shop/product/)", re.I)
 PRICE_RE = re.compile(
     r"(?:৳|Tk\.?|TK\.?|BDT)\s*([\d,]+(?:\.\d{1,2})?)", re.I)
 BARE_NUM_RE = re.compile(r"([\d,]+(?:\.\d{1,2})?)")
@@ -264,6 +302,8 @@ def find_product_links(page_html, page_url):
         if "/product-category/" in url or "cdn" in url:
             continue
         if re.search(r"\.(jpg|jpeg|png|webp|css|js)(\?|$)", url, re.I):
+            continue
+        if "add-to-cart" in url:
             continue
         if re.search(r"/products?/(account|orders|checkout|cart)", url, re.I):
             continue
@@ -381,6 +421,7 @@ def extract_prices(page_html):
 def guess_category(title, product_type=""):
     t = (title + " " + (product_type or "")).lower()
     rules = [
+        ("Watch", ["watch", "chronograph"]),
         ("Panjabi", ["panjabi", "punjabi"]),
         ("Saree", ["saree", "sari"]),
         ("Jeans", ["jeans", "denim"]),
@@ -462,7 +503,7 @@ def make_offer(site, title, old, new, source_url, checked, method, product_type=
         "brand": site["brand"],
         "city": "Online",
         "area": "Online shop",
-        "category": guess_category(title, product_type),
+        "category": guess_category(title, product_type or site.get("defaultCategory", "")),
         "title": title,
         "oldPrice": int(old) if old == int(old) else old,
         "newPrice": int(new) if new == int(new) else new,
@@ -585,6 +626,145 @@ def extract_listing_offers(site, listing_html, listing_url, checked):
     return offers
 
 
+
+def _card_title(raw_text, url, brand):
+    """Clean a listing-card anchor text into a product title."""
+    title = PRICE_RE.sub(" ", raw_text)
+    title = re.sub(r"(?i)\b(sale|add to cart|quick view|buy now|view|"
+                   r"original price was|current price is|inc\.? vat|off)\b",
+                   " ", title)
+    title = re.sub(r"-?\s*\d{1,2}\s*%", " ", title)
+    title = re.sub(r"\s+", " ", title).strip(" -|")
+    slug = urllib.parse.urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]
+    slug = re.sub(r"\.html?$", "", slug)
+    slug_title = slug.replace("-", " ").replace("_", " ").strip().title()
+    if len(title) < 3 or len(slug_title.split()) > len(title.split()) + 2:
+        title = slug_title
+    return clean_title(title, brand)
+
+
+def collect_listing_cards(site, robots, report):
+    """Sale listing cards with adjacent old/new prices (no <del> needed).
+
+    Each product anchor's card text (anchor inner + following markup up
+    to the next product anchor) must state two currency amounts; the
+    higher is the old price, the lower the current price. Used for
+    Step, Freeland, Watch Shop BD, Watch Zone BD, Anjan's."""
+    brand, offers = site["brand"], []
+    checked = now_dhaka()
+    for listing in site["listings"]:
+        if robots.allows(listing) is False:
+            report[brand]["status"] = "skipped: robots.txt disallows listing"
+            return offers
+        time.sleep(DELAY_SECONDS)
+        try:
+            final_url, page = fetch(listing)
+        except Exception as exc:
+            report[brand]["status"] = f"blocked/fetch failed: {type(exc).__name__} {exc}"
+            return offers
+        if host_key(final_url) != host_key(site["base"]):
+            report[brand]["status"] = (f"skipped: domain redirects to unrelated "
+                                       f"host {host_key(final_url)}")
+            return offers
+        report[brand]["listing"] = listing
+        anchors = []
+        for m in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',
+                             page, re.I | re.S):
+            url = urllib.parse.urljoin(
+                final_url, html.unescape(m.group(1))).split("#")[0]
+            if not PRODUCT_LINK.search(url) or "/product-category/" in url \
+                    or "add-to-cart" in url:
+                continue
+            if robots.allows(url) is False:
+                continue
+            anchors.append((m.start(), m.end(), url, m.group(2)))
+        report[brand]["product_links_found"] = len({a[2] for a in anchors})
+        seen_urls, seen_keys = set(), set()
+        for i, (start, end, url, inner) in enumerate(anchors):
+            if len(offers) >= MAX_PRODUCTS_PER_SITE:
+                break
+            if url in seen_urls:
+                continue
+            next_start = anchors[i + 1][0] if i + 1 < len(anchors) else len(page)
+            segment = page[end:min(next_start, end + 2500)]
+            text = strip_tags(inner) + " " + strip_tags(segment)
+            values = []
+            for v in amounts(text):
+                if v not in values:
+                    values.append(v)
+            if len(values) < 2:
+                continue
+            old, new = max(values[:2]), min(values[:2])
+            if not (0.15 <= new / old <= 0.95):
+                continue
+            title = _card_title(strip_tags(inner), url, brand)
+            key = (title.lower(), old, new)
+            if key in seen_keys or not title:
+                continue
+            img = extract_image(inner, final_url) or extract_image(
+                page[max(0, start - 1800):end], final_url)
+            offer = make_offer(
+                site, title, old, new, url, checked,
+                "collector: robots-checked sale listing card "
+                "(adjacent old/new prices stated on card)", "", img)
+            if offer:
+                seen_urls.add(url)
+                seen_keys.add(key)
+                offers.append(offer)
+    return offers
+
+
+def collect_sara_feed(site, robots, report):
+    """SaRa Lifestyle catalog feed (robots.txt explicitly allows it):
+    Google RSS with g:price vs g:sale_price per item."""
+    brand, offers = site["brand"], []
+    checked = now_dhaka()
+    for listing in site["listings"]:
+        if robots.allows(listing) is False:
+            report[brand]["status"] = "skipped: robots.txt disallows feed"
+            return offers
+        time.sleep(DELAY_SECONDS)
+        try:
+            final_url, text = fetch(listing)
+        except Exception as exc:
+            report[brand]["status"] = f"blocked/fetch failed: {type(exc).__name__} {exc}"
+            return offers
+        if host_key(final_url) != host_key(site["base"]):
+            report[brand]["status"] = (f"skipped: domain redirects to unrelated "
+                                       f"host {host_key(final_url)}")
+            return offers
+        items = re.findall(r"(?is)<item>(.*?)</item>", text)
+        report[brand]["listing"] = listing
+        report[brand]["products_in_feed"] = len(items)
+        seen_keys = set()
+        for item in items:
+            if len(offers) >= MAX_PRODUCTS_PER_SITE:
+                break
+            def field(tag):
+                m = re.search(r"(?is)<" + tag + r">\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</" + tag + r">", item)
+                return html.unescape(m.group(1)).strip() if m else ""
+            title = clean_title(field("g:title") or field("title"), brand)
+            link = field("g:link") or field("link")
+            old = amounts(field("g:price"), bare=True)
+            new = amounts(field("g:sale_price"), bare=True)
+            if not (title and link and old and new and old[0] > new[0] > 0):
+                continue
+            if robots.allows(link) is False:
+                continue
+            key = (title.lower(), old[0], new[0])
+            if key in seen_keys:
+                continue
+            seen_keys.add(key)
+            offer = make_offer(
+                site, title, old[0], new[0], link, checked,
+                "collector: robots-allowed catalog feed "
+                "(g:price vs g:sale_price)", field("g:product_type"),
+                clean_image_url(field("g:image_link"), site["base"]))
+            if offer:
+                offers.append(offer)
+    return offers
+
+
 def collect_html(site, robots, report):
     brand, offers, product_urls, listing_pages = site["brand"], [], [], []
     for listing in site["listings"]:
@@ -660,6 +840,10 @@ def collect_site(site, report):
     report[brand]["robots"] = robots.note
     if site.get("adapter") == "shopify_json":
         offers = collect_shopify_json(site, robots, report)
+    elif site.get("adapter") == "listing_cards":
+        offers = collect_listing_cards(site, robots, report)
+    elif site.get("adapter") == "sara_feed":
+        offers = collect_sara_feed(site, robots, report)
     else:
         offers = collect_html(site, robots, report)
     report[brand]["offers_extracted"] = len(offers)
