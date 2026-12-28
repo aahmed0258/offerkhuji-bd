@@ -117,7 +117,7 @@
     <div class="tagline">বাংলাদেশের সব discount offer এক জায়গায় — brand shop, Facebook page, Daraz/Cartup সবখান থেকে।</div>
   </div>
 </header>
-<div class="sample-banner">81টা আসল অফার (Apex, Bata, Ecstasy, Gentle Park, Infinity, Kay Kraft, Klubhaus, Le Reve, Richman, Sailor, Trendz, Twelve — যাচাই করা ২৮ ডিসেম্বর ২০২৬) + নমুনা ডেটা। সবুজ “আসল অফার” badge-ওয়ালা offer ও দাম সত্যিকারের; বাকিগুলো নমুনা।</div>
+<div class="sample-banner" id="sampleBanner">81টা আসল অফার (Apex, Bata, Ecstasy, Gentle Park, Infinity, Kay Kraft, Klubhaus, Le Reve, Richman, Sailor, Trendz, Twelve — যাচাই করা ২৮ ডিসেম্বর ২০২৬) + নমুনা ডেটা। সবুজ “আসল অফার” badge-ওয়ালা offer ও দাম সত্যিকারের; বাকিগুলো নমুনা।</div>
 
 <main class="wrap">
 
@@ -2195,6 +2195,46 @@ document.getElementById("submitForm").addEventListener("submit", function(e){
 
 function renderAll(){ renderBrands(); renderCategories(); renderOffers(); }
 renderAll();
+
+/* ---------- Live offers ----------
+   The collector runs every 6 hours on GitHub Actions and commits
+   collector/offers.json. Fetch that file from the public repo so the
+   hosted site (Cloudflare Pages, output dir app/) always shows the
+   latest collected offers without a redeploy. The embedded REAL_OFFERS
+   above are the fallback: if this fetch fails (offline, file:// with
+   no network, GitHub down), the page keeps showing them unchanged. */
+var LIVE_OFFERS_URL = "https://raw.githubusercontent.com/aahmed0258/offerkhuji-bd/main/collector/offers.json";
+function loadLiveOffers(){
+  if (!window.fetch) return;
+  fetch(LIVE_OFFERS_URL, {cache: "no-cache"})
+    .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function(data){
+      var list = (data && Array.isArray(data.offers)) ? data.offers : [];
+      var live = list.filter(function(o){
+        return o && o.shopName && o.title && o.sourceUrl &&
+               Number(o.oldPrice) > 0 && Number(o.newPrice) > 0 &&
+               Number(o.newPrice) < Number(o.oldPrice);
+      }).map(function(o, i){
+        o.id = 1001 + i;      /* collector JSON has no id; modal lookup needs one */
+        o.isReal = true;
+        return o;
+      });
+      if (!live.length) return; /* keep embedded fallback */
+      REAL_OFFERS = live;
+      OFFERS = REAL_OFFERS.concat(SAMPLE_OFFERS);
+      var banner = document.getElementById("sampleBanner");
+      if (banner){
+        var brands = [];
+        live.forEach(function(o){ if (o.brand && brands.indexOf(o.brand) === -1) brands.push(o.brand); });
+        brands.sort();
+        banner.textContent = bnNum(live.length) + "টা আসল অফার (" + brands.join(", ") +
+          " — প্রতি ৬ ঘণ্টায় নিজে নিজে update হয়) + নমুনা ডেটা। সবুজ “আসল অফার” badge-ওয়ালা offer ও দাম সত্যিকারের; বাকিগুলো নমুনা।";
+      }
+      renderAll();
+    })
+    .catch(function(){ /* offline / file:// / GitHub unreachable: embedded offers stay */ });
+}
+loadLiveOffers();
 </script>
 </body>
 </html>
