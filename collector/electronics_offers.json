@@ -1,0 +1,928 @@
+{
+  "generatedAt": "2026-12-28T22:43:27.691686+06:00",
+  "note": "Real electronics offers fetched from official shop websites; validFrom/validTo=null means the site did not state validity dates. shops lists EVERY attempted/verified shop incl. 0-offer ones for honest 'currently no discount' tiles. 403/bot-challenge shops skipped, never bypassed.",
+  "shops": [
+    {
+      "name": "Vision",
+      "url": "https://vision.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Walton",
+      "url": "https://waltonplaza.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "blocked/unreachable on listing pages — skipped, not bypassed"
+    },
+    {
+      "name": "Singer BD",
+      "url": "https://www.singerbd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    {
+      "name": "Samsung BD",
+      "url": "https://www.samsung.com/bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    {
+      "name": "RFL Best Buy",
+      "url": "https://rflbestbuy.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Best Electronics",
+      "url": "https://www.bestelectronics.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    {
+      "name": "Sony Rangs",
+      "url": "https://shop.rangs.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Transcom Digital",
+      "url": "https://transcomdigital.com/",
+      "area": "Nationwide",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Minister",
+      "url": "https://ministerbd.com/",
+      "area": "Nationwide",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Marcel",
+      "url": "https://www.marcelbd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Jamuna Electronics",
+      "url": "https://www.estorejamuna.com/",
+      "area": "Nationwide",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Butterfly (LG)",
+      "url": "https://www.butterflygroupbd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    {
+      "name": "Electra",
+      "url": "https://electrabd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "verified official site (Samsung distributor); not collected in this run — next batch"
+    },
+    {
+      "name": "Fair Electronics",
+      "url": "https://fairelectronics.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "verified official site (Samsung manufacturer in BD); not collected in this run — next batch"
+    }
+  ],
+  "siteReport": {
+    "Vision": {
+      "segment": "electronics",
+      "url": "https://vision.com.bd/",
+      "area": "Nationwide",
+      "listings": [
+        "https://vision.com.bd/offer-products",
+        "https://vision.com.bd/tv-av/televisions",
+        "https://vision.com.bd/air-conditioning-refrigeration/refrigerators",
+        "https://vision.com.bd/air-conditioning-refrigeration/air-conditioners",
+        "https://vision.com.bd/home-appliances/washing-machines",
+        "https://vision.com.bd/kitchen-appliances/rice-cookers"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://vision.com.bd/offer-products",
+          "finalUrl": "https://vision.com.bd/offer-products",
+          "bytes": 136708,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://vision.com.bd/tv-av/televisions",
+          "finalUrl": "https://vision.com.bd/tv-av/televisions",
+          "bytes": 170671,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://vision.com.bd/air-conditioning-refrigeration/refrigerators",
+          "finalUrl": "https://vision.com.bd/air-conditioning-refrigeration/refrigerators",
+          "bytes": 260057,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://vision.com.bd/air-conditioning-refrigeration/air-conditioners",
+          "finalUrl": "https://vision.com.bd/air-conditioning-refrigeration/air-conditioners",
+          "bytes": 213912,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://vision.com.bd/home-appliances/washing-machines",
+          "finalUrl": "https://vision.com.bd/home-appliances/washing-machines",
+          "bytes": 143431,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://vision.com.bd/kitchen-appliances/rice-cookers",
+          "finalUrl": "https://vision.com.bd/kitchen-appliances/rice-cookers",
+          "bytes": 178029,
+          "offers_on_page": 0
+        }
+      ],
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Walton": {
+      "segment": "electronics",
+      "url": "https://waltonplaza.com.bd/",
+      "area": "Nationwide",
+      "listings": [
+        "https://waltonplaza.com.bd/"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read (Content-Signal: search=yes, ai-train=no, use=reference)",
+      "fetch_errors": [
+        "https://waltonplaza.com.bd/: HTTP Error 403: Forbidden"
+      ],
+      "offers_found_total": 0,
+      "status": "blocked/unreachable on listing pages — skipped, not bypassed"
+    },
+    "Singer BD": {
+      "segment": "electronics",
+      "url": "https://www.singerbd.com/",
+      "area": "Nationwide",
+      "listings": [
+        "https://www.singerbd.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "fetch failed (HTTP 403); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    "Samsung BD": {
+      "segment": "electronics",
+      "url": "https://www.samsung.com/bd/",
+      "area": "Nationwide",
+      "listings": [
+        "https://www.samsung.com/bd/"
+      ],
+      "offers_extracted": 0,
+      "robots": "fetch failed (HTTP 403); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    "RFL Best Buy": {
+      "segment": "electronics",
+      "url": "https://rflbestbuy.com/",
+      "area": "Nationwide",
+      "listings": [
+        "https://rflbestbuy.com/",
+        "https://rflbestbuy.com/collection/discounted"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read (Content-Signal: search=yes, ai-train=no, use=reference)",
+      "pages": [
+        {
+          "url": "https://rflbestbuy.com/",
+          "finalUrl": "https://rflbestbuy.com/",
+          "bytes": 6090,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://rflbestbuy.com/collection/discounted",
+          "finalUrl": "https://rflbestbuy.com/collection/discounted",
+          "bytes": 4892,
+          "offers_on_page": 0
+        }
+      ],
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Best Electronics": {
+      "segment": "electronics",
+      "url": "https://www.bestelectronics.com.bd/",
+      "area": "Nationwide",
+      "listings": [
+        "https://www.bestelectronics.com.bd/"
+      ],
+      "offers_extracted": 0,
+      "robots": "fetch failed (HTTP 403); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    "Sony Rangs": {
+      "segment": "electronics",
+      "url": "https://shop.rangs.com.bd/",
+      "area": "Nationwide",
+      "listings": [
+        "https://shop.rangs.com.bd/",
+        "https://shop.rangs.com.bd/tv",
+        "https://shop.rangs.com.bd/fridge",
+        "https://shop.rangs.com.bd/ac"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://shop.rangs.com.bd/",
+          "finalUrl": "https://shop.rangs.com.bd/",
+          "bytes": 581149,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://shop.rangs.com.bd/tv",
+          "finalUrl": "https://shop.rangs.com.bd/tv",
+          "bytes": 586920,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://shop.rangs.com.bd/fridge",
+          "finalUrl": "https://shop.rangs.com.bd/fridge",
+          "bytes": 586930,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://shop.rangs.com.bd/ac",
+          "finalUrl": "https://shop.rangs.com.bd/ac",
+          "bytes": 586920,
+          "offers_on_page": 0
+        }
+      ],
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Transcom Digital": {
+      "segment": "electronics",
+      "url": "https://transcomdigital.com/",
+      "area": "Nationwide",
+      "listings": [
+        "https://transcomdigital.com/",
+        "https://transcomdigital.com/tv-av",
+        "https://transcomdigital.com/refrigerators",
+        "https://transcomdigital.com/air-conditioner"
+      ],
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://transcomdigital.com/",
+          "finalUrl": "https://transcomdigital.com/",
+          "bytes": 352042,
+          "offers_on_page": 55
+        },
+        {
+          "url": "https://transcomdigital.com/tv-av",
+          "finalUrl": "https://transcomdigital.com/tv-av",
+          "bytes": 212506,
+          "offers_on_page": 11
+        },
+        {
+          "url": "https://transcomdigital.com/refrigerators",
+          "finalUrl": "https://transcomdigital.com/refrigerators",
+          "bytes": 253692,
+          "offers_on_page": 12
+        },
+        {
+          "url": "https://transcomdigital.com/air-conditioner",
+          "finalUrl": "https://transcomdigital.com/air-conditioner",
+          "bytes": 240399,
+          "offers_on_page": 12
+        },
+        {
+          "url": "https://transcomdigital.com/refrigerators/frost",
+          "finalUrl": "https://transcomdigital.com/refrigerators/frost",
+          "bytes": 229619,
+          "offers_on_page": 11
+        },
+        {
+          "url": "https://transcomdigital.com/air-conditioner/residential",
+          "finalUrl": "https://transcomdigital.com/air-conditioner/residential",
+          "bytes": 232072,
+          "offers_on_page": 12
+        }
+      ],
+      "discovered": [
+        "tv: https://transcomdigital.com/tv-av/television/hd-tv",
+        "fridge: https://transcomdigital.com/refrigerators/frost",
+        "ac: https://transcomdigital.com/air-conditioner/residential",
+        "washing: https://transcomdigital.com/home-kitchen/home-appliances/washing-machine",
+        "kitchen: https://transcomdigital.com/home-kitchen/home-appliances"
+      ],
+      "fetch_errors": [
+        "https://transcomdigital.com/tv-av/television/hd-tv: HTTP Error 404: Not Found"
+      ],
+      "offers_found_total": 95,
+      "status": "worked: 8 offers"
+    },
+    "Minister": {
+      "segment": "electronics",
+      "url": "https://ministerbd.com/",
+      "area": "Nationwide",
+      "listings": [
+        "https://ministerbd.com/television.html",
+        "https://ministerbd.com/refrigerator.html",
+        "https://ministerbd.com/air-conditioner.html",
+        "https://ministerbd.com/home-appliances/washing-machine.html",
+        "https://ministerbd.com/home-appliances/kitchen-appliances.html"
+      ],
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://ministerbd.com/television.html",
+          "finalUrl": "https://ministerbd.com/television.html",
+          "bytes": 180822,
+          "offers_on_page": 12
+        },
+        {
+          "url": "https://ministerbd.com/refrigerator.html",
+          "finalUrl": "https://ministerbd.com/refrigerator.html",
+          "bytes": 187969,
+          "offers_on_page": 12
+        },
+        {
+          "url": "https://ministerbd.com/air-conditioner.html",
+          "finalUrl": "https://ministerbd.com/air-conditioner.html",
+          "bytes": 178608,
+          "offers_on_page": 11
+        },
+        {
+          "url": "https://ministerbd.com/home-appliances/washing-machine.html",
+          "finalUrl": "https://ministerbd.com/home-appliances/washing-machine.html",
+          "bytes": 123043,
+          "offers_on_page": 4
+        },
+        {
+          "url": "https://ministerbd.com/home-appliances/kitchen-appliances.html",
+          "finalUrl": "https://ministerbd.com/home-appliances/kitchen-appliances.html",
+          "bytes": 170590,
+          "offers_on_page": 12
+        }
+      ],
+      "offers_found_total": 51,
+      "status": "worked: 8 offers"
+    },
+    "Marcel": {
+      "segment": "electronics",
+      "url": "https://www.marcelbd.com/",
+      "area": "Nationwide",
+      "listings": [
+        "https://www.marcelbd.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "no robots.txt (404); no rules to read",
+      "pages": [
+        {
+          "url": "https://www.marcelbd.com/",
+          "finalUrl": "https://www.marcelbd.com/",
+          "bytes": 514943,
+          "offers_on_page": 0
+        },
+        {
+          "url": "http://www.marcelbd.com/television",
+          "finalUrl": "https://marcelbd.com/television",
+          "bytes": 96216,
+          "offers_on_page": 0
+        },
+        {
+          "url": "http://www.marcelbd.com/refrigerator-freezer",
+          "finalUrl": "https://marcelbd.com/refrigerator-freezer",
+          "bytes": 97417,
+          "offers_on_page": 0
+        },
+        {
+          "url": "http://www.marcelbd.com/air-conditioner",
+          "finalUrl": "https://marcelbd.com/air-conditioner",
+          "bytes": 96351,
+          "offers_on_page": 0
+        },
+        {
+          "url": "http://www.marcelbd.com/washing-machine",
+          "finalUrl": "https://marcelbd.com/washing-machine",
+          "bytes": 95547,
+          "offers_on_page": 0
+        },
+        {
+          "url": "http://www.marcelbd.com/kitchen-appliances",
+          "finalUrl": "https://marcelbd.com/kitchen-appliances",
+          "bytes": 97961,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "tv: http://www.marcelbd.com/television",
+        "fridge: http://www.marcelbd.com/refrigerator-freezer",
+        "ac: http://www.marcelbd.com/air-conditioner",
+        "washing: http://www.marcelbd.com/washing-machine",
+        "kitchen: http://www.marcelbd.com/kitchen-appliances"
+      ],
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Jamuna Electronics": {
+      "segment": "electronics",
+      "url": "https://www.estorejamuna.com/",
+      "area": "Nationwide",
+      "listings": [
+        "https://www.estorejamuna.com/category/television",
+        "https://www.estorejamuna.com/category/refrigerator",
+        "https://www.estorejamuna.com/category/air-conditioner",
+        "https://www.estorejamuna.com/category/washing-machine",
+        "https://www.estorejamuna.com/category/kitchen-appliance"
+      ],
+      "offers_extracted": 8,
+      "robots": "rules read (Content-Signal: search=yes, ai-train=no, use=reference)",
+      "pages": [
+        {
+          "url": "https://www.estorejamuna.com/category/television",
+          "finalUrl": "https://www.estorejamuna.com/category/television",
+          "bytes": 108425,
+          "offers_on_page": 3
+        },
+        {
+          "url": "https://www.estorejamuna.com/category/refrigerator",
+          "finalUrl": "https://www.estorejamuna.com/category/refrigerator",
+          "bytes": 159412,
+          "offers_on_page": 10
+        },
+        {
+          "url": "https://www.estorejamuna.com/category/air-conditioner",
+          "finalUrl": "https://www.estorejamuna.com/category/air-conditioner",
+          "bytes": 115018,
+          "offers_on_page": 18
+        },
+        {
+          "url": "https://www.estorejamuna.com/category/washing-machine",
+          "finalUrl": "https://www.estorejamuna.com/category/washing-machine",
+          "bytes": 141412,
+          "offers_on_page": 3
+        },
+        {
+          "url": "https://www.estorejamuna.com/category/kitchen-appliance",
+          "finalUrl": "https://www.estorejamuna.com/category/kitchen-appliance",
+          "bytes": 104424,
+          "offers_on_page": 18
+        }
+      ],
+      "offers_found_total": 52,
+      "status": "worked: 8 offers"
+    },
+    "Butterfly (LG)": {
+      "segment": "electronics",
+      "url": "https://www.butterflygroupbd.com/",
+      "area": "Nationwide",
+      "listings": [
+        "https://www.butterflygroupbd.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "fetch failed (HTTP 403); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    "Electra": {
+      "segment": "electronics",
+      "url": "https://electrabd.com/",
+      "area": "Nationwide",
+      "offers_extracted": 0,
+      "status": "verified official site (Samsung distributor); not collected in this run — next batch"
+    },
+    "Fair Electronics": {
+      "segment": "electronics",
+      "url": "https://fairelectronics.com.bd/",
+      "area": "Nationwide",
+      "offers_extracted": 0,
+      "status": "verified official site (Samsung manufacturer in BD); not collected in this run — next batch"
+    }
+  },
+  "offers": [
+    {
+      "shopName": "Transcom Digital",
+      "brand": "LG",
+      "category": "TV",
+      "title": "LG 43\" UHD AI | UA84 4K Smart TV (2025) | 43UA8450PSA",
+      "oldPrice": 69900,
+      "newPrice": 59900,
+      "discountPercent": 14,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://transcomdigital.com/lg-43-uhd-ai-ua84-4k-smart-tv-2025-43ua8450psa",
+      "imageUrl": "https://transcom-storage.s3.amazonaws.com/2eb459e3-036e-4c2f-ac2a-2a2039c4a351/ddd04b35-531a-4fe0-bc10-d4103d6bf2a6/images/ea011e0c-2602-486b-a2c5-ba02ef73e52c",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:14.193863+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Transcom Digital",
+      "brand": "Transtec",
+      "category": "Fridge",
+      "title": "Transtec Top Mount Refrigerator | DC236L GD | Primrose Red | 236 L",
+      "oldPrice": 39990,
+      "newPrice": 26500,
+      "discountPercent": 34,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://transcomdigital.com/transtec-top-mount-refrigerator-dc236l-gd-primrose-red-236-l",
+      "imageUrl": "https://transcom-storage.s3.amazonaws.com/2eb459e3-036e-4c2f-ac2a-2a2039c4a351/ddd04b35-531a-4fe0-bc10-d4103d6bf2a6/images/ea0c070b-2d29-42b9-afe1-f22351434f57",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:17.758797+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Transcom Digital",
+      "brand": "Haier",
+      "category": "AC",
+      "title": "Haier ZenGlow Inverter AC | 18INVPX6B | 1.5 Ton",
+      "oldPrice": 71990,
+      "newPrice": 52990,
+      "discountPercent": 26,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://transcomdigital.com/haier-zenglow-inverter-ac-18invpx6b-1-5-ton",
+      "imageUrl": "https://transcom-storage.s3.amazonaws.com/2eb459e3-036e-4c2f-ac2a-2a2039c4a351/ddd04b35-531a-4fe0-bc10-d4103d6bf2a6/images/ea0c070a-2d1f-4163-8103-cfe4179f99bf",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:21.224024+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Transcom Digital",
+      "brand": "Haier",
+      "category": "Washing Machine",
+      "title": "Haier Top Load Automatic Washing Machine | HWM80-1269S6 | 8 KG",
+      "oldPrice": 29900,
+      "newPrice": 23500,
+      "discountPercent": 21,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://transcomdigital.com/haier-top-load-automatic-washing-machine-hwm80-1269s6-8-kg",
+      "imageUrl": "https://transcom-storage.s3.amazonaws.com/2eb459e3-036e-4c2f-ac2a-2a2039c4a351/ddd04b35-531a-4fe0-bc10-d4103d6bf2a6/images/ea0c0707-0f2c-4748-9999-d18f45c9ebb3",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:10.806856+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Transcom Digital",
+      "brand": "Transtec",
+      "category": "Kitchen",
+      "title": "Transtec Microwave Oven Prime Convection Grill 23 CM",
+      "oldPrice": 16900,
+      "newPrice": 15000,
+      "discountPercent": 11,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://transcomdigital.com/transtec-microwave-oven-prime-grill-23-cm",
+      "imageUrl": "https://transcom-storage.s3.amazonaws.com/2eb459e3-036e-4c2f-ac2a-2a2039c4a351/ddd04b35-531a-4fe0-bc10-d4103d6bf2a6/images/e8080c0a-1211-4e30-a251-53413d896a19",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:10.809155+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Transcom Digital",
+      "brand": "Haier",
+      "category": "Other",
+      "title": "Haier Vertical Water Heater | ES30V-ZenGlow | 30 Liters",
+      "oldPrice": 14300,
+      "newPrice": 10990,
+      "discountPercent": 23,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://transcomdigital.com/haier-vertical-water-heater-es30v-zenglow-30-liters",
+      "imageUrl": "https://transcom-storage.s3.amazonaws.com/2eb459e3-036e-4c2f-ac2a-2a2039c4a351/ddd04b35-531a-4fe0-bc10-d4103d6bf2a6/images/ea0c1905-151e-4e4f-9d59-c53c37f8d31d",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:10.808746+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Transcom Digital",
+      "brand": "TCL",
+      "category": "TV",
+      "title": "TCL ROWA 65\" Smart TV | 65U62",
+      "oldPrice": 93000,
+      "newPrice": 82500,
+      "discountPercent": 11,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://transcomdigital.com/rowa-65-smart-tv-65u62",
+      "imageUrl": "https://transcom-storage.s3.amazonaws.com/2eb459e3-036e-4c2f-ac2a-2a2039c4a351/ddd04b35-531a-4fe0-bc10-d4103d6bf2a6/images/e80b1c05-1910-422d-b128-3a179b865bb5",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:14.194064+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Transcom Digital",
+      "brand": "Whirlpool",
+      "category": "Fridge",
+      "title": "Whirlpool Chromium Steel No Frost Refrigerator | NEO 258LH CLS Plus | 245L",
+      "oldPrice": 54990,
+      "newPrice": 42400,
+      "discountPercent": 23,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://transcomdigital.com/whirlpool-chromium-steel-no-frost-refrigerator-neo-258lh-cls-plus-245l",
+      "imageUrl": "https://transcom-storage.s3.amazonaws.com/2eb459e3-036e-4c2f-ac2a-2a2039c4a351/ddd04b35-531a-4fe0-bc10-d4103d6bf2a6/images/ea0c070b-0a35-43fd-a380-ec4aec84fea6",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:17.758975+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Minister",
+      "brand": "Minister",
+      "category": "TV",
+      "title": "Minister M-32 GLORIOUS ANDROID VOICE CONTROL SMART LED TV (MI32M8CGV)",
+      "oldPrice": 33226,
+      "newPrice": 30900,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ministerbd.com/m-32-glorious-android-voice-control-smart-led-tv-mi32m8cgv.html",
+      "imageUrl": "https://ministerbd.com/media/catalog/product/cache/bed5d330fb7a9310b8c269a0f3ed3657/3/2/32_inch_font_1_1.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:35.435016+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Minister",
+      "brand": "Minister",
+      "category": "Fridge",
+      "title": "Minister Freezer D-170 YELLOW",
+      "oldPrice": 34086,
+      "newPrice": 31700,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ministerbd.com/minister-freezer-d-170-yellow.html",
+      "imageUrl": "https://ministerbd.com/media/catalog/product/cache/bed5d330fb7a9310b8c269a0f3ed3657/m/_/m_170_yellow-600x600.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:38.682619+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Minister",
+      "brand": "Skyworth",
+      "category": "AC",
+      "title": "SKYWORTH 1 TON INVERTER AC SMVC12A-2A2A1NA",
+      "oldPrice": 52688,
+      "newPrice": 49000,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ministerbd.com/skyworth-1-ton-inverter-ac-smvc12a-2a2a1na.html",
+      "imageUrl": "https://ministerbd.com/media/catalog/product/cache/bed5d330fb7a9310b8c269a0f3ed3657/s/k/skyworth_ac.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:41.535793+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Minister",
+      "brand": "Minister",
+      "category": "Kitchen",
+      "title": "Minister Rice Cooker- MI-RC- 2.8 LITER",
+      "oldPrice": 3108,
+      "newPrice": 2890,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ministerbd.com/minister-rice-cooker-mi-rc-2-8-liter.html",
+      "imageUrl": "https://ministerbd.com/media/catalog/product/cache/bed5d330fb7a9310b8c269a0f3ed3657/r/i/rice_cooker_green_1-600x600.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:47.027481+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Minister",
+      "brand": "Minister",
+      "category": "Other",
+      "title": "Minister M-32 Glorious Slim Metal Voice Control LED (MI32M10PGV)",
+      "oldPrice": 34301,
+      "newPrice": 31900,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ministerbd.com/minister-m-32-glorious-voice-control-smart-android-led-tv-l32m8.html",
+      "imageUrl": "https://ministerbd.com/media/catalog/product/cache/bed5d330fb7a9310b8c269a0f3ed3657/3/2/32_inch_font_1_2.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:35.435265+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Minister",
+      "brand": "Minister",
+      "category": "TV",
+      "title": "Minister M-32 FRAMELESS SMART ANDROID LED TV (MI32QFCB)",
+      "oldPrice": 26774,
+      "newPrice": 24900,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ministerbd.com/m-32-frameless-smart-android-led-tv-mi32qfcb.html",
+      "imageUrl": "https://ministerbd.com/media/catalog/product/cache/bed5d330fb7a9310b8c269a0f3ed3657/f/o/font_1.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:35.435447+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Minister",
+      "brand": "Minister",
+      "category": "Fridge",
+      "title": "Minister Freezer D-170G BLUE",
+      "oldPrice": 36452,
+      "newPrice": 33900,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ministerbd.com/minister-freezer-d-170g-blue.html",
+      "imageUrl": "https://ministerbd.com/media/catalog/product/cache/bed5d330fb7a9310b8c269a0f3ed3657/1/7/170g_blue_front.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:38.682752+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Minister",
+      "brand": "Skyworth",
+      "category": "AC",
+      "title": "SKYWORTH 1.5 TON INVERTER AC SMVC18A-3A2A1NA",
+      "oldPrice": 74194,
+      "newPrice": 69000,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ministerbd.com/skyworth-1-5-ton-inverter-ac-smvc18a-3a2a1na.html",
+      "imageUrl": "https://ministerbd.com/media/catalog/product/cache/bed5d330fb7a9310b8c269a0f3ed3657/s/k/skyworth_ac_1.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:42:41.536993+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Jamuna Electronics",
+      "brand": "Jamuna",
+      "category": "TV",
+      "title": "Jamuna 55\" Smart Google TV J55BDFS-G5",
+      "oldPrice": 82000,
+      "newPrice": 65900,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.estorejamuna.com/product/733",
+      "imageUrl": "https://www.estorejamuna.com/uploads/products/733/thumb/11736405912.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:16.441341+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Jamuna Electronics",
+      "brand": "Jamuna",
+      "category": "Fridge",
+      "title": "Jamuna 227L Refrigerator JE5-TM2B7HQD Red Rose Pro",
+      "oldPrice": 42088,
+      "newPrice": 37879.2,
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.estorejamuna.com/product/1077",
+      "imageUrl": "https://www.estorejamuna.com/uploads/products/1077/thumb/11795672845.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:18.675772+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Jamuna Electronics",
+      "brand": "Jamuna",
+      "category": "AC",
+      "title": "Jamuna Air Conditioner JEC-24FS Superior White [Turbo Cool, 4D Air Flow]",
+      "oldPrice": 79880,
+      "newPrice": 59910,
+      "discountPercent": 25,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.estorejamuna.com/product/830",
+      "imageUrl": "https://www.estorejamuna.com/uploads/products/830/thumb/11754369011.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:20.533862+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Jamuna Electronics",
+      "brand": "Jamuna",
+      "category": "Washing Machine",
+      "title": "Top loading washing machine JWM-TTL8 AI Wash Master",
+      "oldPrice": 35400,
+      "newPrice": 30090,
+      "discountPercent": 15,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.estorejamuna.com/product/1035",
+      "imageUrl": "https://www.estorejamuna.com/uploads/products/1035/thumb/11787822119.jpeg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:22.878465+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Jamuna Electronics",
+      "brand": "Jamuna",
+      "category": "Kitchen",
+      "title": "Jamuna Gas Stove JGS-BB01G Sun Flower LPG/NG (Brass Burner)",
+      "oldPrice": 2780,
+      "newPrice": 2363,
+      "discountPercent": 15,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.estorejamuna.com/product/1087",
+      "imageUrl": "https://www.estorejamuna.com/uploads/products/1087/thumb/11796030419.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:25.365442+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Jamuna Electronics",
+      "brand": "Jamuna",
+      "category": "Other",
+      "title": "Frypan JNF-24GL Ceramic Orange",
+      "oldPrice": 1310,
+      "newPrice": 1113.5,
+      "discountPercent": 15,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.estorejamuna.com/product/992",
+      "imageUrl": "https://www.estorejamuna.com/uploads/products/992/thumb/11791959147.jpeg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:25.369272+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Jamuna Electronics",
+      "brand": "Jamuna",
+      "category": "TV",
+      "title": "Jamuna 43\" Smart Google TV J43BDFS-G5",
+      "oldPrice": 51500,
+      "newPrice": 41400,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.estorejamuna.com/product/734",
+      "imageUrl": "https://www.estorejamuna.com/uploads/products/734/thumb/11787571768.jpeg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:16.441522+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Jamuna Electronics",
+      "brand": "Jamuna",
+      "category": "Fridge",
+      "title": "Jamuna 345L Refrigerator JE6-BM3D5HQD Gold Petal",
+      "oldPrice": 54588,
+      "newPrice": 49129.2,
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.estorejamuna.com/product/1076",
+      "imageUrl": "https://www.estorejamuna.com/uploads/products/1076/thumb/11795583598.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:18.676016+06:00",
+      "isReal": true
+    }
+  ]
+}

@@ -1,0 +1,2803 @@
+{
+  "generatedAt": "2026-12-29T00:28:00.112763+06:00",
+  "note": "Gap-fill real offers from popular BD shop websites missed in earlier segments (electronics beyond Vision/Walton/Transcom/Minister/Jamuna; shoes beyond Bata/Apex/Step/Lotto/Vibrant/ChoronJugol/SSB/Kashas; fashion/watch popular missed). validFrom/validTo=null means the site did not state validity dates. shops lists EVERY attempted shop incl. 0-offer ones for honest 'currently no discount' tiles. Singer/Samsung/RFL Best Buy/Sony Rangs/Marcel/Butterfly/Best Electronics already 0-tiles in electronics_offers.json, not re-attempted. 403/bot-challenge skipped, never bypassed.",
+  "overlapExcluded": 0,
+  "shops": [
+    {
+      "name": "Electra",
+      "segment": "electronics",
+      "url": "https://electrabd.com/",
+      "area": "Nationwide",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Fair Electronics",
+      "segment": "electronics",
+      "url": "https://fairelectronics.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    {
+      "name": "Esquire Electronics",
+      "segment": "electronics",
+      "url": "https://esquireelectronicsltd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Electronics Bangladesh",
+      "segment": "electronics",
+      "url": "https://electronicsbangladesh.com/",
+      "area": "Mirpur ECB Chattar",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Digico",
+      "segment": "electronics",
+      "url": "https://www.digico.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 4,
+      "status": "worked: 4 offers"
+    },
+    {
+      "name": "Dream Electronics BD",
+      "segment": "electronics",
+      "url": "https://www.drm.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Miyako",
+      "segment": "electronics",
+      "url": "https://miyako.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Super Star (SSG)",
+      "segment": "electronics",
+      "url": "https://ssgeshop.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Haier BD",
+      "segment": "electronics",
+      "url": "https://www.haier.com/bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Energypac Electronics",
+      "segment": "electronics",
+      "url": "https://www.energypacelectronics.com/",
+      "area": "Tejgaon",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Bay Emporium",
+      "segment": "fashion",
+      "url": "https://www.amarbay.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Orion Footwear",
+      "segment": "fashion",
+      "url": "https://orionfootwearltd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Walkar Footwear",
+      "segment": "fashion",
+      "url": "https://walkarfootwear.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Leatherex",
+      "segment": "fashion",
+      "url": "https://www.leatherex-fashion.com/",
+      "area": "Khilgaon",
+      "offerCount": 0,
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    {
+      "name": "Footloose BD",
+      "segment": "fashion",
+      "url": "https://footloosebd.com/",
+      "area": "Banani",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Crescent Footwear",
+      "segment": "fashion",
+      "url": "https://crescentfootwear.com/",
+      "area": "New Elephant Road",
+      "offerCount": 4,
+      "status": "worked: 4 offers"
+    },
+    {
+      "name": "Legacy Sneakers",
+      "segment": "fashion",
+      "url": "https://legacysneakersbd.com/",
+      "area": "Kazir Dewri",
+      "offerCount": 5,
+      "status": "worked: 5 offers"
+    },
+    {
+      "name": "La Mode",
+      "segment": "fashion",
+      "url": "https://www.lamodebd.com/",
+      "area": "Banani",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Pegasus Shoes",
+      "segment": "fashion",
+      "url": "https://www.pegasusshoes.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    {
+      "name": "Pride Limited",
+      "segment": "fashion",
+      "url": "https://www.pride-limited.com/",
+      "area": "Nationwide",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Raw Nation",
+      "segment": "fashion",
+      "url": "https://www.rawnation.net/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Plus Point",
+      "segment": "fashion",
+      "url": "https://pluspoint.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Top Ten Mart",
+      "segment": "fashion",
+      "url": "https://toptenmartltd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "HOOR",
+      "segment": "fashion",
+      "url": "https://hoor.com.bd/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Fascino",
+      "segment": "fashion",
+      "url": "https://www.fascinobd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Tangail Saree Kutir",
+      "segment": "fashion",
+      "url": "https://www.tskbd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Gorur Ghash",
+      "segment": "fashion",
+      "url": "https://gorurghash.com/",
+      "area": "Online",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Time Zone",
+      "segment": "watch",
+      "url": "https://timezonebd.com/",
+      "area": "Nationwide",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    {
+      "name": "Time Park",
+      "segment": "watch",
+      "url": "https://timepark.com.bd/",
+      "area": "Dhanmondi",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Fastrack BD",
+      "segment": "watch",
+      "url": "https://fastrackbd.com/",
+      "area": "Nationwide",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Casio BD (Japan Timepiece)",
+      "segment": "watch",
+      "url": "https://casio.com.bd/",
+      "area": "Purana Paltan",
+      "offerCount": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    }
+  ],
+  "siteReport": {
+    "Electra": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://electrabd.com/",
+      "note": "Was deferred 0-tile in electronics_offers.json; Samsung/Whirlpool/Philips distributor, own Electra brand.",
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "homepage_title": "Electra International | Buy Global Brands Home Appliance Authorize Products",
+      "homepage_final_url": "https://electrabd.com/",
+      "pages": [
+        {
+          "url": "https://electrabd.com/",
+          "finalUrl": "https://electrabd.com/",
+          "bytes": 101948,
+          "offers_on_page": 5
+        },
+        {
+          "url": "https://electrabd.com/category/television",
+          "finalUrl": "https://electrabd.com/category/television",
+          "bytes": 121558,
+          "offers_on_page": 11
+        },
+        {
+          "url": "https://electrabd.com/category/refrigerator-freezer",
+          "finalUrl": "https://electrabd.com/category/refrigerator-freezer",
+          "bytes": 115728,
+          "offers_on_page": 9
+        },
+        {
+          "url": "https://electrabd.com/category/air-conditioner",
+          "finalUrl": "https://electrabd.com/category/air-conditioner",
+          "bytes": 109621,
+          "offers_on_page": 5
+        },
+        {
+          "url": "https://electrabd.com/category/washing-machine",
+          "finalUrl": "https://electrabd.com/category/washing-machine",
+          "bytes": 114823,
+          "offers_on_page": 9
+        }
+      ],
+      "discovered": [
+        "https://electrabd.com/category/television",
+        "https://electrabd.com/category/refrigerator-freezer",
+        "https://electrabd.com/category/air-conditioner",
+        "https://electrabd.com/category/washing-machine",
+        "https://electrabd.com/category/microwave-oven"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 38,
+      "status": "worked: 8 offers"
+    },
+    "Fair Electronics": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://fairelectronics.com.bd/",
+      "note": "Was deferred 0-tile in electronics_offers.json; Samsung manufacturer in BD, Hisense via Fair.",
+      "offers_extracted": 0,
+      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    "Esquire Electronics": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://esquireelectronicsltd.com/",
+      "note": "Authorized sole distributor GENERAL + SHARP; also Samsung/Haier/Hitachi/Beko/Whirlpool/Panasonic retail.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "Esquire Electronics Ltd.",
+      "homepage_final_url": "https://esquireelectronicsltd.com/",
+      "pages": [
+        {
+          "url": "https://esquireelectronicsltd.com/",
+          "finalUrl": "https://esquireelectronicsltd.com/",
+          "bytes": 110335,
+          "offers_on_page": 0
+        }
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Electronics Bangladesh": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Mirpur ECB Chattar",
+      "url": "https://electronicsbangladesh.com/",
+      "note": "Haier official online partner; Samsung/LG/Sony/Hitachi/Sharp/Haier/Hisense/Gree/Midea/TCL retail.",
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "homepage_title": "Electronics Bangladesh | Best E-Commerce shop for Electronics, Gadget & Home Appliances in BD",
+      "homepage_final_url": "https://electronicsbangladesh.com/",
+      "pages": [
+        {
+          "url": "https://electronicsbangladesh.com/",
+          "finalUrl": "https://electronicsbangladesh.com/",
+          "bytes": 1374740,
+          "offers_on_page": 45
+        },
+        {
+          "url": "https://electronicsbangladesh.com/offer",
+          "finalUrl": "https://electronicsbangladesh.com/offer",
+          "bytes": 195979,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://electronicsbangladesh.com/category/television",
+          "finalUrl": "https://electronicsbangladesh.com/category/television",
+          "bytes": 441737,
+          "offers_on_page": 9
+        },
+        {
+          "url": "https://electronicsbangladesh.com/category/refrigerator",
+          "finalUrl": "https://electronicsbangladesh.com/category/refrigerators-and-freezer",
+          "bytes": 426954,
+          "offers_on_page": 11
+        },
+        {
+          "url": "https://electronicsbangladesh.com/category/air-conditioner",
+          "finalUrl": "https://electronicsbangladesh.com/category/air-conditioner",
+          "bytes": 438710,
+          "offers_on_page": 5
+        }
+      ],
+      "discovered": [
+        "https://electronicsbangladesh.com/offer",
+        "https://electronicsbangladesh.com/category/television",
+        "https://electronicsbangladesh.com/category/refrigerator",
+        "https://electronicsbangladesh.com/category/air-conditioner",
+        "https://electronicsbangladesh.com/category/washing-machine",
+        "https://electronicsbangladesh.com/category/oven"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 68,
+      "status": "worked: 8 offers"
+    },
+    "Digico": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://www.digico.com.bd/",
+      "note": "~100 retail points claimed; multi-brand electronics/gadgets.",
+      "offers_extracted": 4,
+      "robots": "rules read",
+      "homepage_title": "Digico Bangladesh | Electronics, Mobile, Gadgets, Computers & EV",
+      "homepage_final_url": "https://www.digico.com.bd/",
+      "pages": [
+        {
+          "url": "https://www.digico.com.bd/",
+          "finalUrl": "https://www.digico.com.bd/",
+          "bytes": 577564,
+          "offers_on_page": 4
+        },
+        {
+          "url": "https://www.digico.com.bd/televisions/",
+          "finalUrl": "https://www.digico.com.bd/televisions/",
+          "bytes": 245228,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.digico.com.bd/home-appliances/refrigerators/",
+          "finalUrl": "https://www.digico.com.bd/home-appliances/refrigerators/",
+          "bytes": 253540,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.digico.com.bd/home-appliances/washing-machines/",
+          "finalUrl": "https://www.digico.com.bd/home-appliances/washing-machines/",
+          "bytes": 261119,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.digico.com.bd/kitchen-appliances/",
+          "finalUrl": "https://www.digico.com.bd/kitchen-appliances/",
+          "bytes": 260028,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://www.digico.com.bd/televisions/",
+        "https://www.digico.com.bd/home-appliances/refrigerators/",
+        "https://www.digico.com.bd/air-conditioners/",
+        "https://www.digico.com.bd/home-appliances/washing-machines/",
+        "https://www.digico.com.bd/kitchen-appliances/"
+      ],
+      "fetch_errors": [
+        "https://www.digico.com.bd/air-conditioners/: HTTP Error 404: Not Found"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 4,
+      "status": "worked: 4 offers"
+    },
+    "Dream Electronics BD": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://www.drm.com.bd/",
+      "note": "Authorized seller Haier/TCL/Hisense/Gree/Xiaomi etc. (site claim).",
+      "offers_extracted": 8,
+      "robots": "rules read (Content-Signal: search=yes, ai-train=no, use=reference)",
+      "homepage_title": "Dream Electronics BD - Trusted Electronics Shop in Bangladesh | 2026",
+      "homepage_final_url": "https://www.drm.com.bd/",
+      "pages": [
+        {
+          "url": "https://www.drm.com.bd/",
+          "finalUrl": "https://www.drm.com.bd/",
+          "bytes": 1116376,
+          "offers_on_page": 27
+        },
+        {
+          "url": "https://www.drm.com.bd/corporate-sales",
+          "finalUrl": "https://www.drm.com.bd/corporate-sales",
+          "bytes": 600588,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.drm.com.bd/tv-price-in-bangladesh",
+          "finalUrl": "https://www.drm.com.bd/tv-price-in-bangladesh",
+          "bytes": 1142551,
+          "offers_on_page": 2
+        },
+        {
+          "url": "https://www.drm.com.bd/refrigerator-price-in-bd",
+          "finalUrl": "https://www.drm.com.bd/refrigerator-price-in-bd",
+          "bytes": 1160435,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.drm.com.bd/ac-stand",
+          "finalUrl": "https://www.drm.com.bd/ac-stand",
+          "bytes": 590067,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://www.drm.com.bd/corporate-sales",
+        "https://www.drm.com.bd/tv-price-in-bangladesh",
+        "https://www.drm.com.bd/refrigerator-price-in-bd",
+        "https://www.drm.com.bd/ac-stand",
+        "https://www.drm.com.bd/washing-machine-price-in-bangladesh",
+        "https://www.drm.com.bd/microwave-oven-price-in-bd"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 29,
+      "status": "worked: 8 offers"
+    },
+    "Miyako": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://miyako.com.bd/",
+      "note": "Kitchen/home appliances; search snippet said online store temporarily unavailable — attempt homepage honestly.",
+      "offers_extracted": 0,
+      "robots": "rules read (Content-Signal: search=yes, ai-train=no, use=reference)",
+      "homepage_title": "Miyako Bangladesh",
+      "homepage_final_url": "https://miyako.com.bd/",
+      "pages": [
+        {
+          "url": "https://miyako.com.bd/",
+          "finalUrl": "https://miyako.com.bd/",
+          "bytes": 60426,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://miyako.com.bd/large-appliances/eid-offer",
+          "finalUrl": "https://miyako.com.bd/large-appliances/eid-offer",
+          "bytes": 33728,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://miyako.com.bd/cooling-heating/ac",
+          "finalUrl": "https://miyako.com.bd/cooling-heating/ac",
+          "bytes": 62643,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://miyako.com.bd/large-appliances/washing-machine",
+          "finalUrl": "https://miyako.com.bd/large-appliances/washing-machine",
+          "bytes": 46382,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://miyako.com.bd/small-appliances/blender",
+          "finalUrl": "https://miyako.com.bd/small-appliances/blender",
+          "bytes": 67131,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://miyako.com.bd/large-appliances/eid-offer",
+        "https://miyako.com.bd/cooling-heating/ac",
+        "https://miyako.com.bd/large-appliances/washing-machine",
+        "https://miyako.com.bd/small-appliances/blender"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Super Star (SSG)": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://ssgeshop.com/",
+      "note": "Super Star Group e-shop: lighting/fans/electrical.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "SSG Eshop",
+      "homepage_final_url": "https://ssgeshop.com/",
+      "pages": [
+        {
+          "url": "https://ssgeshop.com/",
+          "finalUrl": "https://ssgeshop.com/",
+          "bytes": 118908,
+          "offers_on_page": 0
+        }
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Haier BD": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://www.haier.com/bd/",
+      "note": "Official BD brand site; priced models but sales via partners (Electronics BD/Daraz/Pickaboo).",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "Haier Homepage-Haier Bangladesh",
+      "homepage_final_url": "https://www.haier.com/bd/",
+      "pages": [
+        {
+          "url": "https://www.haier.com/bd/",
+          "finalUrl": "https://www.haier.com/bd/",
+          "bytes": 93850,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.haier.com/bd/where-to-buy/promotions/",
+          "finalUrl": "https://www.haier.com/bd/where-to-buy/promotions/",
+          "bytes": 61592,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.haier.com/bd/freezers/",
+          "finalUrl": "https://www.haier.com/bd/freezers/",
+          "bytes": 85828,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.haier.com/bd/air-conditioners/",
+          "finalUrl": "https://www.haier.com/bd/air-conditioners/",
+          "bytes": 85842,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.haier.com/bd/washing-machines/",
+          "finalUrl": "https://www.haier.com/bd/washing-machines/",
+          "bytes": 86135,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://www.haier.com/bd/where-to-buy/promotions/",
+        "https://www.haier.com/bd/freezers/",
+        "https://www.haier.com/bd/air-conditioners/",
+        "https://www.haier.com/bd/washing-machines/",
+        "https://www.haier.com/bd/oven/"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Energypac Electronics": {
+      "segment": "electronics",
+      "city": "Dhaka",
+      "area": "Tejgaon",
+      "url": "https://www.energypacelectronics.com/",
+      "note": "Electrical/lighting (Legrand etc.); may be corporate, no priced shop.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "Energypac Electronics Ltd. – Powering Comfort & Efficiency",
+      "homepage_final_url": "https://www.energypacelectronics.com/",
+      "pages": [
+        {
+          "url": "https://www.energypacelectronics.com/",
+          "finalUrl": "https://www.energypacelectronics.com/",
+          "bytes": 133538,
+          "offers_on_page": 0
+        }
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Bay Emporium": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://www.amarbay.com/",
+      "note": "Retry: 0 in tech_offers.json 2026-12-28; ~22 branches claimed.",
+      "offers_extracted": 0,
+      "robots": "no robots.txt (HTML/SPA shell returned); homepage only, no rules to read",
+      "homepage_title": "AmarBay",
+      "homepage_final_url": "https://www.amarbay.com/",
+      "pages": [
+        {
+          "url": "https://www.amarbay.com/",
+          "finalUrl": "https://www.amarbay.com/",
+          "bytes": 1611,
+          "offers_on_page": 0
+        }
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Orion Footwear": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://orionfootwearltd.com/",
+      "note": "Retry: 0 in tech_offers.json 2026-12-28; ~30 outlets claimed.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "Orion Footwear Limited",
+      "homepage_final_url": "https://orionfootwearltd.com/",
+      "pages": [
+        {
+          "url": "https://orionfootwearltd.com/",
+          "finalUrl": "https://orionfootwearltd.com/",
+          "bytes": 643446,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://orionfootwearltd.com/shop",
+          "finalUrl": "https://orionfootwearltd.com/shop",
+          "bytes": 448570,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://orionfootwearltd.com/product-detail/mens-dress-44",
+          "finalUrl": "https://orionfootwearltd.com/product-detail/mens-dress-44",
+          "bytes": 977055,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://orionfootwearltd.com/shop",
+        "https://orionfootwearltd.com/product-detail/mens-dress-44"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Walkar Footwear": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://walkarfootwear.com/",
+      "note": "PRAN-RFL footwear, ~70 outlets claimed (missing-shops.csv).",
+      "offers_extracted": 0,
+      "robots": "rules read (Content-Signal: search=yes, ai-train=no, use=reference)",
+      "homepage_title": "Walkar Fashion | Othoba.com",
+      "homepage_final_url": "https://othoba.com/walkar-fashion",
+      "pages": [
+        {
+          "url": "https://walkarfootwear.com/",
+          "finalUrl": "https://othoba.com/walkar-fashion",
+          "bytes": 218822,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://walkarfootwear.com/shoe-rack-5",
+          "finalUrl": "https://othoba.com/walkar-fashion",
+          "bytes": 218822,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://walkarfootwear.com/dressing-table-4",
+          "finalUrl": "https://othoba.com/walkar-fashion",
+          "bytes": 218822,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://walkarfootwear.com/featured-recommendation",
+          "finalUrl": "https://othoba.com/walkar-fashion",
+          "bytes": 218822,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://walkarfootwear.com/shoe-rack-5",
+        "https://walkarfootwear.com/dressing-table-4",
+        "https://walkarfootwear.com/featured-recommendation"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Leatherex": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Khilgaon",
+      "url": "https://www.leatherex-fashion.com/",
+      "note": "Leather shoes/bags; Khilgaon/Banani/Dhanmondi/Bailey Road/Banasree/Farmgate.",
+      "offers_extracted": 0,
+      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    "Footloose BD": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Banani",
+      "url": "https://footloosebd.com/",
+      "note": "Women's leather footwear; Banani + Uttara Centrepoint.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "Home - FootlooseBD",
+      "homepage_final_url": "https://footloosebd.com/",
+      "pages": [
+        {
+          "url": "https://footloosebd.com/",
+          "finalUrl": "https://footloosebd.com/",
+          "bytes": 105531,
+          "offers_on_page": 0
+        }
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Crescent Footwear": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "New Elephant Road",
+      "url": "https://crescentfootwear.com/",
+      "note": "Verify live catalogue.",
+      "offers_extracted": 4,
+      "robots": "rules read",
+      "homepage_title": "Crescent Online Shop – Crescent eShop",
+      "homepage_final_url": "https://crescentfootwear.com/",
+      "pages": [
+        {
+          "url": "https://crescentfootwear.com/",
+          "finalUrl": "https://crescentfootwear.com/",
+          "bytes": 270392,
+          "offers_on_page": 4
+        },
+        {
+          "url": "https://crescentfootwear.com/product-tag/sale/",
+          "finalUrl": "https://crescentfootwear.com/product-tag/sale/",
+          "bytes": 195344,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://crescentfootwear.com/shop/",
+          "finalUrl": "https://crescentfootwear.com/shop/",
+          "bytes": 186591,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://crescentfootwear.com/shoe-size-chart/",
+          "finalUrl": "https://crescentfootwear.com/shoe-size-chart/",
+          "bytes": 143168,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://crescentfootwear.com/payment-options/",
+          "finalUrl": "https://crescentfootwear.com/payment-options/",
+          "bytes": 119031,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://crescentfootwear.com/product-tag/sale/",
+        "https://crescentfootwear.com/shop/",
+        "https://crescentfootwear.com/shoe-size-chart/",
+        "https://crescentfootwear.com/payment-options/"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 4,
+      "status": "worked: 4 offers"
+    },
+    "Legacy Sneakers": {
+      "segment": "fashion",
+      "city": "Chattogram",
+      "area": "Kazir Dewri",
+      "url": "https://legacysneakersbd.com/",
+      "note": "Multi-brand sneakers, Chattogram; NOT Legacy Footwear PLC (export manufacturer).",
+      "offers_extracted": 5,
+      "robots": "rules read",
+      "homepage_title": "Legacy Sneakers — 100% Original Sneakers in Bangladesh | Nike, Adidas, Woodland",
+      "homepage_final_url": "https://legacysneakersbd.com/",
+      "pages": [
+        {
+          "url": "https://legacysneakersbd.com/",
+          "finalUrl": "https://legacysneakersbd.com/",
+          "bytes": 161222,
+          "offers_on_page": 5
+        }
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 5,
+      "status": "worked: 5 offers"
+    },
+    "La Mode": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Banani",
+      "url": "https://www.lamodebd.com/",
+      "note": "Women's footwear/bags; Banani/Bailey Road/Dhanmondi.",
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "homepage_title": "Handcrafted Ladies footwear – La mode BD",
+      "homepage_final_url": "https://lamodebd.com/",
+      "pages": [
+        {
+          "url": "https://www.lamodebd.com/",
+          "finalUrl": "https://lamodebd.com/",
+          "bytes": 234708,
+          "offers_on_page": 6
+        },
+        {
+          "url": "https://www.lamodebd.com/collections/999-sale",
+          "finalUrl": "https://lamodebd.com/collections/999-sale",
+          "bytes": 224274,
+          "offers_on_page": 11
+        },
+        {
+          "url": "https://www.lamodebd.com/collections/heels",
+          "finalUrl": "https://lamodebd.com/collections/heels",
+          "bytes": 223025,
+          "offers_on_page": 9
+        },
+        {
+          "url": "https://www.lamodebd.com/collections/all-shoes",
+          "finalUrl": "https://lamodebd.com/collections/all-shoes",
+          "bytes": 223648,
+          "offers_on_page": 10
+        }
+      ],
+      "discovered": [
+        "https://www.lamodebd.com/collections/999-sale",
+        "https://www.lamodebd.com/collections/heels",
+        "https://www.lamodebd.com/collections/all-shoes"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 36,
+      "status": "worked: 8 offers"
+    },
+    "Pegasus Shoes": {
+      "segment": "fashion",
+      "city": "Gazipur",
+      "area": "Nationwide",
+      "url": "https://www.pegasusshoes.com.bd/",
+      "note": "Manufacturer — verify retail offers exist.",
+      "offers_extracted": 0,
+      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped, not bypassed"
+    },
+    "Pride Limited": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://www.pride-limited.com/",
+      "note": "Ethnic/family chain, e-commerce site.",
+      "offers_extracted": 8,
+      "robots": "no robots.txt (404); no rules to read",
+      "homepage_title": "Pride Limited | A Pride Group venture",
+      "homepage_final_url": "https://www.pride-limited.com/",
+      "pages": [
+        {
+          "url": "https://www.pride-limited.com/",
+          "finalUrl": "https://www.pride-limited.com/",
+          "bytes": 210035,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.pride-limited.com/sale",
+          "finalUrl": "https://www.pride-limited.com/sale",
+          "bytes": 201181,
+          "offers_on_page": 18
+        },
+        {
+          "url": "https://www.pride-limited.com/collection/pride-girls",
+          "finalUrl": "https://www.pride-limited.com/collection/pride-girls",
+          "bytes": 243096,
+          "offers_on_page": 13
+        },
+        {
+          "url": "https://www.pride-limited.com/kids/boys/panjabi",
+          "finalUrl": "https://www.pride-limited.com/kids/boys/panjabi",
+          "bytes": 177713,
+          "offers_on_page": 5
+        },
+        {
+          "url": "https://www.pride-limited.com/men/smart-casual/tees-and-polos",
+          "finalUrl": "https://www.pride-limited.com/men/smart-casual/tees-and-polos",
+          "bytes": 166705,
+          "offers_on_page": 4
+        }
+      ],
+      "discovered": [
+        "https://www.pride-limited.com/sale",
+        "https://www.pride-limited.com/collection/pride-girls",
+        "https://www.pride-limited.com/kids/boys/panjabi",
+        "https://www.pride-limited.com/men/smart-casual/tees-and-polos",
+        "https://www.pride-limited.com/men"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 25,
+      "status": "worked: 8 offers"
+    },
+    "Raw Nation": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://www.rawnation.net/",
+      "note": "Premium casual; Jamuna/Bashundhara City/Dhanmondi.",
+      "offers_extracted": 0,
+      "robots": "no robots.txt (404); no rules to read",
+      "homepage_title": "Raw Nation",
+      "homepage_final_url": "https://www.rawnation.net/",
+      "pages": [
+        {
+          "url": "https://www.rawnation.net/",
+          "finalUrl": "https://www.rawnation.net/",
+          "bytes": 189078,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.rawnation.net/page2/offers",
+          "finalUrl": "https://www.rawnation.net/page2/offers",
+          "bytes": 132158,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.rawnation.net/catalog2/category/biker-collection",
+          "finalUrl": "https://www.rawnation.net/catalog2/category/biker-collection",
+          "bytes": 181155,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.rawnation.net/Catalog2/Category/shoes",
+          "finalUrl": "https://www.rawnation.net/catalog2/category/shoes",
+          "bytes": 180972,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.rawnation.net/Catalog2/Category/panjabi",
+          "finalUrl": "https://www.rawnation.net/catalog2/category/panjabi",
+          "bytes": 181946,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://www.rawnation.net/page2/offers",
+        "https://www.rawnation.net/catalog2/category/biker-collection",
+        "https://www.rawnation.net/Catalog2/Category/shoes",
+        "https://www.rawnation.net/Catalog2/Category/panjabi",
+        "https://www.rawnation.net/Catalog2/Category/polo",
+        "https://www.rawnation.net/Page2/men"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Plus Point": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://pluspoint.com.bd/",
+      "note": "Menswear, 30+ outlets claimed.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "PLUS POINT",
+      "homepage_final_url": "https://pluspoint.com.bd/",
+      "pages": [
+        {
+          "url": "https://pluspoint.com.bd/",
+          "finalUrl": "https://pluspoint.com.bd/",
+          "bytes": 452034,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://pluspoint.com.bd/collections/all",
+          "finalUrl": "https://pluspoint.com.bd/collections/all",
+          "bytes": 492016,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://pluspoint.com.bd/collections/formal-dress",
+          "finalUrl": "https://pluspoint.com.bd/collections/formal-dress",
+          "bytes": 220080,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://pluspoint.com.bd/collections/pant",
+          "finalUrl": "https://pluspoint.com.bd/collections/pant",
+          "bytes": 459125,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://pluspoint.com.bd/collections/all",
+        "https://pluspoint.com.bd/collections/formal-dress",
+        "https://pluspoint.com.bd/collections/pant"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Top Ten Mart": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://toptenmartltd.com/",
+      "note": "Family fashion; not Top Ten-1.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "Top Ten Mart Ltd | Top Fashion Brand In Bangladesh",
+      "homepage_final_url": "https://toptenmartltd.com/",
+      "pages": [
+        {
+          "url": "https://toptenmartltd.com/",
+          "finalUrl": "https://toptenmartltd.com/",
+          "bytes": 535613,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://toptenmartltd.com/collections/tie",
+          "finalUrl": "https://toptenmartltd.com/collections/tie",
+          "bytes": 348415,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://toptenmartltd.com/collections/footwear-1",
+          "finalUrl": "https://toptenmartltd.com/collections/footwear-1",
+          "bytes": 467083,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://toptenmartltd.com/collections/saree",
+          "finalUrl": "https://toptenmartltd.com/collections/saree",
+          "bytes": 403503,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://toptenmartltd.com/collections/half-shirt",
+          "finalUrl": "https://toptenmartltd.com/collections/half-shirt",
+          "bytes": 379387,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://toptenmartltd.com/collections/tie",
+        "https://toptenmartltd.com/collections/footwear-1",
+        "https://toptenmartltd.com/collections/saree",
+        "https://toptenmartltd.com/collections/half-shirt",
+        "https://toptenmartltd.com/collections/mens"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "HOOR": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://hoor.com.bd/",
+      "note": "Women's ethnic, Jamuna Group.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "Hoor The Brand",
+      "homepage_final_url": "https://hoor.com.bd/",
+      "pages": [
+        {
+          "url": "https://hoor.com.bd/",
+          "finalUrl": "https://hoor.com.bd/",
+          "bytes": 1200545,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://hoor.com.bd/shop/",
+          "finalUrl": "https://hoor.com.bd/shop/",
+          "bytes": 735230,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://hoor.com.bd/product-category/woman/saree/",
+          "finalUrl": "https://hoor.com.bd/product-category/woman/saree/",
+          "bytes": 378557,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://hoor.com.bd/product-category/men/pant/",
+          "finalUrl": "https://hoor.com.bd/product-category/men/pant/",
+          "bytes": 470800,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://hoor.com.bd/product-category/men/",
+          "finalUrl": "https://hoor.com.bd/product-category/men/",
+          "bytes": 727568,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://hoor.com.bd/shop/",
+        "https://hoor.com.bd/product-category/woman/saree/",
+        "https://hoor.com.bd/product-category/men/pant/",
+        "https://hoor.com.bd/product-category/men/"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Fascino": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://www.fascinobd.com/",
+      "note": "Womenswear; Dhanmondi/Uttara/Mirpur/Chattogram.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "FASCINO | Bangladesh",
+      "homepage_final_url": "https://www.fascinobd.com/",
+      "pages": [
+        {
+          "url": "https://www.fascinobd.com/",
+          "finalUrl": "https://www.fascinobd.com/",
+          "bytes": 714865,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.fascinobd.com/brands/republic-womenswear",
+          "finalUrl": "https://www.fascinobd.com/brands/republic-womenswear",
+          "bytes": 694631,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://www.fascinobd.com/brands/republic-womenswear"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Tangail Saree Kutir": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://www.tskbd.com/",
+      "note": "Saree since 1982; Bailey Road/Gulshan/Bashundhara City.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "TSK Home - Tangail Saree Kutir Ltd.",
+      "homepage_final_url": "https://tskbd.com/",
+      "pages": [
+        {
+          "url": "https://www.tskbd.com/",
+          "finalUrl": "https://tskbd.com/",
+          "bytes": 249856,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.tskbd.com/product-category/premium-collection/",
+          "finalUrl": "https://tskbd.com/product-category/premium-collection/",
+          "bytes": 186607,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.tskbd.com/product-category/saree/",
+          "finalUrl": "https://tskbd.com/product-category/saree/",
+          "bytes": 186122,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://www.tskbd.com/product-category/premium-collection/",
+        "https://www.tskbd.com/product-category/saree/"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Gorur Ghash": {
+      "segment": "fashion",
+      "city": "Dhaka",
+      "area": "Online",
+      "url": "https://gorurghash.com/",
+      "note": "Unisex casual online brand.",
+      "offers_extracted": 0,
+      "robots": "rules read (Content-Signal: search=yes, ai-train=no, use=reference)",
+      "homepage_title": "Home - Gorur Ghash",
+      "homepage_final_url": "https://gorurghash.com/",
+      "pages": [
+        {
+          "url": "https://gorurghash.com/",
+          "finalUrl": "https://gorurghash.com/",
+          "bytes": 690002,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://gorurghash.com/shop/",
+          "finalUrl": "https://gorurghash.com/shop/",
+          "bytes": 241691,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://gorurghash.com/shop/"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Time Zone": {
+      "segment": "watch",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://timezonebd.com/",
+      "note": "Biggest watch chain claimed, 70+ centres.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "Authorized Watch Shop in Bangladesh for Authentic Watches",
+      "homepage_final_url": "https://timezonebd.com/",
+      "pages": [
+        {
+          "url": "https://timezonebd.com/",
+          "finalUrl": "https://timezonebd.com/",
+          "bytes": 7331,
+          "offers_on_page": 0
+        }
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    },
+    "Time Park": {
+      "segment": "watch",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "url": "https://timepark.com.bd/",
+      "note": "Shimanto Square Dhanmondi; Shopify-like.",
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "homepage_title": "Time Park BD | Casio & Fossil Watches in Bangladesh – TIME PARK",
+      "homepage_final_url": "https://timepark.com.bd/",
+      "pages": [
+        {
+          "url": "https://timepark.com.bd/",
+          "finalUrl": "https://timepark.com.bd/",
+          "bytes": 653476,
+          "offers_on_page": 82
+        },
+        {
+          "url": "https://timepark.com.bd/collections",
+          "finalUrl": "https://timepark.com.bd/collections",
+          "bytes": 273119,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://timepark.com.bd/collections/h-e-watches",
+          "finalUrl": "https://timepark.com.bd/collections/h-e-watches",
+          "bytes": 831376,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://timepark.com.bd/collections/men",
+          "finalUrl": "https://timepark.com.bd/collections/men",
+          "bytes": 831137,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://timepark.com.bd/collections",
+        "https://timepark.com.bd/collections/h-e-watches",
+        "https://timepark.com.bd/collections/men"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 82,
+      "status": "worked: 8 offers"
+    },
+    "Fastrack BD": {
+      "segment": "watch",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "url": "https://fastrackbd.com/",
+      "note": "Claims official; authorization not verified — label as shop name only.",
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "homepage_title": "Original Fastrack & Titan Watches in Bangladesh- Fastrack BD",
+      "homepage_final_url": "https://fastrackbd.com/",
+      "pages": [
+        {
+          "url": "https://fastrackbd.com/",
+          "finalUrl": "https://fastrackbd.com/",
+          "bytes": 213020,
+          "offers_on_page": 20
+        },
+        {
+          "url": "https://fastrackbd.com/shop/",
+          "finalUrl": "https://fastrackbd.com/shop/",
+          "bytes": 210926,
+          "offers_on_page": 30
+        },
+        {
+          "url": "https://fastrackbd.com/categories/gents-watch/",
+          "finalUrl": "https://fastrackbd.com/categories/gents-watch/",
+          "bytes": 212371,
+          "offers_on_page": 30
+        }
+      ],
+      "discovered": [
+        "https://fastrackbd.com/shop/",
+        "https://fastrackbd.com/categories/gents-watch/"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 44,
+      "status": "worked: 8 offers"
+    },
+    "Casio BD (Japan Timepiece)": {
+      "segment": "watch",
+      "city": "Dhaka",
+      "area": "Purana Paltan",
+      "url": "https://casio.com.bd/",
+      "note": "Seller named Japan Timepiece; do not label official Casio.",
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "homepage_title": "Original Casio Watch Price in Bangladesh | Japan Timepiece",
+      "homepage_final_url": "https://casio.com.bd/",
+      "pages": [
+        {
+          "url": "https://casio.com.bd/",
+          "finalUrl": "https://casio.com.bd/",
+          "bytes": 277645,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://casio.com.bd/shop",
+          "finalUrl": "https://casio.com.bd/shop",
+          "bytes": 107080,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://casio.com.bd/collections/men",
+          "finalUrl": "https://casio.com.bd/collections/men",
+          "bytes": 128377,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://casio.com.bd/shop",
+        "https://casio.com.bd/collections/men"
+      ],
+      "overlap_excluded": 0,
+      "offers_found_total": 0,
+      "status": "currently no verifiable discount: no old>new price pair with photo in fetched HTML (JS-rendered, single price only, or no discount running)"
+    }
+  },
+  "offers": [
+    {
+      "segment": "electronics",
+      "shopName": "Electra",
+      "brand": "Samsung",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "TV",
+      "title": "SAMSUNG UA43U8000H 43\" Crystal 4K UHD | Tizen™ OS Smart TV |",
+      "oldPrice": 60900,
+      "newPrice": 55900,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electrabd.com/product/samsung-ua43u8000h-43-crystal-4k-uhd--tizen-os-smart-tv-",
+      "imageUrl": "https://electrabd.com/public/uploads/all/8gT2GclDJGfY13y1PPZvz2vJ9X5P8XgOVGUj9CTZ.avif",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:22:49.059904+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electra",
+      "brand": "Samsung",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Fridge",
+      "title": "Samsung Refrigerator RT42CG6442B1TC | 427Ltr.",
+      "oldPrice": 137900,
+      "newPrice": 121900,
+      "discountPercent": 12,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electrabd.com/product/samsung-refrigerator-rt42cg6442b1tc--415-ltr-u2bpi",
+      "imageUrl": "https://electrabd.com/public/uploads/all/JxdJnRJJNnQpyhGCLz4D5ccBY0wySzw16yz4PY0g.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:22:52.341517+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electra",
+      "brand": "Whirlpool",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "AC",
+      "title": "Whirlpool AC 1.5T SUPREMECOOL PRO 3S COPR INV (60025)",
+      "oldPrice": 99990,
+      "newPrice": 89990,
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electrabd.com/product/whirlpool-ac-15t-supremecool-pro-3s-copr-inv-60025",
+      "imageUrl": "https://electrabd.com/public/uploads/all/gaDGfNYJdSEoPuwlFL58QeaXW95NkRW9rwTgLxUM.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:22:55.355440+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electra",
+      "brand": "Samsung",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Washing Machine",
+      "title": "Samsung Top Loading Washing machine- 9.5KG",
+      "oldPrice": 65900,
+      "newPrice": 52900,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electrabd.com/product/samsung-top-loading-washing-machine--95kg",
+      "imageUrl": "https://electrabd.com/public/uploads/all/BqgYfheLL5Itm31DpHReR5SvOFziQI3oLEgwBvni.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:22:58.389801+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electra",
+      "brand": "Whirlpool",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Other",
+      "title": "Whirlpool SW Pro 8.0 Kg Grey BD| 31635",
+      "oldPrice": 44490,
+      "newPrice": 40990,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electrabd.com/product/whirlpool-sw-pro-h-80-kg-grey-bd--80-kg--31635",
+      "imageUrl": "https://electrabd.com/public/uploads/all/gy4aKlvLBjI5c7eHSKXvyAaDL2tduENleQDb9njY.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:22:58.390128+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electra",
+      "brand": "Samsung",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "TV",
+      "title": "SAMSUNG UA43U8510H 43\" Crystal 4K UHD | Tizen™ OS Smart TV |",
+      "oldPrice": 62900,
+      "newPrice": 59900,
+      "discountPercent": 5,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electrabd.com/product/samsung-ua43u8510h-43-crystal-4k-uhd--tizen-os-smart-tv-",
+      "imageUrl": "https://electrabd.com/public/uploads/all/SHM12zVnI4b48e1zWzPyZ39WsJQ92ny3SieluYZg.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:22:49.059431+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electra",
+      "brand": "Samsung",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Fridge",
+      "title": "Samsung Top Mount Freezer-Refrigerator | RT35CB564422SS | 360 LTR",
+      "oldPrice": 121900,
+      "newPrice": 113900,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electrabd.com/product/samsung-top-mount-freezer-refrigerator--rt35cb564422ss---360-ltr",
+      "imageUrl": "https://electrabd.com/public/uploads/all/iguTTV7pI9tyLXYIuOrTxG8glTsR7uvz7rbNHU3K.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:22:45.729051+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electra",
+      "brand": "Electra",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "AC",
+      "title": "Electra Inverter Air Conditioner 1 Ton",
+      "oldPrice": 56900,
+      "newPrice": 54900,
+      "discountPercent": 4,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electrabd.com/product/electra-inverter-air-conditioner",
+      "imageUrl": "https://electrabd.com/public/uploads/all/dHGPelIeI7UZ8EXb1urqvQR9Khe05NINOyIaaNI5.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:22:55.355996+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electronics Bangladesh",
+      "brand": "Samsung",
+      "city": "Dhaka",
+      "area": "Mirpur ECB Chattar",
+      "category": "TV",
+      "title": "Samsung 55 Inch Crystal UHD 4K Smart TV (55U8000F)",
+      "oldPrice": 90900,
+      "newPrice": 60900,
+      "discountPercent": 33,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electronicsbangladesh.com/product/samsung-55-inch-crystal-uhd-4k-smart-tv-55u8000f",
+      "imageUrl": "https://adminapi.electronicsbangladesh.com/storage/media/medium/55U8000F-2565.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:08.229878+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electronics Bangladesh",
+      "brand": "Hitachi",
+      "city": "Dhaka",
+      "area": "Mirpur ECB Chattar",
+      "category": "Fridge",
+      "title": "Hitachi 198 Liters 2 Doors Inverter Refrigerator (HRTN5198MXMD)",
+      "oldPrice": 76900,
+      "newPrice": 48900,
+      "discountPercent": 36,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electronicsbangladesh.com/product/hitachi-198-liters-2-doors-inverter-refrigerator-hrtn5198mxmd",
+      "imageUrl": "https://adminapi.electronicsbangladesh.com/storage/media/medium/HRTN5198MXMD-9260.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:08.258233+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electronics Bangladesh",
+      "brand": "Hisense",
+      "city": "Dhaka",
+      "area": "Mirpur ECB Chattar",
+      "category": "AC",
+      "title": "Hisense 1.5 Ton Smart Comfort AC (AS-18CW4RXSKF00AU)",
+      "oldPrice": 63900,
+      "newPrice": 37990,
+      "discountPercent": 41,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electronicsbangladesh.com/product/hisense-1-5-ton-smart-comfort-ac-as-18cw4rxskf00au",
+      "imageUrl": "https://adminapi.electronicsbangladesh.com/storage/media/medium/AS-18CW4RXSKF00AU-2294.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:08.226417+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electronics Bangladesh",
+      "brand": "Haier",
+      "city": "Dhaka",
+      "area": "Mirpur ECB Chattar",
+      "category": "Washing Machine",
+      "title": "Haier 7.5kg Top Load Automatic Washing Machine (HWM75-ABFIS6)",
+      "oldPrice": 29990,
+      "newPrice": 20990,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electronicsbangladesh.com/product/haier-7-5kg-top-load-washing-machine-hwm75-abfis6",
+      "imageUrl": "https://adminapi.electronicsbangladesh.com/storage/media/medium/HWM75-ABFIS6-4472.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:08.269024+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electronics Bangladesh",
+      "brand": "Philips",
+      "city": "Dhaka",
+      "area": "Mirpur ECB Chattar",
+      "category": "Kitchen",
+      "title": "Philips 3.2 Liters Air Fryer (NA110/00)",
+      "oldPrice": 11500,
+      "newPrice": 4999,
+      "discountPercent": 57,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electronicsbangladesh.com/product/philips-3-2liters-1000-series-air-fryer-na110-00",
+      "imageUrl": "https://adminapi.electronicsbangladesh.com/storage/media/medium/NA110-8584.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:08.305502+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electronics Bangladesh",
+      "brand": "Philips",
+      "city": "Dhaka",
+      "area": "Mirpur ECB Chattar",
+      "category": "Other",
+      "title": "Philips Super Heavy Duty Dry Iron (GC181/80)",
+      "oldPrice": 4150,
+      "newPrice": 2999,
+      "discountPercent": 28,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electronicsbangladesh.com/product/philips-super-heavy-duty-dry-iron-gc181-80",
+      "imageUrl": "https://adminapi.electronicsbangladesh.com/storage/media/medium/GC181-2588.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:08.313634+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electronics Bangladesh",
+      "brand": "Samsung",
+      "city": "Dhaka",
+      "area": "Mirpur ECB Chattar",
+      "category": "TV",
+      "title": "Samsung 43 Inch Crystal UHD 4K Smart TV (43U8000H)",
+      "oldPrice": 60900,
+      "newPrice": 44990,
+      "discountPercent": 26,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electronicsbangladesh.com/product/samsung-43-inch-crystal-uhd-4k-smart-tv-43u8000h",
+      "imageUrl": "https://adminapi.electronicsbangladesh.com/storage/media/medium/43U8000H-8757.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:08.227036+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Electronics Bangladesh",
+      "brand": "Samsung",
+      "city": "Dhaka",
+      "area": "Mirpur ECB Chattar",
+      "category": "Fridge",
+      "title": "Samsung 700 Liters Side By Side No Frost Refrigerator (RS72R5011B4/D3)",
+      "oldPrice": 204900,
+      "newPrice": 146900,
+      "discountPercent": 28,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://electronicsbangladesh.com/product/samsung-700l-side-by-side-no-frost-refrigerator-rs72r5011b4d3",
+      "imageUrl": "https://adminapi.electronicsbangladesh.com/storage/media/medium/RS72R5011B4-8151.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:08.260491+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Digico",
+      "brand": "Philips",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Other",
+      "title": "Philips BT1230/18 Beard Trimmer",
+      "oldPrice": 2480,
+      "newPrice": 1590,
+      "discountPercent": 36,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.digico.com.bd/beauty-health/beard-trimmers/philips-bt1230-18-beard-trimmer/",
+      "imageUrl": "https://www.digico.com.bd/wp-content/uploads/2026/07/1-copy-5-76x88.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:25.539287+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Digico",
+      "brand": "Digico",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Other",
+      "title": "1MORE EVO TWS",
+      "oldPrice": 15999,
+      "newPrice": 15399,
+      "discountPercent": 4,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.digico.com.bd/lifestyle-gadgets-accessories/1more-evo-tws/",
+      "imageUrl": "https://www.digico.com.bd/wp-content/uploads/2026/07/1MORE-EVO-TWS_1-65x74.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:25.552186+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Digico",
+      "brand": "Digico",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Other",
+      "title": "1MORE ComfoBuds Mini TWS",
+      "oldPrice": 9999,
+      "newPrice": 9650,
+      "discountPercent": 3,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.digico.com.bd/lifestyle-gadgets-accessories/1more-comfobuds-mini-tws/",
+      "imageUrl": "https://www.digico.com.bd/wp-content/uploads/2026/07/1MORE-ComfoBuds-Mini-TWS_1-65x74.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:25.551859+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Digico",
+      "brand": "Digico",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Other",
+      "title": "1MORE PistonBuds Pro TWS",
+      "oldPrice": 5999,
+      "newPrice": 5790,
+      "discountPercent": 3,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.digico.com.bd/lifestyle-gadgets-accessories/1more-pistonbuds-pro-tws/",
+      "imageUrl": "https://www.digico.com.bd/wp-content/uploads/2026/07/1MORE-PistonBuds-Pro-TWS_1-65x74.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:25.552558+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Dream Electronics BD",
+      "brand": "Sony",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "TV",
+      "title": "Sony Bravia KD-55X75K 55 INCH 4K UHD Smart Google TV",
+      "oldPrice": 120000,
+      "newPrice": 90000,
+      "discountPercent": 25,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.drm.com.bd/sony-bravia-kd-55x75k-55-inch-4k-uhd-smart-google-tv-in-bd",
+      "imageUrl": "https://www.drm.com.bd/image/cache/catalog/Sony/KD-55X75K/sony-bravia-kd-55x75k-55-inch-4k-uhd-smart-google-tv-in-bd-350x300w.jpg.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:41.518861+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Dream Electronics BD",
+      "brand": "Haier",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Fridge",
+      "title": "Haier HCF-230SGML 200L Chest Freezer",
+      "oldPrice": 48400,
+      "newPrice": 40500,
+      "discountPercent": 16,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.drm.com.bd/haier-hcf-230sgml-200l-chest-freezer",
+      "imageUrl": "https://www.drm.com.bd/image/cache/catalog/Refrigerator%20Image/haier-hcf-230sgm-200l-chest-freezer-350x300w.jpg.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:41.524380+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Dream Electronics BD",
+      "brand": "Xiaomi",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "AC",
+      "title": "Xiaomi Viomi A2 Non-Inverter 2 Ton Split AC",
+      "oldPrice": 96000,
+      "newPrice": 58500,
+      "discountPercent": 39,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.drm.com.bd/viomi-a2-2-ton-split-type-non-inverter-air-conditioner",
+      "imageUrl": "https://www.drm.com.bd/image/cache/catalog/f/r/front_side_viomi_2-350x300h.jpg.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:41.521914+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Dream Electronics BD",
+      "brand": "Midea",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Other",
+      "title": "Midea YKR-T/011E AC Remote Control",
+      "oldPrice": 1500,
+      "newPrice": 1000,
+      "discountPercent": 33,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.drm.com.bd/midea-ykr-t-011e-ac-remote-control",
+      "imageUrl": "https://www.drm.com.bd/image/cache/catalog/Accessories%20Image/midea-ykr-t-011e-ac-remote-control-350x300w.jpg.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:41.523096+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Dream Electronics BD",
+      "brand": "TCL",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "TV",
+      "title": "TCL 55T6D 55 Inch 4K UHD QLED Smart Google TV",
+      "oldPrice": 87990,
+      "newPrice": 69000,
+      "discountPercent": 22,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.drm.com.bd/tcl-55t6d-55-inch-4k-qled-google-tv",
+      "imageUrl": "https://www.drm.com.bd/image/cache/catalog/TV%20Image/tcl-55t6d-55-inch-qled-google-tv-350x300w.jpg.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:41.520323+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Dream Electronics BD",
+      "brand": "Midea",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "AC",
+      "title": "Midea MSI-24CRN 2-Ton Split Type Inverter AC",
+      "oldPrice": 89990,
+      "newPrice": 63000,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.drm.com.bd/midea-msi-24crn-2-ton-split-type-inverter-ac",
+      "imageUrl": "https://www.drm.com.bd/image/cache/catalog/Media/midea-msi-24crn-2-ton-split-type-inverter-ac-1-350x300h.jpg.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:41.521443+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Dream Electronics BD",
+      "brand": "Gree",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Other",
+      "title": "Gree YAN1F1 Air Conditioner Remote Control",
+      "oldPrice": 1500,
+      "newPrice": 1000,
+      "discountPercent": 33,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.drm.com.bd/gree-yan1f1-for-universal-ac%20-remote-control",
+      "imageUrl": "https://www.drm.com.bd/image/cache/catalog/Accessories%20Image/gree-yan1f1-for-universal-air-conditonar-remote-350x300w.jpg.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:41.523382+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "electronics",
+      "shopName": "Dream Electronics BD",
+      "brand": "Xiaomi",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "TV",
+      "title": "Xiaomi X Mini LED 65 Inch 4K Smart Google TV",
+      "oldPrice": 126999,
+      "newPrice": 102000,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.drm.com.bd/xiaomi-x-mini-led-65-inch-4k-smart-google-tv",
+      "imageUrl": "https://www.drm.com.bd/image/cache/catalog/products_2026/xiaomi-x-mini-led-65-inch-4k-smart-google-tv-right-350x300w.jpg.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:23:41.520816+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Crescent Footwear",
+      "brand": "Crescent Footwear",
+      "city": "Dhaka",
+      "area": "New Elephant Road",
+      "category": "Accessories",
+      "title": "Gents Wallet",
+      "oldPrice": 1590,
+      "newPrice": 1113,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://crescentfootwear.com/product/gents-wallet-25/",
+      "imageUrl": "https://crescentfootwear.com/wp-content/uploads/2023/06/1460116-2.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:18.990066+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Crescent Footwear",
+      "brand": "Crescent Footwear",
+      "city": "Dhaka",
+      "area": "New Elephant Road",
+      "category": "Accessories",
+      "title": "Gents Wallet",
+      "oldPrice": 1590,
+      "newPrice": 1113,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://crescentfootwear.com/product/gents-wallet-26/",
+      "imageUrl": "https://crescentfootwear.com/wp-content/uploads/2023/06/1460219-2.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:18.990469+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Crescent Footwear",
+      "brand": "Crescent Footwear",
+      "city": "Dhaka",
+      "area": "New Elephant Road",
+      "category": "Accessories",
+      "title": "Gents Wallet",
+      "oldPrice": 990,
+      "newPrice": 693,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://crescentfootwear.com/product/gents-wallet-22/",
+      "imageUrl": "https://crescentfootwear.com/wp-content/uploads/2023/05/1460310-2.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:18.991146+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Crescent Footwear",
+      "brand": "Crescent Footwear",
+      "city": "Dhaka",
+      "area": "New Elephant Road",
+      "category": "Accessories",
+      "title": "Gents Wallet",
+      "oldPrice": 690,
+      "newPrice": 550,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://crescentfootwear.com/product/gents-wallet-23/",
+      "imageUrl": "https://crescentfootwear.com/wp-content/uploads/2023/05/1460244-2.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:18.990823+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Legacy Sneakers",
+      "brand": "Nike",
+      "city": "Chattogram",
+      "area": "Kazir Dewri",
+      "category": "Shoes",
+      "title": "Nike Air Max Cirro slides",
+      "oldPrice": 8000,
+      "newPrice": 4000,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://legacysneakersbd.com/product/nike-air-max-cirro-slides-serb",
+      "imageUrl": "https://uqiimoxxjopawwgufafv.supabase.co/storage/v1/object/sign/product-images/4f2f8366-81da-4bc7-8a4d-f8a573d73632.webp?token=eyJraWQiOiI5NjQ5YzdiZS1jYjQ4LTQ2ZmEtYjlkMi01ZjU0YTc4OTUwNTMiLCJhbGciOiJIUzUxMiJ9.eyJ1cmwiOiJwcm9kdWN0LWltYWdlcy80ZjJmODM2Ni04MWRhLTRiYzctOGE0ZC1mOGE1NzNkNzM2MzIud2VicCIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTQ5MTQwMTUsImV4cCI6MjExMDI3NDAxNX0.tF71WjmW-INagwTI5eCEGB30dhJtMdtXaJheDenK-4bezLHmb4JxYNXCjinAOwXcZFBzaKeMZbYm4t38lQDuvA",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:35.129775+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Legacy Sneakers",
+      "brand": "Legacy Sneakers",
+      "city": "Chattogram",
+      "area": "Kazir Dewri",
+      "category": "Shoes",
+      "title": "Under Armour UA Ignite Slides",
+      "oldPrice": 8000,
+      "newPrice": 4000,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://legacysneakersbd.com/product/under-armour-ua-ignite-slides-jw7j",
+      "imageUrl": "https://uqiimoxxjopawwgufafv.supabase.co/storage/v1/object/sign/product-images/4755c110-d8de-4c6f-93fd-eb1a51782344.webp?token=eyJraWQiOiI5NjQ5YzdiZS1jYjQ4LTQ2ZmEtYjlkMi01ZjU0YTc4OTUwNTMiLCJhbGciOiJIUzUxMiJ9.eyJ1cmwiOiJwcm9kdWN0LWltYWdlcy80NzU1YzExMC1kOGRlLTRjNmYtOTNmZC1lYjFhNTE3ODIzNDQud2VicCIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTQ5MTMzMDQsImV4cCI6MjExMDI3MzMwNH0.FosS81-haaGlpq8nILq9CYifZpJWywaAinK8aV4-kP3kxNl24eIM_kwTDBrh9F13StA-5GFSLV2YQcEaFmlFEQ",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:35.130149+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Legacy Sneakers",
+      "brand": "Legacy Sneakers",
+      "city": "Chattogram",
+      "area": "Kazir Dewri",
+      "category": "Shoes",
+      "title": "Woodland Casual Shoes",
+      "oldPrice": 6500,
+      "newPrice": 4500,
+      "discountPercent": 31,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://legacysneakersbd.com/product/woodland-casual-shoes-a7o8",
+      "imageUrl": "https://uqiimoxxjopawwgufafv.supabase.co/storage/v1/object/sign/product-images/5d7bda31-cc58-4bd6-acd0-072cea47397f.webp?token=eyJraWQiOiI5NjQ5YzdiZS1jYjQ4LTQ2ZmEtYjlkMi01ZjU0YTc4OTUwNTMiLCJhbGciOiJIUzUxMiJ9.eyJ1cmwiOiJwcm9kdWN0LWltYWdlcy81ZDdiZGEzMS1jYzU4LTRiZDYtYWNkMC0wNzJjZWE0NzM5N2Yud2VicCIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTU0MzcxOTgsImV4cCI6MjExMDc5NzE5OH0.YUhpc4ofKcaKgzjQvCHc_A96varqe2e_geFcw2CCAlBKUPmxndBaxtXom721eQaqf96v0nSVcjcMxPbCxUumRw",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:35.129345+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Legacy Sneakers",
+      "brand": "Legacy Sneakers",
+      "city": "Chattogram",
+      "area": "Kazir Dewri",
+      "category": "Shoes",
+      "title": "Jordan Zion 3 NRG",
+      "oldPrice": 12799,
+      "newPrice": 8800,
+      "discountPercent": 31,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://legacysneakersbd.com/product/jordan-zion-3-nrg-nklj",
+      "imageUrl": "https://uqiimoxxjopawwgufafv.supabase.co/storage/v1/object/sign/product-images/96c12039-fdab-4f32-bbab-bc03310343f1.webp?token=eyJraWQiOiI5NjQ5YzdiZS1jYjQ4LTQ2ZmEtYjlkMi01ZjU0YTc4OTUwNTMiLCJhbGciOiJIUzUxMiJ9.eyJ1cmwiOiJwcm9kdWN0LWltYWdlcy85NmMxMjAzOS1mZGFiLTRmMzItYmJhYi1iYzAzMzEwMzQzZjEud2VicCIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTQ1NjMzODksImV4cCI6MjEwOTkyMzM4OX0.9gucj52SMO-G7KpRmWQxPnY62wIeiVKb4Pa40KyUcf-wg2J9X3OG0ftJwcWnD05GCWXIgJ-GhQxQMYKZIjLTsg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:35.130581+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Legacy Sneakers",
+      "brand": "Legacy Sneakers",
+      "city": "Chattogram",
+      "area": "Kazir Dewri",
+      "category": "Shoes",
+      "title": "Clarks Wallabee Boot",
+      "oldPrice": 12800,
+      "newPrice": 8900,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://legacysneakersbd.com/product/clarks-wallabee-boot-0e99",
+      "imageUrl": "https://uqiimoxxjopawwgufafv.supabase.co/storage/v1/object/sign/product-images/0dc2f6a9-5adb-44b5-91a6-3b3d3ce144d6.webp?token=eyJraWQiOiI5NjQ5YzdiZS1jYjQ4LTQ2ZmEtYjlkMi01ZjU0YTc4OTUwNTMiLCJhbGciOiJIUzUxMiJ9.eyJ1cmwiOiJwcm9kdWN0LWltYWdlcy8wZGMyZjZhOS01YWRiLTQ0YjUtOTFhNi0zYjNkM2NlMTQ0ZDYud2VicCIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTQ1NTg4NjIsImV4cCI6MjEwOTkxODg2Mn0.9A2pdI5GGJYDPw-ZGCdeS3n70Y0vJH-LTE_jwDGMreRo-DZgbu3BwE68ST-W-Kd1XGmgbW-mdwcD39AowZwaGw",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:35.130937+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "La Mode",
+      "brand": "La Mode",
+      "city": "Dhaka",
+      "area": "Banani",
+      "category": "Shoes",
+      "title": "Ruhi Rangoli Rainbow Gold",
+      "oldPrice": 2250,
+      "newPrice": 1111,
+      "discountPercent": 51,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.lamodebd.com/collections/all-products/products/ruhi-rangoli-rainbow-gold",
+      "imageUrl": "https://lamodebd.com/cdn/shop/files/Gemini_Generated_Image_a411d95d88308620_{width}x.jpg?v=1798104242",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:39.245163+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "La Mode",
+      "brand": "La Mode",
+      "city": "Dhaka",
+      "area": "Banani",
+      "category": "Shoes",
+      "title": "Ruhi Rangoli Gold",
+      "oldPrice": 2250,
+      "newPrice": 1111,
+      "discountPercent": 51,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.lamodebd.com/collections/all-products/products/ruhi-rangoli-gold",
+      "imageUrl": "https://lamodebd.com/cdn/shop/files/Gemini_Generated_Image_a960cb2449259058_{width}x.jpg?v=1798103904",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:39.245601+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "La Mode",
+      "brand": "La Mode",
+      "city": "Dhaka",
+      "area": "Banani",
+      "category": "Shoes",
+      "title": "Ruhi Rangoli Silver",
+      "oldPrice": 2250,
+      "newPrice": 1111,
+      "discountPercent": 51,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.lamodebd.com/collections/all-products/products/ruhi-rangoli-silver",
+      "imageUrl": "https://lamodebd.com/cdn/shop/files/Gemini_Generated_Image_425e8f9de904387c_{width}x.jpg?v=1798102066",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:39.245911+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "La Mode",
+      "brand": "La Mode",
+      "city": "Dhaka",
+      "area": "Banani",
+      "category": "Shoes",
+      "title": "Pia Pearl White",
+      "oldPrice": 2150,
+      "newPrice": 1111,
+      "discountPercent": 48,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.lamodebd.com/collections/heels/products/pia-pearl-white",
+      "imageUrl": "https://lamodebd.com/cdn/shop/files/Gemini_Generated_Image_mzv7ntmzv7ntmzv7_{width}x.jpg?v=1797140926",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:43.587455+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "La Mode",
+      "brand": "La Mode",
+      "city": "Dhaka",
+      "area": "Banani",
+      "category": "Shoes",
+      "title": "Pia Pearl Black",
+      "oldPrice": 2150,
+      "newPrice": 1111,
+      "discountPercent": 48,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.lamodebd.com/collections/heels/products/pia-pearl-black",
+      "imageUrl": "https://lamodebd.com/cdn/shop/files/PiaPearlBlack_{width}x.jpg?v=1797147897",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:43.587753+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "La Mode",
+      "brand": "La Mode",
+      "city": "Dhaka",
+      "area": "Banani",
+      "category": "Shoes",
+      "title": "Allure Knot Rose",
+      "oldPrice": 1860,
+      "newPrice": 999,
+      "discountPercent": 46,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.lamodebd.com/collections/all-products/products/allure-knot-rose-1",
+      "imageUrl": "https://lamodebd.com/cdn/shop/files/Gemini_Generated_Image_ea87c5f5216466c7_1_{width}x.jpg?v=1797745202",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:39.246452+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "La Mode",
+      "brand": "La Mode",
+      "city": "Dhaka",
+      "area": "Banani",
+      "category": "Shoes",
+      "title": "Tilly Frilly Maroon",
+      "oldPrice": 1860,
+      "newPrice": 999,
+      "discountPercent": 46,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.lamodebd.com/collections/999-sale/products/tilly-frilly-maroon",
+      "imageUrl": "https://lamodebd.com/cdn/shop/files/TillyFrillyMaroon_1_{width}x.jpg?v=1792309956",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:41.224188+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "La Mode",
+      "brand": "La Mode",
+      "city": "Dhaka",
+      "area": "Banani",
+      "category": "Shoes",
+      "title": "Tilly Frilly Chocolate",
+      "oldPrice": 1860,
+      "newPrice": 999,
+      "discountPercent": 46,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.lamodebd.com/collections/999-sale/products/tilly-frilly-chocolate",
+      "imageUrl": "https://lamodebd.com/cdn/shop/files/TillyFrillyChocolate_2_c2aa7d11-f13c-4747-91b0-5e82c2629c9c_{width}x.jpg?v=1792310963",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:41.224523+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Pride Limited",
+      "brand": "Pride Limited",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Panjabi",
+      "title": "Kids Cotton Panjabi",
+      "oldPrice": 1150,
+      "newPrice": 345,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.pride-limited.com/shop/kids-cotton-panjabi/color-blue/269",
+      "imageUrl": "https://www.pride-limited.com/storage/app/public/pgallery/269_product_image_medium_6.1.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:59.411096+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Pride Limited",
+      "brand": "Pride Limited",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Dress",
+      "title": "Printed A-Line Dress",
+      "oldPrice": 1670,
+      "newPrice": 835,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.pride-limited.com/shop/printed-a-line-dress/color-multi/1396",
+      "imageUrl": "https://www.pride-limited.com/storage/app/public/pgallery/1950115_album_thm_AR302566.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:54.062040+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Pride Limited",
+      "brand": "Pride Limited",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "T-Shirt",
+      "title": "Men's T-shirt",
+      "oldPrice": 600,
+      "newPrice": 420,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.pride-limited.com/shop/men's-t-shirt/color-white/1392",
+      "imageUrl": "https://www.pride-limited.com/storage/app/public/pgallery/1950111_album_thm_Swatch.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:54.062422+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Pride Limited",
+      "brand": "Pride Limited",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Clothing",
+      "title": "Striped Bottoms",
+      "oldPrice": 1250,
+      "newPrice": 375,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.pride-limited.com/shop/striped-bottoms/color-purple/1379",
+      "imageUrl": "https://www.pride-limited.com/storage/app/public/pgallery/1950098_album_thm_Swatch_Bottom.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:54.064993+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Pride Limited",
+      "brand": "Pride Limited",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Panjabi",
+      "title": "Kids Cotton Panjabi",
+      "oldPrice": 1150,
+      "newPrice": 345,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.pride-limited.com/shop/kids-cotton-panjabi/color-maroon/268",
+      "imageUrl": "https://www.pride-limited.com/storage/app/public/pgallery/268_product_image_medium_4.1.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:59.411456+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Pride Limited",
+      "brand": "Pride Limited",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "T-Shirt",
+      "title": "Men's T-shirt",
+      "oldPrice": 600,
+      "newPrice": 420,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.pride-limited.com/shop/men's-t-shirt/color-white/1390",
+      "imageUrl": "https://www.pride-limited.com/storage/app/public/pgallery/1950109_album_thm_Swatch.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:54.062749+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Pride Limited",
+      "brand": "Pride Limited",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Clothing",
+      "title": "Pastel Wide-leg Bottoms",
+      "oldPrice": 1450,
+      "newPrice": 435,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.pride-limited.com/shop/pastel-wide-leg-bottoms/color-yellow/1382",
+      "imageUrl": "https://www.pride-limited.com/storage/app/public/pgallery/1382_product_image_1_medium_AR302487.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:56.857403+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "fashion",
+      "shopName": "Pride Limited",
+      "brand": "Pride Limited",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Panjabi",
+      "title": "Metallic Print Panjabi",
+      "oldPrice": 1550,
+      "newPrice": 775,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.pride-limited.com/shop/metallic-print-panjabi/color-red/1375",
+      "imageUrl": "https://www.pride-limited.com/storage/app/public/pgallery/1950094_album_thm_swatch.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:25:54.066300+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Time Park",
+      "brand": "Casio",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "category": "Watch",
+      "title": "Casio F-91W-1 Vintage Black Resin Digital Watch",
+      "oldPrice": 4500,
+      "newPrice": 2190,
+      "discountPercent": 51,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://timepark.com.bd/products/casio-vintage-f-91w-1-black-resin-digital-watch-f-91w-1",
+      "imageUrl": "https://timepark.com.bd/cdn/shop/files/IMG_1114.jpg?v=1797527803&width=900",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:33.375874+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Time Park",
+      "brand": "Time Park",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "category": "Watch",
+      "title": "Curren 9092 CH Women's Stainless Steel Chain Watch in Gold",
+      "oldPrice": 2690,
+      "newPrice": 1550,
+      "discountPercent": 42,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://timepark.com.bd/products/curren-9092-ch-womens-stainless-steel-chain-watch-gold",
+      "imageUrl": "https://timepark.com.bd/cdn/shop/files/50ee01dd-6ffc-5396-ba5e-74b1d0284c31.webp?v=1797531923&width=900",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:33.395326+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Time Park",
+      "brand": "Time Park",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "category": "Watch",
+      "title": "Curren 9095 CH Women's Stainless Steel Chain Watch in Rose Purple",
+      "oldPrice": 2790,
+      "newPrice": 1650,
+      "discountPercent": 41,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://timepark.com.bd/products/curren-9095-ch-womens-stainless-steel-chain-watch-rose-purple",
+      "imageUrl": "https://timepark.com.bd/cdn/shop/files/357d36e7-192e-5ff6-88e1-d2f19ced012c.webp?v=1797531925&width=900",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:33.393347+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Time Park",
+      "brand": "Time Park",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "category": "Watch",
+      "title": "Curren 9095 Women's Stainless Steel Date Watch in Grey Two-Tone",
+      "oldPrice": 2790,
+      "newPrice": 1650,
+      "discountPercent": 41,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://timepark.com.bd/products/curren-9095-womens-stainless-steel-date-watch-grey-two-tone",
+      "imageUrl": "https://timepark.com.bd/cdn/shop/files/IMG_4540.jpg?v=1797433548&width=900",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:33.401399+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Time Park",
+      "brand": "Time Park",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "category": "Watch",
+      "title": "Curren 9092 CH Women's Stainless Steel Chain Watch in Silver Black",
+      "oldPrice": 2690,
+      "newPrice": 1650,
+      "discountPercent": 39,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://timepark.com.bd/products/curren-9092-ch-womens-stainless-steel-chain-watch-silver-black",
+      "imageUrl": "https://timepark.com.bd/cdn/shop/files/7f59e807-6e9b-5a8e-86aa-09b478ffa424.webp?v=1797531923&width=900",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:33.394159+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Time Park",
+      "brand": "Time Park",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "category": "Watch",
+      "title": "Curren 9092 CH Women's Stainless Steel Chain Watch in Gold White",
+      "oldPrice": 2690,
+      "newPrice": 1650,
+      "discountPercent": 39,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://timepark.com.bd/products/curren-9092-ch-womens-stainless-steel-chain-watch-gold-white",
+      "imageUrl": "https://timepark.com.bd/cdn/shop/files/0f0aa02d-8af1-5089-83c6-437028891711.webp?v=1797531923&width=900",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:33.394943+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Time Park",
+      "brand": "Time Park",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "category": "Watch",
+      "title": "Naviforce NF5050 Women's Rectangular Steel Watch in Gold",
+      "oldPrice": 3800,
+      "newPrice": 2350,
+      "discountPercent": 38,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://timepark.com.bd/products/naviforce-nf5050-womens-rectangular-steel-watch-gold",
+      "imageUrl": "https://timepark.com.bd/cdn/shop/files/naviforce-nf5050-gold-watch-2.jpg?v=1798441974&width=900",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:33.391349+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Time Park",
+      "brand": "Time Park",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "category": "Watch",
+      "title": "Naviforce NF5050 Women's Rectangular Steel Watch in Rose Gold Blue",
+      "oldPrice": 3800,
+      "newPrice": 2350,
+      "discountPercent": 38,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://timepark.com.bd/products/naviforce-nf5050-womens-rectangular-steel-watch-rose-gold-blue",
+      "imageUrl": "https://timepark.com.bd/cdn/shop/files/naviforce-nf5050-rose-gold-blue-watch-2.jpg?v=1798441974&width=900",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:33.391744+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Fastrack BD",
+      "brand": "Fastrack BD",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Watch",
+      "title": "G-SHOCK 2100 Series Gents Watch GM-2100G-1A9",
+      "oldPrice": 35500,
+      "newPrice": 25500,
+      "discountPercent": 28,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://fastrackbd.com/product/g-shock-watch-gm-2100g-1a9/",
+      "imageUrl": "https://fastrackbd.com/wp-content/uploads/2025/11/gm-2100g-1a9_main-300x300.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:43.631327+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Fastrack BD",
+      "brand": "Fastrack BD",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Accessories",
+      "title": "22MM Mad Brown Color Leather Strap",
+      "oldPrice": 1250,
+      "newPrice": 650,
+      "discountPercent": 48,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://fastrackbd.com/product/22mm-mad-brown-color-leather-strap/",
+      "imageUrl": "https://fastrackbd.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-14-at-6.37.45-PM-300x300.jpeg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:43.637609+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Fastrack BD",
+      "brand": "Titan",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Watch",
+      "title": "Titan 1639SM02 Men’s Elegance Watch",
+      "oldPrice": 5500,
+      "newPrice": 4000,
+      "discountPercent": 27,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://fastrackbd.com/product/titan-1639sm02/",
+      "imageUrl": "https://fastrackbd.com/wp-content/uploads/2025/01/titan_nn1639sm02_in_BD-300x300.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:46.201226+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Fastrack BD",
+      "brand": "Fastrack BD",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Accessories",
+      "title": "Brown Color Leather+Silicon Mixed Strap For Analog Watch",
+      "oldPrice": 1250,
+      "newPrice": 650,
+      "discountPercent": 48,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://fastrackbd.com/product/brown-color-leathersilicon/",
+      "imageUrl": "https://fastrackbd.com/wp-content/uploads/2025/05/8ac249f1-89b4-4027-b0e5-a6d7d989f63f-300x300.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:43.638046+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Fastrack BD",
+      "brand": "Titan",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Watch",
+      "title": "Titan 1829km04 Regalia Opulent Black Dial Stainless Steel Strap Watch for Men",
+      "oldPrice": 25000,
+      "newPrice": 18750,
+      "discountPercent": 25,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://fastrackbd.com/product/titan-1829km04/",
+      "imageUrl": "https://fastrackbd.com/wp-content/uploads/2025/03/1829KM02_1-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:43.636379+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Fastrack BD",
+      "brand": "Fastrack BD",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Accessories",
+      "title": "22MM Black Color Leather Strap",
+      "oldPrice": 1250,
+      "newPrice": 650,
+      "discountPercent": 48,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://fastrackbd.com/product/22mm-black-color-leather-strap/",
+      "imageUrl": "https://fastrackbd.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-14-at-6.37.31-PM-300x300.jpeg",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:43.638471+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Fastrack BD",
+      "brand": "Fastrack",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Watch",
+      "title": "Fastrack Gents Watch 3165SM01",
+      "oldPrice": 10500,
+      "newPrice": 7890,
+      "discountPercent": 25,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://fastrackbd.com/product/3165sm01/",
+      "imageUrl": "https://fastrackbd.com/wp-content/uploads/2025/01/Fastrack-3165SM01-in-BD-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:48.467478+06:00",
+      "isReal": true
+    },
+    {
+      "segment": "watch",
+      "shopName": "Fastrack BD",
+      "brand": "Titan",
+      "city": "Dhaka",
+      "area": "Nationwide",
+      "category": "Watch",
+      "title": "Titan 1698SL01 Quartz Multifunction Silver Dial Leather Strap",
+      "oldPrice": 2500,
+      "newPrice": 2200,
+      "discountPercent": 12,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://fastrackbd.com/product/titan-1698sl01-leather-strap/",
+      "imageUrl": "https://fastrackbd.com/wp-content/uploads/2025/09/titan_quartz_multifunction_watch_for_men_1698sl01_in_bdshop-300x300.png",
+      "conditions": null,
+      "lastChecked": "2026-12-29T00:27:43.632282+06:00",
+      "isReal": true
+    }
+  ]
+}

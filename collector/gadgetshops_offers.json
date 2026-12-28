@@ -1,0 +1,1177 @@
+{
+  "generatedAt": "2026-12-28T22:38:14.668196+06:00",
+  "note": "Real gadget-shop expansion offers fetched from shop websites; validFrom/validTo=null means the site did not state validity dates. Duplicates vs gadget_offers.json, tech_offers.json, local_offers.json excluded (24 overlapping sourceUrls found and dropped).",
+  "existingUrlCounts": {
+    "gadget_offers.json": 48,
+    "tech_offers.json": 51,
+    "local_offers.json": 40
+  },
+  "overlapExcluded": 24,
+  "siteReport": {
+    "Six Master": {
+      "status": "skipped: no Bangladeshi gadget/phone shop of this name verified by web search 2026-12-28 (nearest real names: Mobile Masters Narayanganj, Gadget Master repair shop, Master Tech); skipped, not invented",
+      "offers_extracted": 0
+    },
+    "Careway": {
+      "status": "skipped: no Bangladeshi gadget/phone shop of this name verified 2026-12-28; nearest real 'Care' name is Rio Care (riocare.com.bd), a smartphone repair/service centre in Bashundhara City, not a discount-offer shop; skipped",
+      "offers_extracted": 0
+    },
+    "Jack N Gadget": {
+      "status": "skipped: real Bashundhara City shop, but jackngadget.com now serves unrelated parked/foreign content (checked 2026-12-28); domain not trusted, skipped",
+      "offers_extracted": 0
+    },
+    "Mobile Bazar": {
+      "status": "skipped: mobilebazar24.com / mobilebazar.com.bd are phone price/spec sites that explicitly do not sell; not a shop source",
+      "offers_extracted": 0
+    },
+    "Gadget Kingdom": {
+      "listings": [
+        "https://gadgetkingdom.com/"
+      ],
+      "offers_extracted": 0,
+      "note": "real Jamuna Future Park shop, but domain serves a parked lander redirect",
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://gadgetkingdom.com/: parked/lander shell (114 bytes, final https://gadgetkingdom.com/) — no shop content"
+      ],
+      "offers_found_total": 0,
+      "overlap_with_existing": 0,
+      "status": "blocked/unreachable on listing pages — skipped, not bypassed"
+    },
+    "Gadget King BD": {
+      "listings": [
+        "https://www.gadgetkingbd.com/"
+      ],
+      "offers_extracted": 0,
+      "note": "Bashundhara City Basement-2 shop; domain printed on its own posters",
+      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped"
+    },
+    "Apple Gadgets": {
+      "listings": [
+        "https://www.applegadgetsbd.com/offer/year-end-mega-sale",
+        "https://www.applegadgetsbd.com/"
+      ],
+      "offers_extracted": 8,
+      "note": "refresh only; duplicates vs gadget_offers.json excluded",
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.applegadgetsbd.com/offer/year-end-mega-sale",
+          "finalUrl": "https://www.applegadgetsbd.com/offer/year-end-mega-sale",
+          "bytes": 549184,
+          "offers_on_page": 24
+        },
+        {
+          "url": "https://www.applegadgetsbd.com/",
+          "finalUrl": "https://www.applegadgetsbd.com/",
+          "bytes": 1250361,
+          "offers_on_page": 35
+        },
+        {
+          "url": "https://www.applegadgetsbd.com/category/iphone",
+          "finalUrl": "https://www.applegadgetsbd.com/category/iphone",
+          "bytes": 655074,
+          "offers_on_page": 10
+        },
+        {
+          "url": "https://www.applegadgetsbd.com/category/smart-watch",
+          "finalUrl": "https://www.applegadgetsbd.com/category/smart-watch",
+          "bytes": 860773,
+          "offers_on_page": 14
+        },
+        {
+          "url": "https://www.applegadgetsbd.com/category/speakers",
+          "finalUrl": "https://www.applegadgetsbd.com/category/speakers",
+          "bytes": 837493,
+          "offers_on_page": 9
+        },
+        {
+          "url": "https://www.applegadgetsbd.com/category/power-bank",
+          "finalUrl": "https://www.applegadgetsbd.com/category/power-bank",
+          "bytes": 858640,
+          "offers_on_page": 17
+        }
+      ],
+      "discovered": [
+        "https://www.applegadgetsbd.com/category/iphone",
+        "https://www.applegadgetsbd.com/category/smart-watch",
+        "https://www.applegadgetsbd.com/category/speakers",
+        "https://www.applegadgetsbd.com/category/power-bank",
+        "https://www.applegadgetsbd.com/offer"
+      ],
+      "offers_found_total": 95,
+      "overlap_with_existing": 8,
+      "overlap_urls": [
+        "https://www.applegadgetsbd.com/product/anker-soundcore-q20i-hybrid-active-noise-cancelling-headphones",
+        "https://www.applegadgetsbd.com/product/anker-zolo-a1116-power-bank",
+        "https://www.applegadgetsbd.com/product/apple-airpods-5",
+        "https://www.applegadgetsbd.com/product/apple-usb-c-60w-charge-cable-1m",
+        "https://www.applegadgetsbd.com/product/iphone-18-pro-max",
+        "https://www.applegadgetsbd.com/product/iphone-duo",
+        "https://www.applegadgetsbd.com/product/macbook-air-m5",
+        "https://www.applegadgetsbd.com/product/solarstock-youyo-r100-power-station-100w"
+      ],
+      "status": "worked: 8 new offers"
+    },
+    "Gadget & Gear": {
+      "listings": [
+        "https://gadgetandgear.com/offers",
+        "https://gadgetandgear.com/"
+      ],
+      "offers_extracted": 8,
+      "note": "refresh only; duplicates vs gadget_offers.json excluded",
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://gadgetandgear.com/offers",
+          "finalUrl": "https://gadgetandgear.com/offers",
+          "bytes": 132641,
+          "offers_on_page": 2
+        },
+        {
+          "url": "https://gadgetandgear.com/",
+          "finalUrl": "https://gadgetandgear.com/",
+          "bytes": 1286386,
+          "offers_on_page": 20
+        },
+        {
+          "url": "https://gadgetandgear.com/category/phone",
+          "finalUrl": "https://gadgetandgear.com/category/phone",
+          "bytes": 302257,
+          "offers_on_page": 6
+        },
+        {
+          "url": "https://gadgetandgear.com/category/watch",
+          "finalUrl": "https://gadgetandgear.com/category/watch",
+          "bytes": 271189,
+          "offers_on_page": 2
+        },
+        {
+          "url": "https://gadgetandgear.com/category/headphone-speaker",
+          "finalUrl": "https://gadgetandgear.com/category/headphone-speaker",
+          "bytes": 289212,
+          "offers_on_page": 1
+        },
+        {
+          "url": "https://gadgetandgear.com/category/computer-accessories",
+          "finalUrl": "https://gadgetandgear.com/category/computer-accessories",
+          "bytes": 240106,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://gadgetandgear.com/category/phone",
+        "https://gadgetandgear.com/category/watch",
+        "https://gadgetandgear.com/category/headphone-speaker",
+        "https://gadgetandgear.com/category/computer-accessories"
+      ],
+      "offers_found_total": 27,
+      "overlap_with_existing": 8,
+      "overlap_urls": [
+        "https://gadgetandgear.com/product/iphone-17",
+        "https://gadgetandgear.com/product/iphone-18-pro",
+        "https://gadgetandgear.com/product/iphone-18-pro-max",
+        "https://gadgetandgear.com/product/jbl-charge-6-portable-wireless-speaker",
+        "https://gadgetandgear.com/product/jbl-flip-7-portable-wireless-speaker",
+        "https://gadgetandgear.com/product/jbl-partybox-520-wireless-speaker",
+        "https://gadgetandgear.com/product/pitaka-edge-sunset-case-for-galaxy-s26-ultra",
+        "https://gadgetandgear.com/product/starlink-standard-4-x-kit"
+      ],
+      "status": "worked: 8 new offers"
+    },
+    "Dazzle": {
+      "listings": [
+        "https://dazzle.com.bd/hot-deal"
+      ],
+      "offers_extracted": 1,
+      "note": "refresh only; duplicates vs gadget_offers.json excluded",
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://dazzle.com.bd/hot-deal",
+          "finalUrl": "https://dazzle.com.bd/hot-deal",
+          "bytes": 422494,
+          "offers_on_page": 9
+        },
+        {
+          "url": "https://dazzle.com.bd/categories/phones",
+          "finalUrl": "https://dazzle.com.bd/categories/phones",
+          "bytes": 902130,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://dazzle.com.bd/categories/smart-watch",
+          "finalUrl": "https://dazzle.com.bd/categories/smart-watch",
+          "bytes": 695606,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://dazzle.com.bd/categories/accessories",
+          "finalUrl": "https://dazzle.com.bd/categories/accessories",
+          "bytes": 892486,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://dazzle.com.bd/offer",
+          "finalUrl": "https://dazzle.com.bd/offer",
+          "bytes": 310318,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://dazzle.com.bd/categories/phones",
+        "https://dazzle.com.bd/categories/smart-watch",
+        "https://dazzle.com.bd/categories/accessories",
+        "https://dazzle.com.bd/offer"
+      ],
+      "offers_found_total": 9,
+      "overlap_with_existing": 8,
+      "overlap_urls": [
+        "https://dazzle.com.bd/product/iqoo-z10-turbo-pro",
+        "https://dazzle.com.bd/product/oneplus-15-price-in-bangladesh",
+        "https://dazzle.com.bd/product/oppo-find-x9-pro",
+        "https://dazzle.com.bd/product/redmi-turbo-5-5g-price-in-bangladesh",
+        "https://dazzle.com.bd/product/redmi-turbo-5-max-price-in-bangladesh",
+        "https://dazzle.com.bd/product/vivo-iqoo-z11-price-in-bangladesh",
+        "https://dazzle.com.bd/product/vivo-iqoo-z11-turbo-price-in-bangladesh",
+        "https://dazzle.com.bd/product/vivo-x300-price-in-bangladesh"
+      ],
+      "status": "worked: 1 new offers"
+    },
+    "Sumash Tech": {
+      "listings": [
+        "https://www.sumashtech.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped"
+    },
+    "Kry International": {
+      "listings": [
+        "https://kryinternational.com/",
+        "https://kryinternational.com/latest-offer"
+      ],
+      "offers_extracted": 0,
+      "note": "embedded discountPrice looks like a discount amount (8000 on 199999) but no visible price in fetched HTML verifies it; no offers taken from it",
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://kryinternational.com/",
+          "finalUrl": "https://kryinternational.com/",
+          "bytes": 1000260,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://kryinternational.com/latest-offer",
+          "finalUrl": "https://kryinternational.com/latest-offer",
+          "bytes": 182176,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://kryinternational.com/products/category/phone",
+          "finalUrl": "https://kryinternational.com/products/category/phone",
+          "bytes": 144594,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://kryinternational.com/products/category/smart-watch",
+          "finalUrl": "https://kryinternational.com/products/category/smart-watch",
+          "bytes": 196562,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://kryinternational.com/products/category/audio",
+          "finalUrl": "https://kryinternational.com/products/category/audio",
+          "bytes": 144487,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://kryinternational.com/products/category/accessories",
+          "finalUrl": "https://kryinternational.com/products/category/accessories",
+          "bytes": 144556,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "https://kryinternational.com/products/category/phone",
+        "https://kryinternational.com/products/category/smart-watch",
+        "https://kryinternational.com/products/category/audio",
+        "https://kryinternational.com/products/category/accessories",
+        "https://kryinternational.com/latest-offer/cardless-emi-offer-for-our-special-customer-"
+      ],
+      "offers_found_total": 0,
+      "overlap_with_existing": 0,
+      "status": "no verifiable discount in fetched HTML (JS-rendered, image-only, or no old/new pair)"
+    },
+    "Rio International": {
+      "listings": [
+        "https://riointernational.com.bd/"
+      ],
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://riointernational.com.bd/",
+          "finalUrl": "https://riointernational.com.bd/",
+          "bytes": 545989,
+          "offers_on_page": 61
+        },
+        {
+          "url": "https://riointernational.com.bd/category/mobile",
+          "finalUrl": "https://riointernational.com.bd/category/mobile",
+          "bytes": 641310,
+          "offers_on_page": 7
+        },
+        {
+          "url": "https://riointernational.com.bd/category/smartwatch",
+          "finalUrl": "https://riointernational.com.bd/category/smartwatch",
+          "bytes": 400424,
+          "offers_on_page": 13
+        },
+        {
+          "url": "https://riointernational.com.bd/category/speaker",
+          "finalUrl": "https://riointernational.com.bd/category/speaker",
+          "bytes": 341434,
+          "offers_on_page": 16
+        },
+        {
+          "url": "https://riointernational.com.bd/category/powerbank",
+          "finalUrl": "https://riointernational.com.bd/category/powerbank",
+          "bytes": 337509,
+          "offers_on_page": 15
+        },
+        {
+          "url": "https://riointernational.com.bd/category/year-end-sale",
+          "finalUrl": "https://riointernational.com.bd/category/year-end-sale",
+          "bytes": 318135,
+          "offers_on_page": 16
+        }
+      ],
+      "discovered": [
+        "https://riointernational.com.bd/category/mobile",
+        "https://riointernational.com.bd/category/smartwatch",
+        "https://riointernational.com.bd/category/speaker",
+        "https://riointernational.com.bd/category/powerbank",
+        "https://riointernational.com.bd/category/year-end-sale"
+      ],
+      "offers_found_total": 109,
+      "overlap_with_existing": 0,
+      "status": "worked: 8 new offers"
+    },
+    "Phone Sell BD": {
+      "listings": [
+        "https://www.phonesell.com.bd/"
+      ],
+      "offers_extracted": 0,
+      "note": "domain printed on the shop's own shopping bag (Facebook posts)",
+      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped"
+    },
+    "Alpha Gadget": {
+      "listings": [
+        "https://alphagadget.com.bd/"
+      ],
+      "offers_extracted": 0,
+      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped"
+    },
+    "Grabee": {
+      "listings": [
+        "https://grabee.com.bd/",
+        "https://grabee.com.bd/categories/smart-watch"
+      ],
+      "offers_extracted": 8,
+      "note": "Motion View sister concern (stated on both sites)",
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://grabee.com.bd/",
+          "finalUrl": "https://grabee.com.bd/",
+          "bytes": 697441,
+          "offers_on_page": 7
+        },
+        {
+          "url": "https://grabee.com.bd/categories/smart-watch",
+          "finalUrl": "https://grabee.com.bd/categories/smart-watch",
+          "bytes": 496305,
+          "offers_on_page": 7
+        },
+        {
+          "url": "https://grabee.com.bd/categories/speaker",
+          "finalUrl": "https://grabee.com.bd/categories/speaker",
+          "bytes": 325418,
+          "offers_on_page": 1
+        },
+        {
+          "url": "https://grabee.com.bd/categories/charger",
+          "finalUrl": "https://grabee.com.bd/categories/charger",
+          "bytes": 283803,
+          "offers_on_page": 3
+        },
+        {
+          "url": "https://grabee.com.bd/deal-of-the-day",
+          "finalUrl": "https://grabee.com.bd/deal-of-the-day",
+          "bytes": 117213,
+          "offers_on_page": 3
+        }
+      ],
+      "discovered": [
+        "https://grabee.com.bd/categories/speaker",
+        "https://grabee.com.bd/categories/charger",
+        "https://grabee.com.bd/deal-of-the-day"
+      ],
+      "offers_found_total": 14,
+      "overlap_with_existing": 0,
+      "status": "worked: 8 new offers"
+    },
+    "Motion View": {
+      "listings": [
+        "https://motionview.com.bd/"
+      ],
+      "offers_extracted": 8,
+      "note": "watch/audio/accessories only here; its trimmers are already in tech_offers.json",
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://motionview.com.bd/",
+          "finalUrl": "https://motionview.com.bd/",
+          "bytes": 419047,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://motionview.com.bd/categories/smart-watches",
+          "finalUrl": "https://motionview.com.bd/categories/smart-watches",
+          "bytes": 407445,
+          "offers_on_page": 19
+        },
+        {
+          "url": "https://motionview.com.bd/categories/speaker",
+          "finalUrl": "https://motionview.com.bd/categories/speaker",
+          "bytes": 355519,
+          "offers_on_page": 11
+        },
+        {
+          "url": "https://motionview.com.bd/categories/powerbanks",
+          "finalUrl": "https://motionview.com.bd/categories/powerbanks",
+          "bytes": 405757,
+          "offers_on_page": 20
+        },
+        {
+          "url": "https://motionview.com.bd/tags/combo-offer",
+          "finalUrl": "https://motionview.com.bd/tags/combo-offer",
+          "bytes": 304677,
+          "offers_on_page": 14
+        }
+      ],
+      "discovered": [
+        "https://motionview.com.bd/categories/smart-watches",
+        "https://motionview.com.bd/categories/speaker",
+        "https://motionview.com.bd/categories/powerbanks",
+        "https://motionview.com.bd/tags/combo-offer"
+      ],
+      "offers_found_total": 62,
+      "overlap_with_existing": 0,
+      "status": "worked: 8 new offers"
+    }
+  },
+  "offers": [
+    {
+      "shopName": "Apple Gadgets",
+      "brand": "Apple",
+      "category": "Smartphone",
+      "title": "iPhone 16",
+      "oldPrice": 106000,
+      "newPrice": 95499,
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.applegadgetsbd.com/product/iphone-16",
+      "imageUrl": "https://adminapi.applegadgetsbd.com/storage/media/medium/iphone-16-black-3872.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:35:52.151117+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Apple Gadgets",
+      "brand": "Amazfit",
+      "category": "Watch",
+      "title": "Amazfit Pop 3S BT Calling Smart Watch",
+      "oldPrice": 7500,
+      "newPrice": 5299,
+      "discountPercent": 29,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.applegadgetsbd.com/product/amazfit-pop-3s",
+      "imageUrl": "https://adminapi.applegadgetsbd.com/storage/media/medium/Amazfit-Pop-3S-BT-Calling-Smart-Watch-Silicon-Black-1915.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:35:49.836654+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Apple Gadgets",
+      "brand": "OnePlus",
+      "category": "Audio",
+      "title": "OnePlus Bullets Wireless Z2 ANC",
+      "oldPrice": 3199,
+      "newPrice": 2799,
+      "discountPercent": 13,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.applegadgetsbd.com/product/oneplus-bullets-wireless-z2-anc",
+      "imageUrl": "https://adminapi.applegadgetsbd.com/storage/media/medium/OnePlus-Bullets-Wireless-Z2-ANC-Green-3022.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:35:49.835096+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Apple Gadgets",
+      "brand": "Apple",
+      "category": "Accessories",
+      "title": "Apple USB-C to Lightning Cable - 1m",
+      "oldPrice": 2500,
+      "newPrice": 1700,
+      "discountPercent": 32,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.applegadgetsbd.com/product/apple-usb-c-to-lightning-cable-1m",
+      "imageUrl": "https://adminapi.applegadgetsbd.com/storage/media/medium/1518-41600.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:35:49.837474+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Apple Gadgets",
+      "brand": "Philips",
+      "category": "Gadget",
+      "title": "Philips NA110/00 1000 Series Air Fryer - 3.2L",
+      "oldPrice": 10500,
+      "newPrice": 5190,
+      "discountPercent": 51,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.applegadgetsbd.com/product/philips-na11000-1000-series-air-fryer",
+      "imageUrl": "https://adminapi.applegadgetsbd.com/storage/media/medium/philips-na11000-1000-series-air-fryer-01-4967.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:35:47.145863+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Apple Gadgets",
+      "brand": "Apple",
+      "category": "Smartphone",
+      "title": "iPhone 17 Pro Max",
+      "oldPrice": 159999,
+      "newPrice": 146499,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.applegadgetsbd.com/product/iphone-17-pro-max",
+      "imageUrl": "https://adminapi.applegadgetsbd.com/storage/media/medium/iPhone-17-Pro-Max-Cosmic-Orange-4556.jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:35:52.149030+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Apple Gadgets",
+      "brand": "Apple",
+      "category": "Watch",
+      "title": "Apple Watch Series 12",
+      "oldPrice": 57499,
+      "newPrice": 48499,
+      "discountPercent": 16,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.applegadgetsbd.com/product/apple-watch-series-12",
+      "imageUrl": "https://adminapi.applegadgetsbd.com/storage/media/medium/Apple-Watch-Series-12-light-gold-8118.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:35:49.830704+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Apple Gadgets",
+      "brand": "Realme",
+      "category": "Audio",
+      "title": "realme Buds Wireless 5 ANC",
+      "oldPrice": 2750,
+      "newPrice": 2399,
+      "discountPercent": 13,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.applegadgetsbd.com/product/realme-buds-wireless-5",
+      "imageUrl": "https://adminapi.applegadgetsbd.com/storage/media/medium/realme-Buds-Wireless-5-ANCs-9492.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:35:49.835288+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Gadget & Gear",
+      "brand": "Samsung",
+      "category": "Smartphone",
+      "title": "Samsung Galaxy A08 (4/64GB)",
+      "oldPrice": 27899,
+      "newPrice": 23999,
+      "discountPercent": 14,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://gadgetandgear.com/product/samsung-galaxy-a08",
+      "imageUrl": "https://assets.gadgetandgear.com/upload/media/samsung-aas.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:08.603153+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Gadget & Gear",
+      "brand": "Apple",
+      "category": "Watch",
+      "title": "Apple Watch Series 11 (GPS)",
+      "oldPrice": 49999,
+      "newPrice": 45999,
+      "discountPercent": 8,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://gadgetandgear.com/product/apple-watch-series-11",
+      "imageUrl": "https://assets.gadgetandgear.com/upload/media/apple-authorized-reseller207.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:10.972030+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Gadget & Gear",
+      "brand": "Apple",
+      "category": "Audio",
+      "title": "Apple AirPods 5",
+      "oldPrice": 19999,
+      "newPrice": 18999,
+      "discountPercent": 5,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://gadgetandgear.com/product/airpods-5",
+      "imageUrl": "https://assets.gadgetandgear.com/upload/media/apple-authorized-reseller207.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:06.625421+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Gadget & Gear",
+      "brand": "PITAKA",
+      "category": "Accessories",
+      "title": "PITAKA Aramid Fiber Magnetic Black/Grey Case for Galaxy S26 Ultra",
+      "oldPrice": 8499,
+      "newPrice": 6799,
+      "discountPercent": 20,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-31",
+      "sourceType": "Website",
+      "sourceUrl": "https://gadgetandgear.com/product/pitaka-fiber-magnectic-black-grey-case-for-galaxy-s26-ultra",
+      "imageUrl": "https://assets.gadgetandgear.com/upload/media/PITAKA Aramid Fiber Magnetic Black/Grey Case for Galaxy S26 Ultra/pitaka-fiber-magnectic-black-grey-case-for-galaxy-s26-ultra.jpeg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:03.625657+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Gadget & Gear",
+      "brand": "Starlink",
+      "category": "Gadget",
+      "title": "Starlink Mini Kit",
+      "oldPrice": 26500,
+      "newPrice": 18550,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://gadgetandgear.com/product/starlink-mini-kit",
+      "imageUrl": "https://assets.gadgetandgear.com/upload/media/starlink_1957.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:06.628426+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Gadget & Gear",
+      "brand": "Apple",
+      "category": "Smartphone",
+      "title": "iPhone 16 128GB",
+      "oldPrice": 144999,
+      "newPrice": 134999,
+      "discountPercent": 7,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://gadgetandgear.com/product/iphone-16",
+      "imageUrl": "https://assets.gadgetandgear.com/upload/media/apple-authorized-reseller207.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:06.626313+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Gadget & Gear",
+      "brand": "Samsung",
+      "category": "Watch",
+      "title": "Samsung Galaxy Watch 9",
+      "oldPrice": 36999,
+      "newPrice": 34999,
+      "discountPercent": 5,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://gadgetandgear.com/product/galaxy-watch-9",
+      "imageUrl": "https://assets.gadgetandgear.com/upload/media/samsung-aas.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:06.626443+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Gadget & Gear",
+      "brand": "Logitech",
+      "category": "Accessories",
+      "title": "Logitech G102 Lightsync RGB USB Gaming Mouse",
+      "oldPrice": 2099,
+      "newPrice": 2050,
+      "discountPercent": 2,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://gadgetandgear.com/product/logitech-g102-lightsync-rgb-usb-gaming-mouse",
+      "imageUrl": "https://assets.gadgetandgear.com/upload/media/logitech.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:06.629025+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Dazzle",
+      "brand": "iQOO",
+      "category": "Smartphone",
+      "title": "iQOO Neo 11",
+      "oldPrice": 64990,
+      "newPrice": 63490,
+      "discountPercent": 2,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://dazzle.com.bd/product/vivo-iqoo-neo11-price-in-bangladesh",
+      "imageUrl": "https://dazzle.sgp1.cdn.digitaloceanspaces.com/74654/vivo-iQOO-Neo11-Price-in-Bangladesh--(1).jpg",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:19.489389+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Rio International",
+      "brand": "Apple",
+      "category": "Smartphone",
+      "title": "iPhone Duo",
+      "oldPrice": 429999,
+      "newPrice": 279999,
+      "discountPercent": 35,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://riointernational.com.bd/product/iphone-duo",
+      "imageUrl": "https://app-area.riointernational.com.bd/productImages/V1Uvj1788984379-dark-2872x2874.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:51.757887+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Rio International",
+      "brand": "Xiaomi",
+      "category": "Watch",
+      "title": "Xiaomi Smart Band 9 Active",
+      "oldPrice": 4000,
+      "newPrice": 1999,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://riointernational.com.bd/product/xiaomi-smart-band-9-active",
+      "imageUrl": "https://app-area.riointernational.com.bd/productImages/Scxur1738307097.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:51.774633+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Rio International",
+      "brand": "Soundpeats",
+      "category": "Audio",
+      "title": "Soundpeats T3 Pro Wireless Earbuds",
+      "oldPrice": 2500,
+      "newPrice": 1399,
+      "discountPercent": 44,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://riointernational.com.bd/product/soundpeats-t3-pro-wireless-earbuds",
+      "imageUrl": "https://app-area.riointernational.com.bd/productImages/4xBGK1788597616-light-800x800.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:51.770325+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Rio International",
+      "brand": "Anker",
+      "category": "Accessories",
+      "title": "Anker Zolo Charger 20W IQ & PD",
+      "oldPrice": 1690,
+      "newPrice": 999,
+      "discountPercent": 41,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://riointernational.com.bd/product/anker-zolo-charger-20w-iq-pd",
+      "imageUrl": "https://app-area.riointernational.com.bd/productImages/Q67Uc1737136741.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:51.769984+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Rio International",
+      "brand": "Google",
+      "category": "Gadget",
+      "title": "Google Fitbit Air",
+      "oldPrice": 25500,
+      "newPrice": 15999,
+      "discountPercent": 37,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://riointernational.com.bd/product/google-fitbit-air",
+      "imageUrl": "https://app-area.riointernational.com.bd/productImages/Iq0J81782891091.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:51.759732+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Rio International",
+      "brand": "Apple",
+      "category": "Smartphone",
+      "title": "iPhone 18 Pro Max",
+      "oldPrice": 235999,
+      "newPrice": 178999,
+      "discountPercent": 24,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://riointernational.com.bd/product/iphone-18-pro-max",
+      "imageUrl": "https://app-area.riointernational.com.bd/productImages/PhDpy1788983641-dark-2160x2880.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:36:51.758303+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Rio International",
+      "brand": "Haylou",
+      "category": "Watch",
+      "title": "HAYLOU Watch Faro",
+      "oldPrice": 2800,
+      "newPrice": 1950,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://riointernational.com.bd/product/haylou-watch-faro",
+      "imageUrl": "https://app-area.riointernational.com.bd/productImages/GjdwW1794466163-light-800x800.png",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:11.613692+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Rio International",
+      "brand": "JBL",
+      "category": "Audio",
+      "title": "JBL GO 4 Portable Waterproof Speaker",
+      "oldPrice": 7000,
+      "newPrice": 4499,
+      "discountPercent": 36,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://riointernational.com.bd/product/jbl-go-4-portable-waterproof-speaker",
+      "imageUrl": "https://app-area.riointernational.com.bd/productImages/LUs9U1720552984.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:03.911960+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Grabee",
+      "brand": "Haylou",
+      "category": "Watch",
+      "title": "HAYLOU Watch Faro Voice Calling Smart Watch",
+      "oldPrice": 2999,
+      "newPrice": 2030,
+      "discountPercent": 32,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://grabee.com.bd/product/haylou-watch-faro-voice-calling-smart-watch",
+      "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/grabee.com.bd/images/products/profile/150/178281105425.HAYLOU-Watch-Faro-Gallery-01.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:44.176362+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Grabee",
+      "brand": "Foneng",
+      "category": "Audio",
+      "title": "FONENG M1 Portable Bluetooth Speaker",
+      "oldPrice": 1599,
+      "newPrice": 960,
+      "discountPercent": 40,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://grabee.com.bd/product/foneng-m1-portable-bluetooth-speaker",
+      "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/grabee.com.bd/images/products/profile/150/178270963543.FONENG-M1-Gray-Gallery-Image.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:39.884903+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Grabee",
+      "brand": "Anker",
+      "category": "Accessories",
+      "title": "Anker Zolo 20W Charger IQ & PD 3.0",
+      "oldPrice": 1290,
+      "newPrice": 800,
+      "discountPercent": 38,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://grabee.com.bd/product/anker-zolo-charger-20w-iq-pd",
+      "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/grabee.com.bd/images/products/profile/150/177495799525.Anker-Zolo-Charger-20W-IQ-PD-3.0-Black.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:39.885159+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Grabee",
+      "brand": "Awei",
+      "category": "Gadget",
+      "title": "Awei F34 Wind Air Circulation fan with Night Lamp",
+      "oldPrice": 2700,
+      "newPrice": 2150,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://grabee.com.bd/product/awei-f34-wind-air-circulation-fan-with-night-lamp",
+      "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/grabee.com.bd/images/products/profile/150/177736684723.Awei-F34-Wind-Air-Circulation-fan-with-Night-lamp-Gallary-1.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:39.886700+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Grabee",
+      "brand": "Haylou",
+      "category": "Watch",
+      "title": "HAYLOU Solar Lite 2 BT Calling Smart Watch",
+      "oldPrice": 3899,
+      "newPrice": 2899,
+      "discountPercent": 26,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://grabee.com.bd/product/haylou-solar-lite-2-smartwatch",
+      "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/grabee.com.bd/images/products/profile/150/176905385619.HAYLOU-Solar-Lite-2-Black.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:39.885453+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Grabee",
+      "brand": "Haylou",
+      "category": "Audio",
+      "title": "HAYLOU Flowbuds N55 ANC TWS Earbuds",
+      "oldPrice": 3999,
+      "newPrice": 2860,
+      "discountPercent": 28,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://grabee.com.bd/product/haylou-flowbuds-n55-anc-tws-earbuds",
+      "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/grabee.com.bd/images/products/profile/150/177746359599.HAYLOU-Flowbuds-N55-Black-01.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:39.886238+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Grabee",
+      "brand": "Foneng",
+      "category": "Accessories",
+      "title": "FONENG 18W Charger QC3 With C-Type Cable",
+      "oldPrice": 699,
+      "newPrice": 499,
+      "discountPercent": 29,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://grabee.com.bd/product/foneng-18w-charger-qc3-with-c-type-cable",
+      "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/grabee.com.bd/images/products/profile/150/176001434091.FONENG 18W Charger QC3 With C-Type Cable.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:51.423285+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Grabee",
+      "brand": "IMIKI",
+      "category": "Watch",
+      "title": "IMIKI Muse-1 Smart Watch",
+      "oldPrice": 4999,
+      "newPrice": 3700,
+      "discountPercent": 26,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://grabee.com.bd/product/imiki-muse-1-smart-watch",
+      "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/grabee.com.bd/images/products/profile/150/178660247870.IMIKI-Muse-1-Gallery-03.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:37:44.176122+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "IMIKI",
+      "category": "Watch",
+      "title": "IMIKI Xplorer Pro Smart Watch with GPS",
+      "oldPrice": 6750,
+      "newPrice": 3999,
+      "discountPercent": 41,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/imiki-xplorer-pro-smart-watch",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/179698772174.176397354814.IMIKI-Xplorer-Pro-Black-1-extractpics.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:38:02.042542+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Foneng",
+      "category": "Audio",
+      "title": "FONENG M1 (5W) Metal Body Portable Speaker",
+      "oldPrice": 1299,
+      "newPrice": 999,
+      "discountPercent": 23,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/foneng-m1-5w-metal-body-portable-speaker",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/17886040005.FONENG-M1-Gallery-02.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:38:07.276753+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Anker",
+      "category": "Accessories",
+      "title": "Anker Combo Soundcore R50i & Zolo 22.5w 10000mAh Power Bank",
+      "oldPrice": 6399,
+      "newPrice": 4399,
+      "discountPercent": 31,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/anker-combo-soundcore-r50i-zolo-225w-10000mah-power-bank",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/178462735697.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:38:13.663830+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Oraimo",
+      "category": "Watch",
+      "title": "Oraimo Watch 5 Lite BT calling Smart Watch (OSW-804)",
+      "oldPrice": 2399,
+      "newPrice": 1799,
+      "discountPercent": 25,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/oraimo-watch-5-lite-smart-watch",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/177356237752.oraimo-Watch-5-Lite-2-BT-calling-Smart-02.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:38:02.046343+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Anker",
+      "category": "Audio",
+      "title": "Anker Soundcore 2 Portable Bluetooth Speaker",
+      "oldPrice": 5999,
+      "newPrice": 5199,
+      "discountPercent": 13,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/anker-soundcore-2-portable-bluetooth-speaker",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/179592572372.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:38:07.278083+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Foneng",
+      "category": "Accessories",
+      "title": "Foneng Combo BL179 Earbuds + Px150 Powerbank",
+      "oldPrice": 3500,
+      "newPrice": 2490,
+      "discountPercent": 29,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/foneng-combo-bl179-earbuds-px150-powerbank",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/178859945551.Foneng-Combo-BL179-Earbuds-Px150-Powerbank.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:38:13.665004+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Oraimo",
+      "category": "Watch",
+      "title": "Oraimo Watch 6 Nano Smartwatch OSW-807N",
+      "oldPrice": 4499,
+      "newPrice": 3499,
+      "discountPercent": 22,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/oraimo-watch-6-nano",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/179774377230.Oraimo-Watch-6-Nano-Gallery-Image-01.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:38:02.044858+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Motion View",
+      "brand": "Oraimo",
+      "category": "Audio",
+      "title": "Oraimo SpaceBox Active Mini Speaker (OBS-680)",
+      "oldPrice": 5140,
+      "newPrice": 4599,
+      "discountPercent": 11,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://motionview.com.bd/product/oraimo-spacebox-active-mini-speaker-obs-680",
+      "imageUrl": "https://motionview.s3.amazonaws.com/images/products/profile/150/178180083368.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:38:07.277837+06:00",
+      "isReal": true
+    }
+  ]
+}

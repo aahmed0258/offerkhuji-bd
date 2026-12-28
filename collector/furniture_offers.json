@@ -1,0 +1,895 @@
+{
+  "generatedAt": "2026-12-28T22:44:27.412027+06:00",
+  "note": "Real furniture offers fetched from official BD shop websites; categories Table/Chair/Sofa/Bed/Wardrobe/Other; validFrom/validTo=null means the site did not state validity dates. Category pages discovered from links on fetched pages; 403/bot-challenge shops skipped, never bypassed. shops lists every attempted shop including 0-offer shops for app shop tiles with an honest 'currently no discount' empty state.",
+  "siteReport": {
+    "Otobi": {
+      "segment": "furniture",
+      "url": "https://otobi.com/",
+      "listings": [
+        "https://otobi.com/"
+      ],
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://otobi.com/",
+          "finalUrl": "https://otobi.com/",
+          "bytes": 670454,
+          "offers_on_page": 11
+        },
+        {
+          "url": "https://otobi.com/offers/",
+          "finalUrl": "https://otobi.com/offers/",
+          "bytes": 505341,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://otobi.com/product-category/home-furniture/living-room-furniture/l-shape-sofa/",
+          "finalUrl": "https://otobi.com/product-category/home-furniture/living-room-furniture/l-shape-sofa/",
+          "bytes": 529487,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://otobi.com/product-category/home-furniture/bedroom-furniture/",
+          "finalUrl": "https://otobi.com/product-category/home-furniture/bedroom-furniture/",
+          "bytes": 518683,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://otobi.com/product-category/office-furniture/office-chair/",
+          "finalUrl": "https://otobi.com/product-category/office-furniture/office-chair/",
+          "bytes": 512763,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://otobi.com/product-category/office-furniture/office-table/",
+          "finalUrl": "https://otobi.com/product-category/office-furniture/office-table/",
+          "bytes": 522139,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "sale: https://otobi.com/offers/",
+        "sofa: https://otobi.com/product-category/home-furniture/living-room-furniture/l-shape-sofa/",
+        "bed: https://otobi.com/product-category/home-furniture/bedroom-furniture/",
+        "chair: https://otobi.com/product-category/office-furniture/office-chair/",
+        "table: https://otobi.com/product-category/office-furniture/office-table/",
+        "wardrobe: https://otobi.com/product-category/home-furniture/bedroom-furniture/wardrobe/",
+        "sofa: https://otobi.com/product-category/home-furniture/living-room-furniture/wooden-sofa-set/",
+        "bed: https://otobi.com/product-category/home-furniture/bedroom-furniture/bed/",
+        "chair: https://otobi.com/product-category/office-furniture/office-chair/fixed-chair/",
+        "table: https://otobi.com/product-category/office-furniture/office-table/podium/",
+        "wardrobe: https://otobi.com/product-category/home-furniture/bedroom-furniture/wardrobe/wardrobe-six-doors/"
+      ],
+      "offers_found_total": 11,
+      "status": "worked: 8 offers"
+    },
+    "Nadia Furniture": {
+      "segment": "furniture",
+      "url": "https://www.nadiafurniture.com/",
+      "listings": [
+        "https://www.nadiafurniture.com/",
+        "https://www.nadiafurniture.com/shop/category/bedroom-beds-1344"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.nadiafurniture.com/",
+          "finalUrl": "https://www.nadiafurniture.com/",
+          "bytes": 420926,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.nadiafurniture.com/shop/category/bedroom-beds-1344",
+          "finalUrl": "https://www.nadiafurniture.com/shop/category/bedroom-beds-1344",
+          "bytes": 318433,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.nadiafurniture.com/shop/category/living-room-sofas-seating-1352",
+          "finalUrl": "https://www.nadiafurniture.com/shop/category/living-room-sofas-seating-1352",
+          "bytes": 302593,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.nadiafurniture.com/shop/category/bedroom-1336",
+          "finalUrl": "https://www.nadiafurniture.com/shop/category/bedroom-1336",
+          "bytes": 320608,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.nadiafurniture.com/shop/category/office-furniture-office-seating-swivel-chair-1542",
+          "finalUrl": "https://www.nadiafurniture.com/shop/category/office-furniture-office-seating-swivel-chair-1542",
+          "bytes": 298349,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.nadiafurniture.com/shop/category/dining-room-4-seater-dining-table-1471",
+          "finalUrl": "https://www.nadiafurniture.com/shop/category/dining-room-4-seater-dining-table-1471",
+          "bytes": 224413,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "sofa: https://www.nadiafurniture.com/shop/category/living-room-sofas-seating-1352",
+        "bed: https://www.nadiafurniture.com/shop/category/bedroom-1336",
+        "chair: https://www.nadiafurniture.com/shop/category/office-furniture-office-seating-swivel-chair-1542",
+        "table: https://www.nadiafurniture.com/shop/category/dining-room-4-seater-dining-table-1471",
+        "wardrobe: https://www.nadiafurniture.com/shop/category/office-furniture-office-storage-office-almirah-1547",
+        "sofa: https://www.nadiafurniture.com/shop/category/living-room-sofas-seating-divan-1511",
+        "bed: https://www.nadiafurniture.com/shop/crown-bed-without-bed-side-table-18203",
+        "chair: https://www.nadiafurniture.com/shop/category/living-room-sofas-seating-easy-chair-1508",
+        "wardrobe: https://www.nadiafurniture.com/shop/category/bedroom-storage-wardrobes-1343"
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    "Hatil": {
+      "segment": "furniture",
+      "url": "https://hatil.com/",
+      "listings": [
+        "https://hatil.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://hatil.com/",
+          "finalUrl": "https://hatil.com/",
+          "bytes": 876043,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://hatil.com/furniture-range-erp/living/sofa",
+          "finalUrl": "https://hatil.com/sofa-price-in-bangladesh",
+          "bytes": 642616,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://hatil.com/bed-smartfit-furniture",
+          "finalUrl": "https://hatil.com/bed-smartfit-furniture",
+          "bytes": 474262,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://hatil.com/furniture-range-erp/living/chair/bar-stool",
+          "finalUrl": "https://hatil.com/bar-stool-price-in-bangladesh",
+          "bytes": 438341,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://hatil.com/furniture-range-erp/dining/dining/6-seater-dining-table-set",
+          "finalUrl": "https://hatil.com/6-seater-dining-table-set-price-in-bangladesh",
+          "bytes": 538445,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://hatil.com/non-lacquer-2-door-wardrobe",
+          "finalUrl": "https://hatil.com/non-lacquer-2-door-wardrobe",
+          "bytes": 421257,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "sofa: https://hatil.com/furniture-range-erp/living/sofa",
+        "bed: https://hatil.com/bed-smartfit-furniture",
+        "chair: https://hatil.com/furniture-range-erp/living/chair/bar-stool",
+        "table: https://hatil.com/furniture-range-erp/dining/dining/6-seater-dining-table-set",
+        "wardrobe: https://hatil.com/non-lacquer-2-door-wardrobe",
+        "sofa: https://hatil.com/furniture-range-erp/living/sofa/sofaHATIL",
+        "bed: https://hatil.com/furniture-range-erpbedroomreading-table",
+        "chair: https://hatil.com/furniture-range-erp/living/chair/foot-stool",
+        "table: https://hatil.com/furniture-range-erp/office/reception-table/all-reception-table",
+        "wardrobe: https://hatil.com/non-lacquer-3-door-wardrobe"
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    "Akhtar Furnishers": {
+      "segment": "furniture",
+      "url": "https://akhtar.com.bd/",
+      "listings": [
+        "https://akhtar.com.bd/shop"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://akhtar.com.bd/shop",
+          "finalUrl": "https://akhtar.com.bd/shop",
+          "bytes": 157213,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://akhtar.com.bd/shop?categoryId=1342827020051943424&categoryName=Office+Sofa",
+          "finalUrl": "https://akhtar.com.bd/shop?categoryId=1342827020051943424&categoryName=Office+Sofa",
+          "bytes": 133872,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://akhtar.com.bd/shop?categoryId=1165530455990996992&categoryName=Bedroom",
+          "finalUrl": "https://akhtar.com.bd/shop?categoryId=1165530455990996992&categoryName=Bedroom",
+          "bytes": 158102,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://akhtar.com.bd/shop?categoryId=1165960233395032064&categoryName=Stool",
+          "finalUrl": "https://akhtar.com.bd/shop?categoryId=1165960233395032064&categoryName=Stool",
+          "bytes": 130776,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://akhtar.com.bd/shop?categoryId=1165960038326341632&categoryName=Wardrobes",
+          "finalUrl": "https://akhtar.com.bd/shop?categoryId=1165960038326341632&categoryName=Wardrobes",
+          "bytes": 144529,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://akhtar.com.bd/shop?categoryId=1165954509554192384&categoryName=Sofa",
+          "finalUrl": "https://akhtar.com.bd/shop?categoryId=1165954509554192384&categoryName=Sofa",
+          "bytes": 154898,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "sofa: https://akhtar.com.bd/shop?categoryId=1342827020051943424&categoryName=Office+Sofa",
+        "bed: https://akhtar.com.bd/shop?categoryId=1165530455990996992&categoryName=Bedroom",
+        "chair: https://akhtar.com.bd/shop?categoryId=1165960233395032064&categoryName=Stool",
+        "wardrobe: https://akhtar.com.bd/shop?categoryId=1165960038326341632&categoryName=Wardrobes",
+        "sofa: https://akhtar.com.bd/shop?categoryId=1165954509554192384&categoryName=Sofa"
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    "Partex Furniture": {
+      "segment": "furniture",
+      "url": "https://www.partexfurniture.com/",
+      "listings": [
+        "https://www.partexfurniture.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "robots.txt empty; no rules to read",
+      "pages": [
+        {
+          "url": "https://www.partexfurniture.com/",
+          "finalUrl": "https://www.partexfurniture.com/",
+          "bytes": 179234,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.partexfurniture.com/furniture/home-office/sofa.html",
+          "finalUrl": "https://www.partexfurniture.com/furniture/home-office/sofa.html",
+          "bytes": 204910,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.partexfurniture.com/furniture/bed-room.html/",
+          "finalUrl": "https://www.partexfurniture.com/furniture/home-furniture/bed-room.html",
+          "bytes": 209376,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.partexfurniture.com/furniture/home-furniture/bed-room/dressing-table-seater.html",
+          "finalUrl": "https://www.partexfurniture.com/furniture/home-furniture/bed-room/dressing-table-seater.html",
+          "bytes": 201164,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.partexfurniture.com/furniture/home-furniture/bed-room/wardrobe.html",
+          "finalUrl": "https://www.partexfurniture.com/furniture/home-furniture/bed-room/wardrobe.html",
+          "bytes": 195912,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.partexfurniture.com/furniture/home-furniture/living-room/sofa.html",
+          "finalUrl": "https://www.partexfurniture.com/furniture/home-furniture/living-room/sofa.html",
+          "bytes": 214027,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "sofa: https://www.partexfurniture.com/furniture/home-office/sofa.html",
+        "bed: https://www.partexfurniture.com/furniture/bed-room.html/",
+        "table: https://www.partexfurniture.com/furniture/home-furniture/bed-room/dressing-table-seater.html",
+        "wardrobe: https://www.partexfurniture.com/furniture/home-furniture/bed-room/wardrobe.html",
+        "sofa: https://www.partexfurniture.com/furniture/home-furniture/living-room/sofa.html",
+        "bed: https://www.partexfurniture.com/furniture/home-furniture/bed-room.html",
+        "wardrobe: https://www.partexfurniture.com/furniture/home-furniture/bed-room/almirah.html"
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    "Regal Furniture": {
+      "segment": "furniture",
+      "url": "https://regalfurniturebd.com/",
+      "listings": [
+        "https://regalfurniturebd.com/",
+        "https://regalfurniturebd.com/c/products"
+      ],
+      "offers_extracted": 0,
+      "robots": "no robots.txt (404); no rules to read",
+      "pages": [
+        {
+          "url": "https://regalfurniturebd.com/",
+          "finalUrl": "https://regalfurniturebd.com/",
+          "bytes": 52830,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://regalfurniturebd.com/c/products",
+          "finalUrl": "https://regalfurniturebd.com/c/products",
+          "bytes": 35930,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://regalfurniturebd.com/c/sofa",
+          "finalUrl": "https://regalfurniturebd.com/c/sofa",
+          "bytes": 38794,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://regalfurniturebd.com/c/bed-0248",
+          "finalUrl": "https://regalfurniturebd.com/c/bed-0248",
+          "bytes": 39090,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "sofa: https://regalfurniturebd.com/c/sofa",
+        "bed: https://regalfurniturebd.com/c/bed-0248"
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    "Brothers Furniture": {
+      "segment": "furniture",
+      "url": "https://www.brothersfurniture.com.bd/",
+      "listings": [
+        "https://www.brothersfurniture.com.bd/all-discounted",
+        "https://www.brothersfurniture.com.bd/"
+      ],
+      "offers_extracted": 8,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.brothersfurniture.com.bd/all-discounted",
+          "finalUrl": "https://brothersfurniture.com.bd/all-discounted",
+          "bytes": 303769,
+          "offers_on_page": 12
+        },
+        {
+          "url": "https://www.brothersfurniture.com.bd/",
+          "finalUrl": "https://brothersfurniture.com.bd/",
+          "bytes": 447815,
+          "offers_on_page": 6
+        },
+        {
+          "url": "https://www.brothersfurniture.com.bd/category/divan",
+          "finalUrl": "https://brothersfurniture.com.bd/category/divan",
+          "bytes": 305773,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.brothersfurniture.com.bd/category/bed-side-table",
+          "finalUrl": "https://brothersfurniture.com.bd/category/bed-side-table",
+          "bytes": 333365,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.brothersfurniture.com.bd/category/almirah",
+          "finalUrl": "https://brothersfurniture.com.bd/category/almirah",
+          "bytes": 335433,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.brothersfurniture.com.bd/category/sofa",
+          "finalUrl": "https://brothersfurniture.com.bd/category/sofa",
+          "bytes": 354609,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "sofa: https://www.brothersfurniture.com.bd/category/divan",
+        "bed: https://www.brothersfurniture.com.bd/category/bed-side-table",
+        "wardrobe: https://www.brothersfurniture.com.bd/category/almirah",
+        "sofa: https://www.brothersfurniture.com.bd/category/sofa",
+        "bed: https://www.brothersfurniture.com.bd/category/bed-room-chair",
+        "table: https://www.brothersfurniture.com.bd/news/The-Statement-Pieces-How-Sideboards-and-Console-Tables-Transform"
+      ],
+      "offers_found_total": 16,
+      "status": "worked: 8 offers"
+    },
+    "Living Room": {
+      "segment": "furniture",
+      "url": "https://livingroombd.com/",
+      "listings": [
+        "https://livingroombd.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "status": "blocked/unreachable at robots.txt — skipped",
+      "offers_found_total": 0
+    },
+    "JMG Furniture": {
+      "segment": "furniture",
+      "url": "https://jmg.furniture/",
+      "listings": [
+        "https://jmg.furniture/",
+        "https://jmg.furniture/shop/"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://jmg.furniture/",
+          "finalUrl": "https://jmg.furniture/",
+          "bytes": 590942,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://jmg.furniture/shop/",
+          "finalUrl": "https://jmg.furniture/shop/",
+          "bytes": 254863,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://jmg.furniture/product-category/home-furniture/sofa/",
+          "finalUrl": "https://jmg.furniture/product-category/home-furniture/sofa/",
+          "bytes": 301333,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://jmg.furniture/product-category/home-furniture/bed/",
+          "finalUrl": "https://jmg.furniture/product-category/home-furniture/bed/",
+          "bytes": 300536,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://jmg.furniture/product-category/institutional/class-chair/",
+          "finalUrl": "https://jmg.furniture/product-category/institutional/class-chair/",
+          "bytes": 252940,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://jmg.furniture/product-category/home-furniture/iron-table/",
+          "finalUrl": "https://jmg.furniture/product-category/home-furniture/iron-table/",
+          "bytes": 262813,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "sofa: https://jmg.furniture/product-category/home-furniture/sofa/",
+        "bed: https://jmg.furniture/product-category/home-furniture/bed/",
+        "chair: https://jmg.furniture/product-category/institutional/class-chair/",
+        "table: https://jmg.furniture/product-category/home-furniture/iron-table/",
+        "wardrobe: https://jmg.furniture/product-category/home-furniture/almirah/",
+        "sofa: https://jmg.furniture/product-category/office-furniture/office-sofa/",
+        "bed: https://jmg.furniture/product-category/home-furniture/bed-room/",
+        "chair: https://jmg.furniture/product-category/office-furniture/arm-chair/",
+        "table: https://jmg.furniture/product-category/home-furniture/side-table/",
+        "wardrobe: https://jmg.furniture/product-category/office-furniture/almirah-for-office/"
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    "ISHO": {
+      "segment": "furniture",
+      "url": "https://www.isho.com/",
+      "listings": [
+        "https://www.isho.com/"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://www.isho.com/: HTTP Error 403: Forbidden"
+      ],
+      "offers_found_total": 0,
+      "status": "blocked/unreachable on listing pages — skipped, not bypassed"
+    },
+    "Navana Furniture": {
+      "segment": "furniture",
+      "url": "https://www.navanafurniture.com/",
+      "listings": [
+        "https://www.navanafurniture.com/",
+        "https://www.navanafurniture.com/shop/"
+      ],
+      "offers_extracted": 0,
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.navanafurniture.com/",
+          "finalUrl": "https://www.navanafurniture.com/",
+          "bytes": 207524,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.navanafurniture.com/shop/",
+          "finalUrl": "https://www.navanafurniture.com/shop/",
+          "bytes": 163014,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.navanafurniture.com/product-category/home-furniture/living-room/sofa-set/",
+          "finalUrl": "https://www.navanafurniture.com/product-category/home-furniture/living-room/sofa-set/",
+          "bytes": 167423,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.navanafurniture.com/product-category/home-furniture/bed-room/",
+          "finalUrl": "https://www.navanafurniture.com/product-category/home-furniture/bed-room/",
+          "bytes": 167492,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.navanafurniture.com/product-category/home-furniture/dining/dining-chair/",
+          "finalUrl": "https://www.navanafurniture.com/product-category/home-furniture/dining/dining-chair/",
+          "bytes": 169077,
+          "offers_on_page": 0
+        },
+        {
+          "url": "https://www.navanafurniture.com/product-category/office-furniture/office-table/",
+          "finalUrl": "https://www.navanafurniture.com/product-category/office-furniture/office-table/",
+          "bytes": 168715,
+          "offers_on_page": 0
+        }
+      ],
+      "discovered": [
+        "sofa: https://www.navanafurniture.com/product-category/home-furniture/living-room/sofa-set/",
+        "bed: https://www.navanafurniture.com/product-category/home-furniture/bed-room/",
+        "chair: https://www.navanafurniture.com/product-category/home-furniture/dining/dining-chair/",
+        "table: https://www.navanafurniture.com/product-category/office-furniture/office-table/",
+        "wardrobe: https://www.navanafurniture.com/product-category/home-furniture/bed-room/wardrobe/",
+        "sofa: https://www.navanafurniture.com/product-category/home-furniture/living-room/sofa-cum-bed/",
+        "bed: https://www.navanafurniture.com/product-category/medical-furniture/medical-bed/",
+        "chair: https://www.navanafurniture.com/product-category/home-furniture/home-chair/lobby-chair/",
+        "table: https://www.navanafurniture.com/product-category/home-furniture/dining/dining-table/",
+        "wardrobe: https://www.navanafurniture.com/product-category/home-furniture/bed-room/almirah/"
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    }
+  },
+  "shops": [
+    {
+      "name": "Otobi",
+      "url": "https://otobi.com/",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Nadia Furniture",
+      "url": "https://www.nadiafurniture.com/",
+      "offerCount": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    {
+      "name": "Hatil",
+      "url": "https://hatil.com/",
+      "offerCount": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    {
+      "name": "Akhtar Furnishers",
+      "url": "https://akhtar.com.bd/",
+      "offerCount": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    {
+      "name": "Partex Furniture",
+      "url": "https://www.partexfurniture.com/",
+      "offerCount": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    {
+      "name": "Regal Furniture",
+      "url": "https://regalfurniturebd.com/",
+      "offerCount": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    {
+      "name": "Brothers Furniture",
+      "url": "https://www.brothersfurniture.com.bd/",
+      "offerCount": 8,
+      "status": "worked: 8 offers"
+    },
+    {
+      "name": "Living Room",
+      "url": "https://livingroombd.com/",
+      "offerCount": 0,
+      "status": "blocked/unreachable at robots.txt — skipped"
+    },
+    {
+      "name": "JMG Furniture",
+      "url": "https://jmg.furniture/",
+      "offerCount": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    },
+    {
+      "name": "ISHO",
+      "url": "https://www.isho.com/",
+      "offerCount": 0,
+      "status": "blocked/unreachable on listing pages — skipped, not bypassed"
+    },
+    {
+      "name": "Navana Furniture",
+      "url": "https://www.navanafurniture.com/",
+      "offerCount": 0,
+      "status": "no verifiable old>new discount with photo in fetched HTML (single price only, JS-rendered, or no sale running); currently no discount collected"
+    }
+  ],
+  "offers": [
+    {
+      "shopName": "Otobi",
+      "brand": "Otobi",
+      "category": "Sofa",
+      "title": "OTOBI-Double Seater Sofa-GORDON",
+      "oldPrice": 18500,
+      "newPrice": 14800,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://otobi.com/shop/home-furniture/living-room-furniture/wooden-two-seater-sofa/otobi-double-seater-sofa-gordon-sdda130ff/",
+      "imageUrl": "https://otobi.com/wp-content/uploads/2026/12/SDDA130FF-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:40:15.185325+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Otobi",
+      "brand": "Otobi",
+      "category": "Bed",
+      "title": "OTOBI-Double Bed-MICHIGAN",
+      "oldPrice": 20000,
+      "newPrice": 16000,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://otobi.com/shop/home-furniture/bedroom-furniture/bed/double-bed/otobi-double-bed-michigan-bddb011lb/",
+      "imageUrl": "https://otobi.com/wp-content/uploads/2026/12/BDDB011LB_1-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:40:15.185091+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Otobi",
+      "brand": "Otobi",
+      "category": "Table",
+      "title": "OTOBI-Office Table-ALLAN",
+      "oldPrice": 10500,
+      "newPrice": 8400,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://otobi.com/shop/office-furniture/office-table/executive-table/otobi-office-table-allan-teor109lb/",
+      "imageUrl": "https://otobi.com/wp-content/uploads/2026/12/TEOR109LB-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:40:15.185545+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Otobi",
+      "brand": "Otobi",
+      "category": "Chair",
+      "title": "OTOBI-Rocking Chair-ROMA",
+      "oldPrice": 7800,
+      "newPrice": 6240,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://otobi.com/shop/home-furniture/living-room-furniture/rocking-chair/otobi-rocking-chair-roma-cfrp002fr/",
+      "imageUrl": "https://otobi.com/wp-content/uploads/2026/12/CFRP002FR-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:40:15.186311+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Otobi",
+      "brand": "Otobi",
+      "category": "Wardrobe",
+      "title": "OTOBI-Wardrobe Three Door-PERTH",
+      "oldPrice": 33000,
+      "newPrice": 26400,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://otobi.com/shop/home-furniture/bedroom-furniture/wardrobe/wardrobe-three-doors/otobi-wardrobe-three-door-perth-cbdp070lb/",
+      "imageUrl": "https://otobi.com/wp-content/uploads/2026/12/CBDP070LB-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:40:15.184430+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Otobi",
+      "brand": "Otobi",
+      "category": "Other",
+      "title": "OTOBI-Side Rack-MASSIMO",
+      "oldPrice": 7400,
+      "newPrice": 5920,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://otobi.com/shop/office-furniture/office-table/side-rack/otobi-side-rack-massimo-srop001lb/",
+      "imageUrl": "https://otobi.com/wp-content/uploads/2026/12/SROP001LB-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:40:15.186005+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Otobi",
+      "brand": "Otobi",
+      "category": "Table",
+      "title": "OTOBI-Office Table-DENVER",
+      "oldPrice": 5200,
+      "newPrice": 4160,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://otobi.com/shop/office-furniture/office-table/executive-table/otobi-office-table-denver-teor101lb/",
+      "imageUrl": "https://otobi.com/wp-content/uploads/2026/12/TEOR101LB-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:40:15.185766+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Otobi",
+      "brand": "Otobi",
+      "category": "Wardrobe",
+      "title": "OTOBI-Wardrobe Two Door-ARSENAL",
+      "oldPrice": 15800,
+      "newPrice": 12640,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://otobi.com/shop/home-furniture/bedroom-furniture/wardrobe/wardrobe-two-doors/otobi-wardrobe-two-door-arsenal-cbop002lb/",
+      "imageUrl": "https://otobi.com/wp-content/uploads/2026/12/CBOP002LB_1-300x300.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:40:15.184741+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Brothers Furniture",
+      "brand": "Brothers",
+      "category": "Sofa",
+      "title": "Elite Divan",
+      "oldPrice": 43000,
+      "newPrice": 30100,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "sourceType": "Website",
+      "sourceUrl": "https://www.brothersfurniture.com.bd/product/modern-elite-divan-luxury-upholstered-wooden-divan-for-home-601",
+      "imageUrl": "https://mislayer.com/img/BFL/fg-1692774999.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:14.477550+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Brothers Furniture",
+      "brand": "Brothers",
+      "category": "Table",
+      "title": "King Dressing Table",
+      "oldPrice": 34300,
+      "newPrice": 18865,
+      "discountPercent": 45,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "sourceType": "Website",
+      "sourceUrl": "https://www.brothersfurniture.com.bd/product/modern-wooden-dressing-table-beech-wood-vanity-with-full-mirror-404",
+      "imageUrl": "https://mislayer.com/img/BFL/fg-1714473606.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:14.477232+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Brothers Furniture",
+      "brand": "Brothers",
+      "category": "Chair",
+      "title": "Swivel Chair-21",
+      "oldPrice": 9000,
+      "newPrice": 4950,
+      "discountPercent": 45,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "sourceType": "Website",
+      "sourceUrl": "https://www.brothersfurniture.com.bd/product/premium-swivel-chair-with-ss-frame-and-ergonomic-office-design-830",
+      "imageUrl": "https://mislayer.com/img/BFL/fg-1722337916.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:18.493884+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Brothers Furniture",
+      "brand": "Brothers",
+      "category": "Wardrobe",
+      "title": "2 Palla Monalisa Almirah",
+      "oldPrice": 78000,
+      "newPrice": 42900,
+      "discountPercent": 45,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "sourceType": "Website",
+      "sourceUrl": "https://www.brothersfurniture.com.bd/product/beech-wood-and-processed-veneer-2-part-almirah-rust-free-hardware-2",
+      "imageUrl": "https://mislayer.com/img/BFL/fg-1789628151.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:14.477010+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Brothers Furniture",
+      "brand": "Brothers",
+      "category": "Other",
+      "title": "Shoe Rack 114",
+      "oldPrice": 23000,
+      "newPrice": 12650,
+      "discountPercent": 45,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "sourceType": "Website",
+      "sourceUrl": "https://www.brothersfurniture.com.bd/product/modern-shoe-rack-with-three-fold-out-storage-sections-for-home-774",
+      "imageUrl": "https://mislayer.com/img/BFL/fg-1797769423.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:18.493635+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Brothers Furniture",
+      "brand": "Brothers",
+      "category": "Table",
+      "title": "Flora Dressing Table",
+      "oldPrice": 37000,
+      "newPrice": 20350,
+      "discountPercent": 45,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "sourceType": "Website",
+      "sourceUrl": "https://www.brothersfurniture.com.bd/product/buy-modern-wooden-dressing-table-bfl-online-full-mirror-unit-405",
+      "imageUrl": "https://mislayer.com/img/BFL/fg-1790056937.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:14.477276+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Brothers Furniture",
+      "brand": "Brothers",
+      "category": "Wardrobe",
+      "title": "4 Palla Monalisa Almirah",
+      "oldPrice": 100000,
+      "newPrice": 55000,
+      "discountPercent": 45,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "sourceType": "Website",
+      "sourceUrl": "https://www.brothersfurniture.com.bd/product/spacious-4-shutter-wooden-wardrobe-with-drawers-and-shelves-8",
+      "imageUrl": "https://mislayer.com/img/BFL/fg-1797323750.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:14.477107+06:00",
+      "isReal": true
+    },
+    {
+      "shopName": "Brothers Furniture",
+      "brand": "Brothers",
+      "category": "Other",
+      "title": "LB File Cabinet-7",
+      "oldPrice": 15700,
+      "newPrice": 8635,
+      "discountPercent": 45,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "sourceType": "Website",
+      "sourceUrl": "https://www.brothersfurniture.com.bd/product/buy-modern-melamine-file-cabinet-durable-and-functional-storage-977",
+      "imageUrl": "https://mislayer.com/img/BFL/fg-1719299915.webp",
+      "conditions": null,
+      "lastChecked": "2026-12-28T22:43:18.494166+06:00",
+      "isReal": true
+    }
+  ]
+}
