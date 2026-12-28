@@ -1,0 +1,2 @@
+# Google AdSense approve হলে এখানে আসল line বসবে: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# এখন placeholder — AdSense account খোলার পর publisher ID দিয়ে replace করতে হবে।

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://offerkhuji-bd.aa-ahmed0258.workers.dev/sitemap.xml

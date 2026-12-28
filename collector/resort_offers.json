@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T18:43:48.774983+06:00",
-  "note": "Real resort/hotel stay offers fetched from official property websites only (link-out, no Facebook scraping). validFrom/validTo=null means the page did not state validity dates; expired stated offers are dropped.",
+  "generatedAt": "2026-12-28T19:59:06.721538+06:00",
+  "note": "Real resort/hotel stay + hotel dining offers (types Stay/Dining/Package) fetched from official property websites only (link-out, no Facebook scraping). validFrom/validTo=null means the page did not state validity dates; expired stated offers are dropped.",
   "siteReport": {
     "Sayeman Beach Resort": {
       "place": "Cox's Bazar",
@@ -16,15 +16,23 @@
           "text_chars": 1616
         },
         {
+          "url": "https://sayemanresort.com/best-localfood-seafood-restaurants-bar-beer-wine-whiskey/",
+          "text_chars": 5356
+        },
+        {
+          "url": "https://sayemanresort.com/best-cheap-local-seafood-buffet-and-ala-carte-restaurant-cox-bazar/",
+          "text_chars": 5589
+        },
+        {
           "url": "https://sayemanheritage.com/honeymoon-package-and-offers-discount/",
           "text_chars": 6061
         }
       ],
       "fetch_errors": [
-        "https://sayemanheritage.com/package-and-offers/: HTTPError HTTP Error 404: Not Found"
+        "https://sayemanresort.com/seafood_restaurants-bar/casablanca-restaurant/: HTTPError HTTP Error 404: Not Found"
       ],
       "offers_extracted": 0,
-      "status": "no verifiable stay offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
     },
     "Ocean Paradise Hotel & Resort": {
       "place": "Cox's Bazar",
@@ -39,7 +47,7 @@
     "Sea Pearl Beach Resort & Spa": {
       "place": "Cox's Bazar",
       "base": "https://seapearlcoxsbazar.com/",
-      "robots": "robots.txt unreadable (HTTPError)",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
       "fetch_errors": [
         "https://seapearlcoxsbazar.com/: HTTPError HTTP Error 403: Forbidden"
       ],
@@ -77,6 +85,10 @@
           "text_chars": 2144
         },
         {
+          "url": "https://www.deraresort.com/resorts/coxsbazar/resort-features/bali-restaurant-mall",
+          "text_chars": 5330
+        },
+        {
           "url": "https://www.deraresort.com/packages/day-long-package",
           "text_chars": 12407
         },
@@ -86,7 +98,7 @@
         }
       ],
       "offers_extracted": 0,
-      "status": "no verifiable stay offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
     },
     "Hotel Amin International": {
       "place": "Cox's Bazar",
@@ -103,7 +115,11 @@
         },
         {
           "url": "https://hotel-amin.com/",
-          "text_chars": 12272
+          "text_chars": 12273
+        },
+        {
+          "url": "https://hotel-amin.com/restaurant",
+          "text_chars": 6430
         }
       ],
       "offers_extracted": 8,
@@ -112,15 +128,12 @@
     "D'More Hotels & Resorts": {
       "place": "Cox's Bazar",
       "base": "https://hoteldmore.com/",
-      "robots": "rules read",
-      "pages_fetched": [
-        {
-          "url": "https://hoteldmore.com/",
-          "text_chars": 11946
-        }
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://hoteldmore.com/: HTTPError HTTP Error 403: Forbidden"
       ],
-      "offers_extracted": 1,
-      "status": "worked: 1 offers"
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://hoteldmore.com/: HTTPError HTTP Error 403: Forbidden"
     },
     "Fantasy Hotel & Resort": {
       "place": "Saint Martin",
@@ -136,20 +149,24 @@
           "text_chars": 6455
         },
         {
+          "url": "https://www.hotelfantasy.com.bd/en/restaurant",
+          "text_chars": 2836
+        },
+        {
           "url": "https://www.hotelfantasy.com.bd/en/offers/december-special",
           "text_chars": 2438
         },
         {
-          "url": "https://www.hotelfantasy.com.bd/en/offers/november-special",
-          "text_chars": 2456
+          "url": "https://www.hotelfantasy.com.bd/en/restaurant?tab=1",
+          "text_chars": 2836
         },
         {
-          "url": "https://www.hotelfantasy.com.bd/en/offers/november-premium-special",
-          "text_chars": 2464
+          "url": "https://www.hotelfantasy.com.bd/en/restaurant?tab=2",
+          "text_chars": 2163
         }
       ],
-      "offers_extracted": 1,
-      "status": "worked: 1 offers"
+      "offers_extracted": 2,
+      "status": "worked: 2 offers"
     },
     "Sea Moon Resort": {
       "place": "Saint Martin",
@@ -192,15 +209,12 @@
     "Sikder Resort & Villas": {
       "place": "Kuakata",
       "base": "https://www.sikderresort.com/",
-      "robots": "rules read",
-      "pages_fetched": [
-        {
-          "url": "https://sikderresort.com/",
-          "text_chars": 5117
-        }
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://www.sikderresort.com/: RemoteDisconnected Remote end closed connection without response"
       ],
       "offers_extracted": 0,
-      "status": "no verifiable stay offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+      "status": "blocked/fetch failed: https://www.sikderresort.com/: RemoteDisconnected Remote end closed connection without response"
     },
     "Hotel Khan Palace": {
       "place": "Kuakata",
@@ -229,16 +243,24 @@
           "text_chars": 1606
         },
         {
-          "url": "https://grandsultanresort.com/",
-          "text_chars": 9221
+          "url": "https://grandsultanresort.com/restaurants-and-cafes/",
+          "text_chars": 2297
         },
         {
-          "url": "https://grandsultanresort.com/special-offers/bed-and-breakfast/",
-          "text_chars": 8141
+          "url": "https://grandsultanresort.com/restaurants-and-cafes/fowara-dine/",
+          "text_chars": 1879
+        },
+        {
+          "url": "https://grandsultanresort.com/restaurants-and-cafes/oronno-bilash/",
+          "text_chars": 1613
         }
       ],
-      "offers_extracted": 8,
-      "status": "worked: 8 offers"
+      "fetch_errors": [
+        "https://grandsultanresort.com/: HTTPError HTTP Error 403: Forbidden",
+        "https://grandsultanresort.com/special-offers/bed-and-breakfast/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
     },
     "DuSai Resort & Spa": {
       "place": "Sreemangal",
@@ -252,10 +274,14 @@
         {
           "url": "https://www.dusairesorts.com/",
           "text_chars": 3640
+        },
+        {
+          "url": "https://www.dusairesorts.com/dine",
+          "text_chars": 2550
         }
       ],
-      "offers_extracted": 2,
-      "status": "worked: 2 offers"
+      "offers_extracted": 3,
+      "status": "worked: 3 offers"
     },
     "The Palace Luxury Resort": {
       "place": "Sylhet",
@@ -269,6 +295,10 @@
         {
           "url": "https://www.thepalacelife.com/",
           "text_chars": 1319
+        },
+        {
+          "url": "https://www.thepalacelife.com/dining.php",
+          "text_chars": 2544
         }
       ],
       "offers_extracted": 2,
@@ -296,24 +326,18 @@
         "https://grandsylhet.com/wp-content/themes/grandsylhet/assets/images/favicon.svg: HTTPError HTTP Error 404: Not Found"
       ],
       "offers_extracted": 0,
-      "status": "no verifiable stay offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
     },
     "Meghpunji Resort": {
       "place": "Sajek",
       "base": "https://www.meghpunji.com/",
-      "robots": "rules read",
-      "pages_fetched": [
-        {
-          "url": "https://www.meghpunji.com/page/packages",
-          "text_chars": 1658
-        },
-        {
-          "url": "https://www.meghpunji.com/",
-          "text_chars": 5521
-        }
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://www.meghpunji.com/page/packages: RemoteDisconnected Remote end closed connection without response",
+        "https://www.meghpunji.com/: RemoteDisconnected Remote end closed connection without response"
       ],
-      "offers_extracted": 1,
-      "status": "worked: 1 offers"
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.meghpunji.com/page/packages: RemoteDisconnected Remote end closed connection without response"
     },
     "SAIRU Hill Resorts": {
       "place": "Bandarban",
@@ -341,12 +365,12 @@
     "Radisson Blu Dhaka Water Garden": {
       "place": "Dhaka",
       "base": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-dhaka",
-      "robots": "robots.txt unreadable (HTTPError)",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
       "fetch_errors": [
-        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-dhaka: HTTPError HTTP Error 403: Forbidden"
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-dhaka: RemoteDisconnected Remote end closed connection without response"
       ],
       "offers_extracted": 0,
-      "status": "blocked/fetch failed: https://www.radissonhotels.com/en-us/hotels/radisson-blu-dhaka: HTTPError HTTP Error 403: Forbidden"
+      "status": "blocked/fetch failed: https://www.radissonhotels.com/en-us/hotels/radisson-blu-dhaka: RemoteDisconnected Remote end closed connection without response"
     },
     "Pan Pacific Sonargaon Dhaka": {
       "place": "Dhaka",
@@ -358,20 +382,24 @@
           "text_chars": 32632
         },
         {
-          "url": "https://www.panpacific.com/etc.clientlibs/pphg-revamp/clientlibs/clientlib-site/resources/images/static/icons/symbols.svg",
-          "text_chars": 0
+          "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-dhaka/dining.html",
+          "text_chars": 21422
         },
         {
-          "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-dhaka/offers.html",
-          "text_chars": 22014
+          "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-dhaka/dining/jharna-grill.html",
+          "text_chars": 29706
         },
         {
-          "url": "https://www.panpacific.com/en/offers/new-beginnings.html",
-          "text_chars": 23394
+          "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-dhaka/dining/cafe-bazar.html",
+          "text_chars": 30034
         },
         {
-          "url": "https://www.panpacific.com/en/offers/advance-purchase.html",
-          "text_chars": 22639
+          "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-dhaka/dining/lobby-lounge.html",
+          "text_chars": 24416
+        },
+        {
+          "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-dhaka/dining/pool-cafe.html",
+          "text_chars": 29616
         }
       ],
       "offers_extracted": 1,
@@ -403,12 +431,12 @@
     "Radisson Blu Chattogram Bay View": {
       "place": "Chattogram",
       "base": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-chattogram",
-      "robots": "robots.txt unreadable (HTTPError)",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
       "fetch_errors": [
-        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-chattogram: HTTPError HTTP Error 403: Forbidden"
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-chattogram: RemoteDisconnected Remote end closed connection without response"
       ],
       "offers_extracted": 0,
-      "status": "blocked/fetch failed: https://www.radissonhotels.com/en-us/hotels/radisson-blu-chattogram: HTTPError HTTP Error 403: Forbidden"
+      "status": "blocked/fetch failed: https://www.radissonhotels.com/en-us/hotels/radisson-blu-chattogram: RemoteDisconnected Remote end closed connection without response"
     },
     "City Inn Limited": {
       "place": "Khulna",
@@ -421,7 +449,7 @@
         }
       ],
       "offers_extracted": 0,
-      "status": "no verifiable stay offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
     },
     "Tiger Garden International Hotel": {
       "place": "Khulna",
@@ -433,12 +461,28 @@
           "text_chars": 2498
         },
         {
+          "url": "https://tigergardenhotel.com/room_type/restaurant-photos/",
+          "text_chars": 1230
+        },
+        {
+          "url": "https://tigergardenhotel.com/restaurant-menu/",
+          "text_chars": 1337
+        },
+        {
           "url": "https://tigergardenhotel.com/room_type/dealer-conference/",
           "text_chars": 1230
+        },
+        {
+          "url": "https://tigergardenhotel.com/restaurant-reservation/",
+          "text_chars": 1549
+        },
+        {
+          "url": "https://tigergardenhotel.com/restaurant-2/",
+          "text_chars": 2682
         }
       ],
       "offers_extracted": 0,
-      "status": "no verifiable stay offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
     },
     "Hotel Grand Park Barishal": {
       "place": "Barishal",
@@ -458,6 +502,9 @@
           "text_chars": 1668
         }
       ],
+      "fetch_errors": [
+        "https://hotelgrandparkbarisal.com/restaurants/: HTTPError HTTP Error 403: Forbidden"
+      ],
       "offers_extracted": 1,
       "status": "worked: 1 offers"
     },
@@ -473,10 +520,844 @@
         {
           "url": "https://grandriverviewbd.com/",
           "text_chars": 5502
+        },
+        {
+          "url": "https://grandriverviewbd.com/Pages/Page/F3A59B9207",
+          "text_chars": 2992
         }
       ],
       "offers_extracted": 0,
-      "status": "no verifiable stay offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "InterContinental Dhaka": {
+      "place": "Dhaka",
+      "base": "https://www.ihg.com/intercontinental/hotels/us/en/dhaka/dachb/hoteldetail",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://www.ihg.com/intercontinental/hotels/us/en/dhaka/dachb/hoteldetail/hotel-offers: HTTPError HTTP Error 403: Forbidden",
+        "https://www.ihg.com/intercontinental/hotels/us/en/dhaka/dachb/hoteldetail/dining: HTTPError HTTP Error 403: Forbidden",
+        "https://www.ihg.com/intercontinental/hotels/us/en/dhaka/dachb/hoteldetail: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.ihg.com/intercontinental/hotels/us/en/dhaka/dachb/hoteldetail/hotel-offers: HTTPError HTTP Error 403: Forbidden"
+    },
+    "The Westin Dhaka": {
+      "place": "Dhaka",
+      "base": "https://www.marriott.com/en-us/hotels/dacwi-the-westin-dhaka/overview/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.marriott.com/en-us/hotels/dacwi-the-westin-dhaka/dining/",
+          "text_chars": 6781
+        }
+      ],
+      "fetch_errors": [
+        "https://www.marriott.com/en-us/hotels/dacwi-the-westin-dhaka/overview/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Sheraton Dhaka": {
+      "place": "Dhaka",
+      "base": "https://www.marriott.com/en-us/hotels/dacsi-sheraton-dhaka/overview/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.marriott.com/en-us/hotels/dacsi-sheraton-dhaka/dining/",
+          "text_chars": 5615
+        }
+      ],
+      "fetch_errors": [
+        "https://www.marriott.com/en-us/hotels/dacsi-sheraton-dhaka/overview/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Le Meridien Dhaka": {
+      "place": "Dhaka",
+      "base": "https://www.marriott.com/en-us/hotels/dacmd-le-meridien-dhaka/overview/",
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://www.marriott.com/en-us/hotels/dacmd-le-meridien-dhaka/overview/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.marriott.com/en-us/hotels/dacmd-le-meridien-dhaka/overview/: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Crowne Plaza Dhaka Gulshan": {
+      "place": "Dhaka",
+      "base": "https://www.ihg.com/crowneplaza/hotels/us/en/dhaka/daccr/hoteldetail",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://www.ihg.com/crowneplaza/hotels/gb/en/dhaka/daccr/hoteldetail/dining: HTTPError HTTP Error 403: Forbidden",
+        "https://www.ihg.com/crowneplaza/hotels/us/en/dhaka/daccr/hoteldetail: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.ihg.com/crowneplaza/hotels/gb/en/dhaka/daccr/hoteldetail/dining: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Crowne Plaza Dhaka Airport": {
+      "place": "Dhaka",
+      "base": "https://www.ihg.com/crowneplaza/hotels/us/en/dhaka/dacrp/hoteldetail",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://www.ihg.com/crowneplaza/hotels/us/en/dhaka/dacrp/hoteldetail/hotel-offers: HTTPError HTTP Error 403: Forbidden",
+        "https://www.ihg.com/crowneplaza/hotels/gb/en/dhaka/dacrp/hoteldetail/dining: HTTPError HTTP Error 403: Forbidden",
+        "https://www.ihg.com/crowneplaza/hotels/us/en/dhaka/dacrp/hoteldetail: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.ihg.com/crowneplaza/hotels/us/en/dhaka/dacrp/hoteldetail/hotel-offers: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Holiday Inn Dhaka City Centre": {
+      "place": "Dhaka",
+      "base": "https://www.ihg.com/holidayinn/hotels/us/en/dhaka/dachi/hoteldetail",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://www.ihg.com/holidayinn/hotels/us/en/dhaka/dachi/hoteldetail: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.ihg.com/holidayinn/hotels/us/en/dhaka/dachi/hoteldetail: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Six Seasons Hotel": {
+      "place": "Dhaka",
+      "base": "https://sixseasonshotel.com/",
+      "robots": "no rules found",
+      "pages_fetched": [
+        {
+          "url": "https://sixseasonshotel.com/",
+          "text_chars": 0
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "little/no text in fetched HTML (JS-rendered or empty page)"
+    },
+    "Amari Dhaka": {
+      "place": "Dhaka",
+      "base": "https://www.amari.com/dhaka",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.amari.com/dhaka/special-offers",
+          "text_chars": 4841
+        },
+        {
+          "url": "https://www.amari.com/dhaka",
+          "text_chars": 10185
+        },
+        {
+          "url": "https://www.amari.com/dhaka/dine",
+          "text_chars": 5637
+        }
+      ],
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Renaissance Dhaka Gulshan Hotel": {
+      "place": "Dhaka",
+      "base": "https://www.marriott.com/en-us/hotels/dacbr-renaissance-dhaka-gulshan-hotel/overview/",
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://www.marriott.com/offers/stay-longer-and-save-at-renaissance-dhaka-off-184166/dacbr-renaissance-dhaka-gulshan-hotel: HTTPError HTTP Error 403: Forbidden",
+        "https://www.marriott.com/en-us/hotels/dacbr-renaissance-dhaka-gulshan-hotel/overview/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.marriott.com/offers/stay-longer-and-save-at-renaissance-dhaka-off-184166/dacbr-renaissance-dhaka-gulshan-hotel: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Hotel Sarina Dhaka": {
+      "place": "Dhaka",
+      "base": "https://sarinahotel.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.sarinahotel.com/offers/restaurants-bar/",
+          "text_chars": 1236
+        },
+        {
+          "url": "https://www.sarinahotel.com/offers/rooms-suites/",
+          "text_chars": 974
+        },
+        {
+          "url": "https://www.sarinahotel.com/",
+          "text_chars": 3070
+        },
+        {
+          "url": "https://www.sarinahotel.com/offers/meetings-events/",
+          "text_chars": 907
+        },
+        {
+          "url": "https://www.sarinahotel.com/offers/restaurants-bar/https-www-sarinahotel-com-offers-restaurants-bar-kids-party-2026/",
+          "text_chars": 2545
+        }
+      ],
+      "fetch_errors": [
+        "https://www.sarinahotel.com/restaurants/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 4,
+      "status": "worked: 4 offers"
+    },
+    "Long Beach Suites Dhaka": {
+      "place": "Dhaka",
+      "base": "https://www.longbeachsuitesbd.com/dhaka",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://www.longbeachsuitesbd.com/dhaka: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.longbeachsuitesbd.com/dhaka: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Ascott The Residence Dhaka": {
+      "place": "Dhaka",
+      "base": "https://www.ascottdhaka.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.ascottdhaka.com/",
+          "text_chars": 4651
+        },
+        {
+          "url": "https://www.ascottdhaka.com/offers",
+          "text_chars": 2774
+        },
+        {
+          "url": "https://www.ascottdhaka.com/awards",
+          "text_chars": 3839
+        },
+        {
+          "url": "https://www.ascottdhaka.com/booking?offer_id=8",
+          "text_chars": 1183
+        }
+      ],
+      "fetch_errors": [
+        "https://www.ascottdhaka.com/restaurant: HTTPError HTTP Error 403: Forbidden",
+        "https://www.ascottdhaka.com/booking?offer_id=9: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Ascott Palace Dhaka": {
+      "place": "Dhaka",
+      "base": "https://ascottpalace.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://ascottpalace.com/: HTTPError HTTP Error 500: Internal Server Error"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://ascottpalace.com/: HTTPError HTTP Error 500: Internal Server Error"
+    },
+    "Lakeshore Hotel & Apartments": {
+      "place": "Dhaka",
+      "base": "https://lakeshorehotel.com.bd/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://lakeshorehotel.com.bd/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://lakeshorehotel.com.bd/: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Dhaka Regency Hotel & Resort": {
+      "place": "Dhaka",
+      "base": "https://www.dhakaregency.com/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "pages_fetched": [
+        {
+          "url": "https://www.dhakaregency.com/",
+          "text_chars": 6354
+        },
+        {
+          "url": "https://www.dhakaregency.com/dining",
+          "text_chars": 1165
+        },
+        {
+          "url": "https://www.dhakaregency.com/offer",
+          "text_chars": 1239
+        },
+        {
+          "url": "https://www.dhakaregency.com/offer/weekend-delicacy-at-dhaka-regency",
+          "text_chars": 674
+        },
+        {
+          "url": "https://www.dhakaregency.com/offer/weekend-buffet-offer",
+          "text_chars": 691
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Best Western Plus Maple Leaf": {
+      "place": "Dhaka",
+      "base": "https://www.bestwestern.com/en-us/book/hotel/76803",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://www.bestwestern.com/en-us/book/hotel/76803: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.bestwestern.com/en-us/book/hotel/76803: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Best Western Plus Runway": {
+      "place": "Dhaka",
+      "base": "https://www.bestwestern.com/en-us/book/hotel/79802",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://www.bestwestern.com/en-us/book/hotel/79802: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.bestwestern.com/en-us/book/hotel/79802: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Platinum Grand & Platinum Residence": {
+      "place": "Dhaka",
+      "base": "https://platinumhotels.com.bd/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://platinumhotels.com.bd/restaurant: RemoteDisconnected Remote end closed connection without response",
+        "https://platinumhotels.com.bd/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://platinumhotels.com.bd/restaurant: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Grace 21 Smart Hotel": {
+      "place": "Dhaka",
+      "base": "https://www.hotelgrace21.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": [
+        {
+          "url": "https://www.hotelgrace21.com/",
+          "text_chars": 1630
+        },
+        {
+          "url": "https://www.hotelgrace21.com/dining",
+          "text_chars": 2182
+        },
+        {
+          "url": "https://www.hotelgrace21.com/promotion",
+          "text_chars": 398
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Megh Bari Resort": {
+      "place": "Dhaka",
+      "base": "https://www.meghbaribd.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://www.meghbaribd.com/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.meghbaribd.com/: HTTPError HTTP Error 403: Forbidden"
+    },
+    "The Peninsula Chittagong": {
+      "place": "Chattogram",
+      "base": "https://www.peninsulactg.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.peninsulactg.com/",
+          "text_chars": 10391
+        },
+        {
+          "url": "https://www.peninsulactg.com/sameday",
+          "text_chars": 1034
+        },
+        {
+          "url": "https://www.peninsulactg.com/restaurants-and-bar",
+          "text_chars": 2346
+        },
+        {
+          "url": "https://www.peninsulactg.com/peninsula-offers",
+          "text_chars": 1278
+        },
+        {
+          "url": "https://www.peninsulactg.com/offer-details",
+          "text_chars": 845
+        },
+        {
+          "url": "https://www.peninsulactg.com/offer-details-three",
+          "text_chars": 941
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Hotel Agrabad": {
+      "place": "Chattogram",
+      "base": "http://agrabadhotel.com/en/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": [
+        {
+          "url": "https://agrabadhotel.com/en/",
+          "text_chars": 2597
+        },
+        {
+          "url": "https://agrabadhotel.com/en/dining/mallika-restaurant/",
+          "text_chars": 1193
+        },
+        {
+          "url": "https://agrabadhotel.com/en/dining/trishita-bar/",
+          "text_chars": 923
+        }
+      ],
+      "fetch_errors": [
+        "http://agrabadhotel.com/en/dining/: HTTPError HTTP Error 403: Forbidden",
+        "http://agrabadhotel.com/en/dining/cinnamon-restaurant/: HTTPError HTTP Error 403: Forbidden",
+        "http://agrabadhotel.com/en/dining/ichiban-japan-and-korean-cuisine/: HTTPError HTTP Error 404: Not Found"
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Well Park Residence": {
+      "place": "Chattogram",
+      "base": "https://wellparkbd.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://wellparkbd.com/",
+          "text_chars": 1574
+        },
+        {
+          "url": "https://wellparkbd.com/dining.php",
+          "text_chars": 5215
+        },
+        {
+          "url": "https://wellparkbd.com/special-offer.php",
+          "text_chars": 8738
+        },
+        {
+          "url": "https://wellparkbd.com/promotion.php",
+          "text_chars": 1525
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Hotel Saint Martin Limited": {
+      "place": "Chattogram",
+      "base": "http://www.hotelsaintmartin.com.bd/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "http://www.hotelsaintmartin.com.bd/",
+          "text_chars": 3930
+        },
+        {
+          "url": "http://www.hotelsaintmartin.com.bd/restaurant/",
+          "text_chars": 1832
+        },
+        {
+          "url": "http://www.hotelsaintmartin.com.bd/special-offer/",
+          "text_chars": 1235
+        }
+      ],
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Long Beach Hotel Cox's Bazar": {
+      "place": "Cox's Bazar",
+      "base": "https://longbeachhotelbd.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://longbeachhotelbd.com/",
+          "text_chars": 14725
+        },
+        {
+          "url": "https://longbeachhotelbd.com/eat-drink/cozy-restaurant/",
+          "text_chars": 10810
+        },
+        {
+          "url": "https://longbeachhotelbd.com/wp-content/uploads/elementor/css/post-122.css?ver=1796983696",
+          "text_chars": 7583
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Seagull Hotels Ltd": {
+      "place": "Cox's Bazar",
+      "base": "https://seagullhotelbd.com/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "pages_fetched": [
+        {
+          "url": "https://seagullhotelbd.com/",
+          "text_chars": 4560
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Ramada by Wyndham Cox's Bazar Kolatoli Beach": {
+      "place": "Cox's Bazar",
+      "base": "https://www.ramadacoxsbazarkolatoli.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": [
+        {
+          "url": "https://ramadacoxsbazarkolatoli.com/category/offers/",
+          "text_chars": 3421
+        },
+        {
+          "url": "https://www.wyndhamhotels.com/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach",
+          "text_chars": 73092
+        }
+      ],
+      "fetch_errors": [
+        "https://www.ramadacoxsbazarkolatoli.com/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Best Western Heritage": {
+      "place": "Cox's Bazar",
+      "base": "https://bwheritagehotel.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://bwheritagehotel.com/",
+          "text_chars": 60
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "little/no text in fetched HTML (JS-rendered or empty page)"
+    },
+    "Praasad Paradise Hotel & Resort": {
+      "place": "Cox's Bazar",
+      "base": "https://www.praasadparadise.com.bd/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://www.praasadparadise.com.bd/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.praasadparadise.com.bd/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Tea Resort & Museum": {
+      "place": "Sreemangal",
+      "base": "https://tearesortbd.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://tearesortbd.com/",
+          "text_chars": 8589
+        },
+        {
+          "url": "https://tearesortbd.com/dining/multi-cuisine-restaurant",
+          "text_chars": 3048
+        },
+        {
+          "url": "https://tearesortbd.com/dining/tea-lounge",
+          "text_chars": 2991
+        },
+        {
+          "url": "https://tearesortbd.com/page/offer",
+          "text_chars": 1920
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Rose View Hotel": {
+      "place": "Sylhet",
+      "base": "https://www.roseviewhotel.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "fetch_errors": [
+        "https://www.roseviewhotel.com/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.roseviewhotel.com/: HTTPError HTTP Error 403: Forbidden"
+    },
+    "Hotel Noorjahan Grand": {
+      "place": "Sylhet",
+      "base": "https://noorjahangrand.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://noorjahangrand.com/",
+          "text_chars": 7964
+        },
+        {
+          "url": "https://noorjahangrand.com/dining/",
+          "text_chars": 1397
+        },
+        {
+          "url": "https://noorjahangrand.com/promotions-offer/",
+          "text_chars": 1585
+        },
+        {
+          "url": "https://noorjahangrand.com/dining/",
+          "text_chars": 1397
+        },
+        {
+          "url": "https://noorjahangrand.com/couples-getaway-package-hotel-noorjahan-grand/",
+          "text_chars": 5139
+        },
+        {
+          "url": "https://noorjahangrand.com/family-gateway-package-hotel-noorjahan-grand/",
+          "text_chars": 4147
+        }
+      ],
+      "offers_extracted": 2,
+      "status": "worked: 2 offers"
+    },
+    "Hotel Star Pacific": {
+      "place": "Sylhet",
+      "base": "https://www.hotelstarpacific.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.hotelstarpacific.com/",
+          "text_chars": 2542
+        },
+        {
+          "url": "https://www.hotelstarpacific.com/restaurant/",
+          "text_chars": 903
+        },
+        {
+          "url": "https://www.hotelstarpacific.com/restaurant/cafe-de-pacific/",
+          "text_chars": 1328
+        },
+        {
+          "url": "https://www.hotelstarpacific.com/restaurant/casablanca-restaurant/",
+          "text_chars": 1734
+        },
+        {
+          "url": "https://www.hotelstarpacific.com/restaurant/swash-rooftop-poolside-dining/",
+          "text_chars": 1708
+        }
+      ],
+      "fetch_errors": [
+        "https://www.hotelstarpacific.com/about-us.html: HTTPError HTTP Error 404: Not Found"
+      ],
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Nazimgarh Resort": {
+      "place": "Sylhet",
+      "base": "https://www.nazimgarh.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.nazimgarh.com/nazimgarh-sylhet-city/offers/",
+          "text_chars": 1655
+        },
+        {
+          "url": "https://www.nazimgarh.com/",
+          "text_chars": 2869
+        },
+        {
+          "url": "https://www.nazimgarh.com/nazimgarh-sylhet-city/dining/",
+          "text_chars": 1408
+        },
+        {
+          "url": "https://www.nazimgarh.com/wp-content/themes/nazimgarhresort/virtual-tours/sylhet-city/hilltop-restaurant/index.htm",
+          "text_chars": 67
+        }
+      ],
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Shuktara Nature Retreat": {
+      "place": "Sylhet",
+      "base": "https://www.shuktararetreat.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.shuktararetreat.com/",
+          "text_chars": 2950
+        },
+        {
+          "url": "https://www.shuktararetreat.com/dining.html",
+          "text_chars": 1279
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Blue Marine Resort": {
+      "place": "Saint Martin",
+      "base": "http://www.bluemarineholidays.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": [
+        {
+          "url": "http://www.bluemarineholidays.com/",
+          "text_chars": 1082
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Sun & Sand Twin Beach Resort": {
+      "place": "Saint Martin",
+      "base": "https://www.snstwinbeach.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": [
+        {
+          "url": "https://www.snstwinbeach.com/",
+          "text_chars": 3599
+        },
+        {
+          "url": "https://www.snstwinbeach.com/dining",
+          "text_chars": 2131
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Green Peak Resort": {
+      "place": "Bandarban",
+      "base": "https://greenpeakresort.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://greenpeakresort.com/",
+          "text_chars": 52
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "little/no text in fetched HTML (JS-rendered or empty page)"
+    },
+    "Hotel Golden Palace Feni": {
+      "place": "Feni",
+      "base": "https://www.hotelgoldenpalacefeni.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": [
+        {
+          "url": "https://www.hotelgoldenpalacefeni.com/",
+          "text_chars": 2822
+        },
+        {
+          "url": "https://www.hotelgoldenpalacefeni.com/restaurant-food",
+          "text_chars": 772
+        },
+        {
+          "url": "https://www.hotelgoldenpalacefeni.com/special-offers",
+          "text_chars": 314
+        },
+        {
+          "url": "https://www.hotelgoldenpalacefeni.com/room-suite/",
+          "text_chars": 686
+        },
+        {
+          "url": "https://www.hotelgoldenpalacefeni.com/restaurant-food?category=appetizer",
+          "text_chars": 772
+        },
+        {
+          "url": "https://www.hotelgoldenpalacefeni.com/restaurant-food?category=soup",
+          "text_chars": 772
+        }
+      ],
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Grand Palace Hotel & Resorts Rangpur": {
+      "place": "Rangpur",
+      "base": "https://grandpalacebd.com/rangpur",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://grandpalacebd.com/rangpur/",
+          "text_chars": 3267
+        },
+        {
+          "url": "https://grandpalacebd.com/rangpur/",
+          "text_chars": 3267
+        },
+        {
+          "url": "https://grandpalacebd.com/restaurants-bar-rangpur/",
+          "text_chars": 2190
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Hotel Naz Garden": {
+      "place": "Bogura",
+      "base": "https://www.hotelnazgarden.com/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://www.hotelnazgarden.com/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.hotelnazgarden.com/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Hotel Grand Noor": {
+      "place": "Dinajpur",
+      "base": "https://hotelgrandnoor.com.bd/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://hotelgrandnoor.com.bd/",
+          "text_chars": 3249
+        },
+        {
+          "url": "https://hotelgrandnoor.com.bd/restaurant/",
+          "text_chars": 1722
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Hotel Elite Palace Cumilla": {
+      "place": "Cumilla",
+      "base": "https://www.hotelelitepalace.com.bd/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://www.hotelelitepalace.com.bd/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.hotelelitepalace.com.bd/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Oasis Hotel Cumilla": {
+      "place": "Cumilla",
+      "base": "https://www.oasishotelcumilla.com/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://www.oasishotelcumilla.com/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.oasishotelcumilla.com/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Hotel Valentino": {
+      "place": "Noakhali",
+      "base": "https://www.hotelvalentinobd.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://www.hotelvalentinobd.com/",
+          "text_chars": 2576
+        },
+        {
+          "url": "https://www.hotelvalentinobd.com/offer.php",
+          "text_chars": 2298
+        },
+        {
+          "url": "https://www.hotelvalentinobd.com/restaurant/",
+          "text_chars": 3115
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Hotel City Plaza International": {
+      "place": "Jashore",
+      "base": "https://hotelcityplazabd.com/",
+      "robots": "rules read",
+      "pages_fetched": [
+        {
+          "url": "https://hotelcityplazabd.com/",
+          "text_chars": 727
+        },
+        {
+          "url": "https://hotelcityplazabd.com/rooftop-garden-barbecue-restaurant/",
+          "text_chars": 1290
+        }
+      ],
+      "offers_extracted": 0,
+      "status": "no verifiable stay/dining offer in fetched official pages (no stated % discount or package price; offers may be image-only or on Facebook)"
+    },
+    "Hotel Amir International": {
+      "place": "Mymensingh",
+      "base": "https://www.hotelamirbd.com/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://www.hotelamirbd.com/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed: https://www.hotelamirbd.com/: RemoteDisconnected Remote end closed connection without response"
     }
   },
   "offers": [
@@ -496,7 +1377,7 @@
       "sourceUrl": "https://mermaidbeachresort.net/",
       "imageUrl": "https://res2.weblium.site/res/5f8e650a21542c00215d59e6/60c72e48f348c200227e2855_optimized",
       "logoDomain": "mermaidbeachresort.net",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:42 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -515,204 +1396,52 @@
       "sourceUrl": "https://mermaidbeachresort.net/",
       "imageUrl": "https://res2.weblium.site/res/5f8e650a21542c00215d59e6/60c72e48f348c200227e2855_optimized",
       "logoDomain": "mermaidbeachresort.net",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Hotel Amin International",
-      "place": "Cox's Bazar",
-      "area": "Kolatoli",
-      "type": "Room Discount",
-      "title": "Regular Deal — Applied Automatically",
-      "detail": "Every room tonight — 20% OFF the rack rate.",
-      "price": null,
-      "priceNote": null,
-      "discountPercent": 20,
-      "validFrom": null,
-      "validTo": "2026-12-29",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://hotel-amin.com/offers",
-      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
-      "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Hotel Amin International",
-      "place": "Cox's Bazar",
-      "area": "Kolatoli",
-      "type": "Room Discount",
-      "title": "Winter & New Year offer — Super Deluxe Couple",
-      "detail": "From TK 2,925/night (rack TK 5,000), buffet breakfast included; save up to 41% booking online.",
-      "price": 2925,
-      "priceNote": "from BDT 2,925/night, breakfast included",
-      "discountPercent": 41,
-      "validFrom": "2026-12-10",
-      "validTo": "2027-01-03",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
-      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
-      "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Hotel Amin International",
-      "place": "Cox's Bazar",
-      "area": "Kolatoli",
-      "type": "Room Discount",
-      "title": "Winter & New Year offer — Deluxe Couple",
-      "detail": "From TK 2,633/night (rack TK 4,500), buffet breakfast included; save up to 41% booking online.",
-      "price": 2633,
-      "priceNote": "from BDT 2,633/night, breakfast included",
-      "discountPercent": 41,
-      "validFrom": "2026-12-10",
-      "validTo": "2027-01-03",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
-      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
-      "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Hotel Amin International",
-      "place": "Cox's Bazar",
-      "area": "Kolatoli",
-      "type": "Room Discount",
-      "title": "Winter & New Year offer — Eco Deluxe Couple",
-      "detail": "From TK 2,210/night (rack TK 3,400), buffet breakfast included; save up to 35% booking online.",
-      "price": 2210,
-      "priceNote": "from BDT 2,210/night, breakfast included",
-      "discountPercent": 35,
-      "validFrom": "2026-12-10",
-      "validTo": "2027-01-03",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
-      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
-      "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Hotel Amin International",
-      "place": "Cox's Bazar",
-      "area": "Kolatoli",
-      "type": "Room Discount",
-      "title": "Winter & New Year offer — Deluxe Double",
-      "detail": "From TK 4,388/night (rack TK 7,500), buffet breakfast included; save up to 41% booking online.",
-      "price": 4388,
-      "priceNote": "from BDT 4,388/night, breakfast included",
-      "discountPercent": 41,
-      "validFrom": "2026-12-10",
-      "validTo": "2027-01-03",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
-      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
-      "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Hotel Amin International",
-      "place": "Cox's Bazar",
-      "area": "Kolatoli",
-      "type": "Room Discount",
-      "title": "Winter & New Year offer — Family Suite",
-      "detail": "From TK 5,850/night (rack TK 9,000), buffet breakfast included; save up to 35% booking online.",
-      "price": 5850,
-      "priceNote": "from BDT 5,850/night, breakfast included",
-      "discountPercent": 35,
-      "validFrom": "2026-12-10",
-      "validTo": "2027-01-03",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
-      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
-      "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Hotel Amin International",
-      "place": "Cox's Bazar",
-      "area": "Kolatoli",
-      "type": "Room Discount",
-      "title": "Winter & New Year offer — Premium Couple",
-      "detail": "From TK 3,276/night (rack TK 5,600), buffet breakfast included; save up to 41% booking online.",
-      "price": 3276,
-      "priceNote": "from BDT 3,276/night, breakfast included",
-      "discountPercent": 41,
-      "validFrom": "2026-12-10",
-      "validTo": "2027-01-03",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
-      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
-      "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Hotel Amin International",
-      "place": "Cox's Bazar",
-      "area": "Kolatoli",
-      "type": "Room Discount",
-      "title": "Winter & New Year offer — Premium Triple Bed",
-      "detail": "From TK 3,861/night (rack TK 6,600), buffet breakfast included; save up to 41% booking online.",
-      "price": 3861,
-      "priceNote": "from BDT 3,861/night, breakfast included",
-      "discountPercent": 41,
-      "validFrom": "2026-12-10",
-      "validTo": "2027-01-03",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
-      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
-      "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "D'More Hotels & Resorts",
-      "place": "Cox's Bazar",
-      "area": "Multiple properties (incl. Hotel The Cox Today)",
-      "type": "Room Discount",
-      "title": "Up to 60% off room discounts (loyalty members)",
-      "detail": "Member-only room discounts of 40% to 60% depending on season and travel dates at participating D'More hotels and resorts.",
-      "price": null,
-      "priceNote": null,
-      "discountPercent": 60,
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। Up to 60% off room discounts (loyalty members)",
-      "sourceUrl": "https://hoteldmore.com/",
-      "imageUrl": "https://hoteldmore.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdmore-hero-1-tropical-sunset-resort.fff4c355.png&w=1200&q=75",
-      "logoDomain": "hoteldmore.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:42 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "Fantasy Hotel & Resort",
       "place": "Saint Martin",
       "area": "Delpara",
-      "type": "Room Discount",
-      "title": "December special: 40% off all rooms",
-      "detail": "Stay in December and save 40% on every room at Fantasy Hotel & Resort (30% off on 16–19 December).",
+      "type": "Stay",
+      "title": "40% Off All Rooms",
+      "detail": "December Offer: 40% Off All Rooms",
       "price": null,
       "priceNote": null,
       "discountPercent": 40,
-      "validFrom": null,
+      "validFrom": "2026-12-01",
       "validTo": "2026-12-31",
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.hotelfantasy.com.bd/en/offers/december-special",
+      "imageUrl": "https://www.hotelfantasy.com.bd/storage/media/library/fantasy-hotel-december-offer-wtH0dQ.webp",
+      "logoDomain": "hotelfantasy.com.bd",
+      "lastChecked": "2026-12-28 19:43 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Fantasy Hotel & Resort",
+      "place": "Saint Martin",
+      "area": "Delpara",
+      "type": "Stay",
+      "title": "30% off room/stay",
+      "detail": "Eligible: All rooms · Blackout: 16–19 Dec: 30% off · Book by: 31 Dec Book with this offer A seaside resort at Delpara on Saint Martin's, Bangladesh's only coral island.",
+      "price": null,
+      "priceNote": null,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। Eligible: All rooms · Blackout: 16–19 Dec: 30% off · Book by: 31 Dec Book with this offer A seaside resort at Delpara on",
       "sourceUrl": "https://www.hotelfantasy.com.bd/en/offers",
       "imageUrl": "https://www.hotelfantasy.com.bd/storage/media/hotel/entrance.jpg",
       "logoDomain": "hotelfantasy.com.bd",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:43 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "Sea Moon Resort",
       "place": "Saint Martin",
       "area": "West Beach",
-      "type": "Room Discount",
+      "type": "Stay",
       "title": "December 2026 seasonal 20% off",
       "detail": "20% off each night of stay in December 2026; select dates to see the correct total.",
       "price": null,
@@ -724,14 +1453,14 @@
       "sourceUrl": "https://seamoonresort.com/",
       "imageUrl": null,
       "logoDomain": "seamoonresort.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:43 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "Sea Moon Resort",
       "place": "Saint Martin",
       "area": "West Beach",
-      "type": "Room Discount",
+      "type": "Stay",
       "title": "January 2027 seasonal 20% off",
       "detail": "20% off each night of stay in January 2027; select dates to see the correct total.",
       "price": null,
@@ -743,14 +1472,14 @@
       "sourceUrl": "https://seamoonresort.com/",
       "imageUrl": null,
       "logoDomain": "seamoonresort.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:43 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "El Marena Eco Resort",
       "place": "Saint Martin",
       "area": "Dakhinpara, near Chera Dip",
-      "type": "Cottage",
+      "type": "Stay",
       "title": "New Year special — Duplex cottage 60% off",
       "detail": "Duplex cottage ৳4,000/night instead of ৳10,000 (60% off), whole cottage per night.",
       "price": 4000,
@@ -762,14 +1491,14 @@
       "sourceUrl": "https://elmarena.com/en/blog/el-marena-new-year-offer/",
       "imageUrl": "https://elmarena.com/og/en/blog-el-marena-new-year-offer.80175170.jpg",
       "logoDomain": "elmarena.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:43 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "El Marena Eco Resort",
       "place": "Saint Martin",
       "area": "Dakhinpara, near Chera Dip",
-      "type": "Cottage",
+      "type": "Stay",
       "title": "New Year special — Single cottage 50% off",
       "detail": "Single cottage ৳2,500/night instead of ৳5,000 (50% off), whole cottage per night.",
       "price": 2500,
@@ -781,14 +1510,14 @@
       "sourceUrl": "https://elmarena.com/en/blog/el-marena-new-year-offer/",
       "imageUrl": "https://elmarena.com/og/en/blog-el-marena-new-year-offer.80175170.jpg",
       "logoDomain": "elmarena.com",
-      "lastChecked": "2026-12-28 18:41 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:43 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "Hotel Khan Palace",
       "place": "Kuakata",
       "area": "Kuakata Sea Beach Road",
-      "type": "Room Discount",
+      "type": "Stay",
       "title": "10% off first stay (direct booking)",
       "detail": "Enjoy 10% off your first seaside escape when you book directly with the hotel.",
       "price": null,
@@ -800,14 +1529,14 @@
       "sourceUrl": "https://hotelkhanpalace.com/",
       "imageUrl": "https://hotelkhanpalace.com/images/optimized/hero/swimming-pool-05-1200.webp",
       "logoDomain": "hotelkhanpalace.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:44 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "Grand Sultan Tea Resort & Golf",
       "place": "Sreemangal",
       "area": "Radhanagar",
-      "type": "Package",
+      "type": "Stay",
       "title": "Winter Escape",
       "detail": "Validity till 31st January 2027 This season indulge in something special. Exclusive Special Rate awaits at Grand Sultan Tea Resort & Golf. Enjoy a vacation to remember with a delicious complimentary breakfast and so much more! Don’t miss out on this special of",
       "price": null,
@@ -819,185 +1548,14 @@
       "sourceUrl": "https://grandsultanresort.com/special-offers/",
       "imageUrl": null,
       "logoDomain": "grandsultanresort.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Grand Sultan Tea Resort & Golf",
-      "place": "Sreemangal",
-      "area": "Radhanagar",
-      "type": "Package",
-      "title": "Special offer — King Deluxe (2 persons)",
-      "detail": "King Deluxe (2 persons) with breakfast included; total payable BDT 18,000 on the official special-offer page.",
-      "price": 18000,
-      "priceNote": "BDT 18,000 total payable, breakfast included",
-      "discountPercent": null,
-      "validFrom": null,
-      "validTo": "2027-01-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://grandsultanresort.com/special-offers/bed-and-breakfast/",
-      "imageUrl": "https://www.grandsultanresort.com/wp-content/uploads/2023/12/Monsoon-baner-update.jpg-2.jpeg",
-      "logoDomain": "grandsultanresort.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Grand Sultan Tea Resort & Golf",
-      "place": "Sreemangal",
-      "area": "Radhanagar",
-      "type": "Package",
-      "title": "Special offer — Queen Deluxe (2 persons)",
-      "detail": "Queen Deluxe (2 persons) with breakfast included; total payable BDT 18,000 on the official special-offer page.",
-      "price": 18000,
-      "priceNote": "BDT 18,000 total payable, breakfast included",
-      "discountPercent": null,
-      "validFrom": null,
-      "validTo": "2027-01-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://grandsultanresort.com/special-offers/bed-and-breakfast/",
-      "imageUrl": "https://www.grandsultanresort.com/wp-content/uploads/2023/12/Monsoon-baner-update.jpg-2.jpeg",
-      "logoDomain": "grandsultanresort.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Grand Sultan Tea Resort & Golf",
-      "place": "Sreemangal",
-      "area": "Radhanagar",
-      "type": "Package",
-      "title": "Special offer — Triple Deluxe(3 persons)",
-      "detail": "Triple Deluxe(3 persons) with breakfast included; total payable BDT 19,500 on the official special-offer page.",
-      "price": 19500,
-      "priceNote": "BDT 19,500 total payable, breakfast included",
-      "discountPercent": null,
-      "validFrom": null,
-      "validTo": "2027-01-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://grandsultanresort.com/special-offers/bed-and-breakfast/",
-      "imageUrl": "https://www.grandsultanresort.com/wp-content/uploads/2023/12/Monsoon-baner-update.jpg-2.jpeg",
-      "logoDomain": "grandsultanresort.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Grand Sultan Tea Resort & Golf",
-      "place": "Sreemangal",
-      "area": "Radhanagar",
-      "type": "Package",
-      "title": "Special offer — Executive Suite King (2 persons)",
-      "detail": "Executive Suite King (2 persons) with breakfast included; total payable BDT 25,000 on the official special-offer page.",
-      "price": 25000,
-      "priceNote": "BDT 25,000 total payable, breakfast included",
-      "discountPercent": null,
-      "validFrom": null,
-      "validTo": "2027-01-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://grandsultanresort.com/special-offers/bed-and-breakfast/",
-      "imageUrl": "https://www.grandsultanresort.com/wp-content/uploads/2023/12/Monsoon-baner-update.jpg-2.jpeg",
-      "logoDomain": "grandsultanresort.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Grand Sultan Tea Resort & Golf",
-      "place": "Sreemangal",
-      "area": "Radhanagar",
-      "type": "Package",
-      "title": "Special offer — Executive Suite Queen (2 persons)",
-      "detail": "Executive Suite Queen (2 persons) with breakfast included; total payable BDT 25,000 on the official special-offer page.",
-      "price": 25000,
-      "priceNote": "BDT 25,000 total payable, breakfast included",
-      "discountPercent": null,
-      "validFrom": null,
-      "validTo": "2027-01-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://grandsultanresort.com/special-offers/bed-and-breakfast/",
-      "imageUrl": "https://www.grandsultanresort.com/wp-content/uploads/2023/12/Monsoon-baner-update.jpg-2.jpeg",
-      "logoDomain": "grandsultanresort.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Grand Sultan Tea Resort & Golf",
-      "place": "Sreemangal",
-      "area": "Radhanagar",
-      "type": "Package",
-      "title": "Special offer — Royal Suite Deluxe (4 persons)",
-      "detail": "Royal Suite Deluxe (4 persons) with breakfast included; total payable BDT 40,000 on the official special-offer page.",
-      "price": 40000,
-      "priceNote": "BDT 40,000 total payable, breakfast included",
-      "discountPercent": null,
-      "validFrom": null,
-      "validTo": "2027-01-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://grandsultanresort.com/special-offers/bed-and-breakfast/",
-      "imageUrl": "https://www.grandsultanresort.com/wp-content/uploads/2023/12/Monsoon-baner-update.jpg-2.jpeg",
-      "logoDomain": "grandsultanresort.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Grand Sultan Tea Resort & Golf",
-      "place": "Sreemangal",
-      "area": "Radhanagar",
-      "type": "Package",
-      "title": "Special offer — Royal Suite Superior (4 persons)",
-      "detail": "Royal Suite Superior (4 persons) with breakfast included; total payable BDT 47,000 on the official special-offer page.",
-      "price": 47000,
-      "priceNote": "BDT 47,000 total payable, breakfast included",
-      "discountPercent": null,
-      "validFrom": null,
-      "validTo": "2027-01-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://grandsultanresort.com/special-offers/bed-and-breakfast/",
-      "imageUrl": "https://www.grandsultanresort.com/wp-content/uploads/2023/12/Monsoon-baner-update.jpg-2.jpeg",
-      "logoDomain": "grandsultanresort.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "DuSai Resort & Spa",
-      "place": "Sreemangal",
-      "area": "Niteshwar, Giashnagar, Moulvibazar",
-      "type": "Package",
-      "title": "Winter Escape package",
-      "detail": "Winter Escape stay package (breakfast & dinner / full board options); Superior King/Twin from BDT 15,500 net as stated in the rate table.",
-      "price": 15500,
-      "priceNote": "from BDT 15,500 net/night",
-      "discountPercent": null,
-      "validFrom": "2026-12-01",
-      "validTo": "2027-01-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://www.dusairesorts.com/packages",
-      "imageUrl": null,
-      "logoDomain": "dusairesorts.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "DuSai Resort & Spa",
-      "place": "Sreemangal",
-      "area": "Niteshwar, Giashnagar, Moulvibazar",
-      "type": "Room Discount",
-      "title": "30% discount on 3 rd night stay.",
-      "detail": "10% discount on food & beverages.(not set menu items).",
-      "price": null,
-      "priceNote": null,
-      "discountPercent": 30,
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://www.dusairesorts.com/packages",
-      "imageUrl": null,
-      "logoDomain": "dusairesorts.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:44 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "The Palace Luxury Resort",
       "place": "Sylhet",
       "area": "Putijuri, Bahubal, Habiganj",
-      "type": "Package",
+      "type": "Stay",
       "title": "Stay offer — Tower Building (One-night stay)",
       "detail": "Tower Building: BDT 21,999 net per room/night (One-night stay), meals/activities as stated on the official offers page.",
       "price": 21999,
@@ -1009,14 +1567,14 @@
       "sourceUrl": "https://www.thepalacelife.com/offers.php",
       "imageUrl": null,
       "logoDomain": "thepalacelife.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:44 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "The Palace Luxury Resort",
       "place": "Sylhet",
       "area": "Putijuri, Bahubal, Habiganj",
-      "type": "Package",
+      "type": "Stay",
       "title": "Stay offer — Villa (One-night stay)",
       "detail": "Villa: BDT 24,999 net per room/night (One-night stay), meals/activities as stated on the official offers page.",
       "price": 24999,
@@ -1028,35 +1586,16 @@
       "sourceUrl": "https://www.thepalacelife.com/offers.php",
       "imageUrl": null,
       "logoDomain": "thepalacelife.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "property": "Meghpunji Resort",
-      "place": "Sajek",
-      "area": "Ruilui Para",
-      "type": "Cottage",
-      "title": "Couple Cottage Package (1 night 2 days, for 2)",
-      "detail": "Eco couple cottage with complimentary breakfast, welcome drinks, tea and mineral water; cottage rent BDT 6000/night as stated on the packages page.",
-      "price": 6000,
-      "priceNote": "BDT 6000/night",
-      "discountPercent": null,
-      "validFrom": null,
-      "validTo": "2026-12-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
-      "sourceUrl": "https://www.meghpunji.com/page/packages",
-      "imageUrl": null,
-      "logoDomain": "meghpunji.com",
-      "lastChecked": "2026-12-28 18:42 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:44 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "property": "Pan Pacific Sonargaon Dhaka",
       "place": "Dhaka",
       "area": "Kazi Nazrul Islam Avenue, Karwan Bazar",
-      "type": "Room Discount",
-      "title": "Advance Purchase",
-      "detail": "Book your stay ahead with our Advance Purchase offers, and enjoy up to 35% off.",
+      "type": "Stay",
+      "title": "35% off room/stay",
+      "detail": "Find Out More Here’s to New Beginnings Celebrate the season with up to 25% savings on exceptional stays Find Out More Advance Purchase Book your stay ahead with our Advance Purchase offers, and enjoy up to 35% off.",
       "price": null,
       "priceNote": null,
       "discountPercent": 35,
@@ -1066,7 +1605,7 @@
       "sourceUrl": "https://www.panpacific.com/en/hotels-and-resorts/pp-dhaka.html",
       "imageUrl": null,
       "logoDomain": "panpacific.com",
-      "lastChecked": "2026-12-28 18:43 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:46 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1085,7 +1624,444 @@
       "sourceUrl": "https://hotelgrandparkbarisal.com/offer/honeymoon-package/",
       "imageUrl": null,
       "logoDomain": "hotelgrandparkbarisal.com",
-      "lastChecked": "2026-12-28 18:43 (Asia/Dhaka)",
+      "lastChecked": "2026-12-28 19:47 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Amari Dhaka",
+      "place": "Dhaka",
+      "area": "47 Road 41, Gulshan-2",
+      "type": "Dining",
+      "title": "30% off hotel dining",
+      "detail": "tional value with every stay. Join Now Sign-in More Benefits. More Value. More You. Up to 30% Off Dining & Spa Up to 1,000 Birthday Bonus Points Complimentary Room Upgrades Early Check-In",
+      "price": null,
+      "priceNote": null,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.amari.com/dhaka/special-offers",
+      "imageUrl": "https://media.onyx-hospitality.com/-/media/project/amari/common/property/dhaka/share/special-offers.jpg?w=1200&rev=c4a162af2e5e4c119af6a300f950a20d&hash=B8090BEEFB5CCDE849E8EA283EF0C8E5",
+      "logoDomain": "amari.com",
+      "lastChecked": "2026-12-28 19:48 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Sarina Dhaka",
+      "place": "Dhaka",
+      "area": "Plot 27, Road 17, Banani",
+      "type": "Dining",
+      "title": "Buffet Dinner | B1G3 at Hotel Sarina Dhaka",
+      "detail": "Starts from ৳ 9,200.00 Buffet Dinner | B1G3 at Hotel Sarina Dhaka View Details",
+      "price": 9200,
+      "priceNote": "from BDT 9,200",
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.sarinahotel.com/offers/restaurants-bar/",
+      "imageUrl": "https://www.sarinahotel.com/wp-content/uploads/2023/08/offers_banner.jpg",
+      "logoDomain": "sarinahotel.com",
+      "lastChecked": "2026-12-28 19:49 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Sarina Dhaka",
+      "place": "Dhaka",
+      "area": "Plot 27, Road 17, Banani",
+      "type": "Dining",
+      "title": "Buffet Lunch | Saturday – Thursday",
+      "detail": "Starts from ৳ 4,100.00 Buffet Lunch | Saturday – Thursday View Details",
+      "price": 4100,
+      "priceNote": "from BDT 4,100",
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.sarinahotel.com/offers/restaurants-bar/",
+      "imageUrl": "https://www.sarinahotel.com/wp-content/uploads/2023/08/offers_banner.jpg",
+      "logoDomain": "sarinahotel.com",
+      "lastChecked": "2026-12-28 19:49 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Sarina Dhaka",
+      "place": "Dhaka",
+      "area": "Plot 27, Road 17, Banani",
+      "type": "Dining",
+      "title": "Buffet Breakfast at Hotel Sarina Dhaka",
+      "detail": "Starts from ৳ 3,600.00 Buffet Breakfast at Hotel Sarina Dhaka View Details",
+      "price": 3600,
+      "priceNote": "from BDT 3,600",
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.sarinahotel.com/offers/restaurants-bar/",
+      "imageUrl": "https://www.sarinahotel.com/wp-content/uploads/2023/08/offers_banner.jpg",
+      "logoDomain": "sarinahotel.com",
+      "lastChecked": "2026-12-28 19:49 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Sarina Dhaka",
+      "place": "Dhaka",
+      "area": "Plot 27, Road 17, Banani",
+      "type": "Dining",
+      "title": "Romantic Candle Light Dinner",
+      "detail": "Starts from ৳ 10,260.00 Romantic Candle Light Dinner View Details",
+      "price": 10260,
+      "priceNote": "from BDT 10,260",
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.sarinahotel.com/offers/restaurants-bar/",
+      "imageUrl": "https://www.sarinahotel.com/wp-content/uploads/2023/08/offers_banner.jpg",
+      "logoDomain": "sarinahotel.com",
+      "lastChecked": "2026-12-28 19:49 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Saint Martin Limited",
+      "place": "Chattogram",
+      "area": "25-33 Sheikh Mujib Road, Agrabad C/A",
+      "type": "Stay",
+      "title": "20% off room/stay",
+      "detail": "Find More 20% Discount ON RACK RATE FREE WI-FI MAX GUESTS BREAKFAST INCLUDED ৳ 10000 / $100 PER NIGHT Premier Single One King Size Bed, 32′′ LCD TV with cable connection, Mini bar, on payment, Air-condition, Safety Deposit Box, in-room Hair dryer, Slippers ...",
+      "price": null,
+      "priceNote": null,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "http://www.hotelsaintmartin.com.bd/",
+      "imageUrl": null,
+      "logoDomain": "hotelsaintmartin.com.bd",
+      "lastChecked": "2026-12-28 19:53 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Ramada by Wyndham Cox's Bazar Kolatoli Beach",
+      "place": "Cox's Bazar",
+      "area": "Marine Drive, Kolatoli",
+      "type": "Dining",
+      "title": "10% discount for in-house guests only.",
+      "detail": "​We’ve lined up three unforgettable coastal dining experiences for you and your crew: ​24th Dec – Dinner Under the Stars (Ocean Lounge Rooftop): BDT 2,499 Net (All-Inclusive) — 10% discount for in-house guests only.",
+      "price": 2499,
+      "priceNote": "BDT 2,499",
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://ramadacoxsbazarkolatoli.com/category/offers/",
+      "imageUrl": null,
+      "logoDomain": "ramadacoxsbazarkolatoli.com",
+      "lastChecked": "2026-12-28 19:53 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Noorjahan Grand",
+      "place": "Sylhet",
+      "area": "Waves 1, Dargah Gate",
+      "type": "Package",
+      "title": "💕 Couple’s Retreat Package – 2 Nights | 3 Days",
+      "detail": "Only BDT 11,999/- Escape with your loved one and enjoy a romantic gateway with our Couple’s Retreat Package in Sylhet , thoughtfully designed for comfort, relaxation, and memorable experiences at Hotel Noorjahan Grand . This exclusive package includes a luxuri",
+      "price": 11999,
+      "priceNote": "BDT 11,999",
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://noorjahangrand.com/couples-getaway-package-hotel-noorjahan-grand/",
+      "imageUrl": null,
+      "logoDomain": "noorjahangrand.com",
+      "lastChecked": "2026-12-28 19:54 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Noorjahan Grand",
+      "place": "Sylhet",
+      "area": "Waves 1, Dargah Gate",
+      "type": "Package",
+      "title": "✨ 4 Persons Family Gateway Package",
+      "detail": "2 Nights Stay | Buffet Breakfast | Tour | Swimming Pool All for just BDT 16,999/- Create unforgettable family memories with our Family Gateway Package in Sylhet , specially designed for families seeking comfort, relaxation, and joyful travel experiences at Hot",
+      "price": 16999,
+      "priceNote": "BDT 16,999",
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://noorjahangrand.com/family-gateway-package-hotel-noorjahan-grand/",
+      "imageUrl": "https://noorjahangrand.com/wp-content/uploads/2026/01/Gemini_Generated_Image_9kzewd9kzewd9kze.png",
+      "logoDomain": "noorjahangrand.com",
+      "lastChecked": "2026-12-28 19:54 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Star Pacific",
+      "place": "Sylhet",
+      "area": "982 East Dargah Gate",
+      "type": "Stay",
+      "title": "40% off room/stay",
+      "detail": "40% Off View Details Why Chooses Us Room Services We have well-trained professionals to provide 24-hour room services.",
+      "price": null,
+      "priceNote": null,
+      "discountPercent": 40,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.hotelstarpacific.com/",
+      "imageUrl": null,
+      "logoDomain": "hotelstarpacific.com",
+      "lastChecked": "2026-12-28 19:55 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Nazimgarh Resort",
+      "place": "Sylhet",
+      "area": "Khadimnagar (Sylhet City / Lalakhal)",
+      "type": "Package",
+      "title": "Winter Escape",
+      "detail": "৳ 7,200 /person Enjoy 1 Night / 2 Days with a comfortable stay, breakfast and dinner. Gather your favorite people and discover the scenic beauty of Sylhet with Nazimgarh Sylhet City. 🚐 Plus, enjoy complimentary sightseeing transportation. Twin sharing basis. L",
+      "price": 7200,
+      "priceNote": "BDT 7,200",
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": "2027-01-15",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.nazimgarh.com/nazimgarh-sylhet-city/offers/",
+      "imageUrl": null,
+      "logoDomain": "nazimgarh.com",
+      "lastChecked": "2026-12-28 19:55 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Golden Palace Feni",
+      "place": "Feni",
+      "area": "306 Shahid Shahidullah Kaiser Road",
+      "type": "Stay",
+      "title": "50% off Start From: ৳ Rooms & Suites Deluxe Single Know more...",
+      "detail": "Special Offers Grab special offer through online booking and ensure your comfort, secured & rlaxing stay with us 50% off Start From: ৳ Rooms & Suites Deluxe Single Know more...",
+      "price": null,
+      "priceNote": null,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.hotelgoldenpalacefeni.com/",
+      "imageUrl": null,
+      "logoDomain": "hotelgoldenpalacefeni.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Amin International",
+      "place": "Cox's Bazar",
+      "area": "Kolatoli",
+      "type": "Stay",
+      "title": "20% OFF the rack rate.",
+      "detail": "🎉 Regular Deal — Applied Automatically Every room tonight — 20% OFF the rack rate.",
+      "price": null,
+      "priceNote": null,
+      "discountPercent": 20,
+      "validFrom": "2026-12-27",
+      "validTo": "2026-12-29",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://hotel-amin.com/offers",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Amin International",
+      "place": "Cox's Bazar",
+      "area": "Kolatoli",
+      "type": "Stay",
+      "title": "10% off room/stay",
+      "detail": "Valid until 29 Dec 2026 Book Now & Save 20% → Limited Time Active Special Offers ⚡ Limited Offer 10% OFF extra discount Website Bookings ⏳ Expires in calculating...",
+      "price": null,
+      "priceNote": null,
+      "discountPercent": 10,
+      "validFrom": null,
+      "validTo": "2026-12-29",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://hotel-amin.com/offers",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Amin International",
+      "place": "Cox's Bazar",
+      "area": "Kolatoli",
+      "type": "Stay",
+      "title": "Winter & New Year offer — Super Deluxe Couple",
+      "detail": "From TK 2,925/night (rack TK 5,000), buffet breakfast included; save up to 41% booking online.",
+      "price": 2925,
+      "priceNote": "from BDT 2,925/night, breakfast included",
+      "discountPercent": 41,
+      "validFrom": "2026-12-10",
+      "validTo": "2027-01-03",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Amin International",
+      "place": "Cox's Bazar",
+      "area": "Kolatoli",
+      "type": "Stay",
+      "title": "Winter & New Year offer — Deluxe Couple",
+      "detail": "From TK 2,633/night (rack TK 4,500), buffet breakfast included; save up to 41% booking online.",
+      "price": 2633,
+      "priceNote": "from BDT 2,633/night, breakfast included",
+      "discountPercent": 41,
+      "validFrom": "2026-12-10",
+      "validTo": "2027-01-03",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Amin International",
+      "place": "Cox's Bazar",
+      "area": "Kolatoli",
+      "type": "Stay",
+      "title": "Winter & New Year offer — Eco Deluxe Couple",
+      "detail": "From TK 2,210/night (rack TK 3,400), buffet breakfast included; save up to 35% booking online.",
+      "price": 2210,
+      "priceNote": "from BDT 2,210/night, breakfast included",
+      "discountPercent": 35,
+      "validFrom": "2026-12-10",
+      "validTo": "2027-01-03",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Amin International",
+      "place": "Cox's Bazar",
+      "area": "Kolatoli",
+      "type": "Stay",
+      "title": "Winter & New Year offer — Deluxe Double",
+      "detail": "From TK 4,388/night (rack TK 7,500), buffet breakfast included; save up to 41% booking online.",
+      "price": 4388,
+      "priceNote": "from BDT 4,388/night, breakfast included",
+      "discountPercent": 41,
+      "validFrom": "2026-12-10",
+      "validTo": "2027-01-03",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Amin International",
+      "place": "Cox's Bazar",
+      "area": "Kolatoli",
+      "type": "Stay",
+      "title": "Winter & New Year offer — Family Suite",
+      "detail": "From TK 5,850/night (rack TK 9,000), buffet breakfast included; save up to 35% booking online.",
+      "price": 5850,
+      "priceNote": "from BDT 5,850/night, breakfast included",
+      "discountPercent": 35,
+      "validFrom": "2026-12-10",
+      "validTo": "2027-01-03",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "Hotel Amin International",
+      "place": "Cox's Bazar",
+      "area": "Kolatoli",
+      "type": "Stay",
+      "title": "Winter & New Year offer — Premium Couple",
+      "detail": "From TK 3,276/night (rack TK 5,600), buffet breakfast included; save up to 41% booking online.",
+      "price": 3276,
+      "priceNote": "from BDT 3,276/night, breakfast included",
+      "discountPercent": 41,
+      "validFrom": "2026-12-10",
+      "validTo": "2027-01-03",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://hotel-amin.com/offer/winter-new-year-offers",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "DuSai Resort & Spa",
+      "place": "Sreemangal",
+      "area": "Niteshwar, Giashnagar, Moulvibazar",
+      "type": "Package",
+      "title": "Winter Escape package",
+      "detail": "Winter Escape stay package (breakfast & dinner / full board options); Superior King/Twin from BDT 15,500 net as stated in the rate table.",
+      "price": 15500,
+      "priceNote": "from BDT 15,500 net/night",
+      "discountPercent": null,
+      "validFrom": "2026-12-01",
+      "validTo": "2027-01-31",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.dusairesorts.com/packages",
+      "imageUrl": null,
+      "logoDomain": "dusairesorts.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "DuSai Resort & Spa",
+      "place": "Sreemangal",
+      "area": "Niteshwar, Giashnagar, Moulvibazar",
+      "type": "Dining",
+      "title": "10% discount on food & beverages.(not set menu items).",
+      "detail": "10% discount on food & beverages.(not set menu items).",
+      "price": null,
+      "priceNote": null,
+      "discountPercent": 10,
+      "validFrom": "2026-12-01",
+      "validTo": "2027-01-31",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.dusairesorts.com/packages",
+      "imageUrl": null,
+      "logoDomain": "dusairesorts.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "property": "DuSai Resort & Spa",
+      "place": "Sreemangal",
+      "area": "Niteshwar, Giashnagar, Moulvibazar",
+      "type": "Stay",
+      "title": "30% discount on 3 rd night stay.",
+      "detail": "30% discount on 3 rd night stay.",
+      "price": null,
+      "priceNote": null,
+      "discountPercent": 30,
+      "validFrom": "2026-12-01",
+      "validTo": "2027-01-31",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন। ",
+      "sourceUrl": "https://www.dusairesorts.com/packages",
+      "imageUrl": null,
+      "logoDomain": "dusairesorts.com",
+      "lastChecked": "2026-12-28 19:56 (Asia/Dhaka)",
       "isReal": true
     }
   ]

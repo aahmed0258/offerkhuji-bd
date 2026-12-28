@@ -710,7 +710,8 @@ def main():
     for mod_name, fn_name, label in [
             ("collect_restaurants", "collect_restaurants", "restaurant"),
             ("collect_resorts", "collect_resorts", "resort/hotel"),
-            ("collect_transport", "collect_transport", "transport")]:
+            ("collect_transport", "collect_transport", "transport"),
+            ("collect_gadgets", "collect_gadgets", "gadget")]:
         try:
             mod = __import__(mod_name)
             payload = getattr(mod, fn_name)()
