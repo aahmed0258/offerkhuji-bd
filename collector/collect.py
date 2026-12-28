@@ -706,6 +706,17 @@ def main():
         print(f"Total card/MFS offers: {len(card_payload['offers'])}")
     except Exception as exc:  # card run must not kill the fashion run
         print(f"Card/MFS collector failed: {type(exc).__name__} {exc}")
+    # Restaurant / Resort & Hotel / Transport offers -> own JSON files.
+    for mod_name, fn_name, label in [
+            ("collect_restaurants", "collect_restaurants", "restaurant"),
+            ("collect_resorts", "collect_resorts", "resort/hotel"),
+            ("collect_transport", "collect_transport", "transport")]:
+        try:
+            mod = __import__(mod_name)
+            payload = getattr(mod, fn_name)()
+            print(f"Total {label} offers: {len(payload['offers'])}")
+        except Exception as exc:  # segment run must not kill others
+            print(f"{label} collector failed: {type(exc).__name__} {exc}")
 
 
 if __name__ == "__main__":

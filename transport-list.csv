@@ -1,0 +1,38 @@
+provider,type,website_url,facebook_url,source_method,priority,notes
+Biman Bangladesh Airlines,Flight,https://www.biman-airlines.com/,,website-collector,1,Official travel-updates notices carry promo offers (e.g. BGFLY365); link-out to biman-airlines.com
+US-Bangla Airlines,Flight,https://www.usbair.com/,https://www.facebook.com/usbair,website-collector,1,Offers often on Facebook/app; collect only official website pages
+Novoair,Flight,https://www.flynovoair.com/,https://www.facebook.com/flynovoair,website-collector,1,Official offers page flynovoair.com/offers/web_offer; boarding-pass partner offers excluded (not transport)
+Air Astra,Flight,https://airastra.com/,https://www.facebook.com/airastra,website-collector,1,Official offers-and-deals page (AIRASTRA10)
+Shohoz,Bus,https://www.shohoz.com/,,website-collector,1,Bus aggregator; date-specific search fares not collected (no invented dates); collect only stated deals
+Green Line Paribahan,Bus,https://greenlinebd.com/,https://www.facebook.com/greenlinebsl,website-collector,1,Official booking site; offers mostly Facebook/counter
+Hanif Enterprise,Bus,https://hanifenterprisebd.com/,,website-collector,2,Official site verified via search; offers mostly counter/Facebook
+Ena Transport,Bus,https://enatransport.net/,,website-collector,2,Official site verified via search; offers mostly counter/Facebook
+bdtickets,Bus,https://www.bdtickets.com/,,website-collector,2,Bus/ship ticket aggregator
+Shyamoli Paribahan,Bus,,,facebook-or-counter-only,3,No verified official offers website found 2026-12-28; permission/merchant-submit candidate
+Shohagh Paribahan,Bus,,,facebook-or-counter-only,3,No verified official offers website found 2026-12-28; candidate
+Saintmartin Travels,Bus,,,facebook-or-counter-only,3,Sleeper operator; no verified official offers website found; candidate
+Nabil Paribahan,Bus,,,facebook-or-counter-only,3,Candidate; verify official site before collecting
+S.R Travels,Bus,,,facebook-or-counter-only,3,Candidate; verify official site before collecting
+Jatri,Bus,https://www.jatri.co,,candidate,3,Bus ticketing aggregator seen in search; verify offers page before collecting
+BRTC,Bus,https://brtc.gov.bd,,candidate,3,Government bus operator; check official notices for offers
+Bangladesh Railway,Train,https://railway.gov.bd/,,website-collector,1,Official site; e-ticketing at eticket.railway.gov.bd is login-based - never scrape behind login; collect public notices only
+Karnafuly Cruise Line,Ship,https://karnafulycruiseline.com/,https://www.facebook.com/KarnafulyCruiselineBangladesh,website-collector,1,Cox's Bazar-Saint Martin ships MV Karnafuly Express + MV Baro Awlia; official fare pages
+MV Karnafuly Express,Ship,http://karnafulyexpress.com.bd/,,website-collector,1,Official ticket price page (round-trip fares)
+MV Baro Awlia,Ship,https://baroawlia.com.bd/,,website-collector,1,Official ticket site verified via search
+MV Bay One,Ship,https://bayone.com.bd/,,website-collector,2,Official details page with cabin fares; current-season approval to re-verify each season
+Atlantic Cruise,Ship,,https://www.facebook.com/Atlantic9898,facebook-only,2,No verified official operator website (only agents bdcruise/saintmartincruisebd); do not scrape Facebook; permission candidate
+Keari (Keari Sindbad),Ship,https://kearitourismbd.com,,candidate,2,Website seen in search; verify official status/fares before collecting
+MV Teknaf,Ship,https://mvteknaf.com,,candidate,2,Ship website seen in search 2026-12-28; verify before collecting
+MV Maloncho,Ship,https://mvmalancho.bd,,candidate,2,Ship website seen in search 2026-12-28; verify before collecting
+BIWTC,Ship,https://biwtc.gov.bd/,,website-collector,2,Government ferry/launch operator; public notices/fares only
+BIWTA,Ship,https://biwta.gov.bd,,candidate,3,Regulator; fare notices candidate
+Saint Martin travel pass,Ship,https://travelpass.gov.bd,,candidate,3,Bangladesh Tourism Board QR travel-pass portal seen in search; verify before linking
+Pathao,Ride,https://pathao.com/,https://www.facebook.com/pathaobd,website-collector,1,Official blog carries campaigns (Pathao Fest); most promos app/Facebook-only
+Uber Bangladesh,Ride,https://www.uber.com/bd/en/,https://www.facebook.com/UberBangladesh,website-collector,1,Official Uber One BD page; ride promos mostly app/Facebook-only
+inDrive,Ride,,,app-only,3,App-only promos; candidate for merchant-submit
+Garibook,Ride,,,app-only,3,Intercity ride candidate; verify official site
+ShareTrip,OTA,https://sharetrip.net/,https://www.facebook.com/sharetripofficial,website-collector,1,Official promotions pages; ticket offers only (shop/hotel-only excluded)
+GoZayaan,OTA,https://gozayaan.com/,https://www.facebook.com/GoZayaanBD,website-collector,1,Official campaign pages; ticket offers only
+Flight Expert,OTA,,,closed,3,Shut down Aug 2025 per search results 2026-12-28; do not collect or link
+Trip.com,OTA,https://www.trip.com/,,website-collector,2,Global OTA; BD promos may be JS-rendered/blocked - report honestly
+Amy,OTA,,,candidate,3,BD OTA seen in search; verify official offers page before collecting

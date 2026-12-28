@@ -1,0 +1,553 @@
+{
+  "generatedAt": "2026-12-28T18:40:51.112509+06:00",
+  "note": "Real restaurant FOOD offers fetched from official restaurant/hotel websites; hotel room offers excluded. price/validFrom/validTo=null means the page did not state them. Facebook-only places are listed in ../restaurant-list.csv as manual/permission candidates.",
+  "siteReport": {
+    "Burger King Bangladesh": {
+      "city": "Dhaka",
+      "base": "https://www.burgerkingbangladesh.com/",
+      "robots": "rules read",
+      "pages_fetched": 2,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "Domino's Pizza Bangladesh": {
+      "city": "Dhaka",
+      "base": "https://m.dominos.com.bd/",
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://m.dominos.com.bd/: little/no text in fetched HTML (JS-rendered?)"
+      ],
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages (some pages failed: https://m.dominos.com.bd/: little/no text in fetched HTML (JS-rendered?))"
+    },
+    "Sultan's Dine": {
+      "city": "Dhaka",
+      "base": "https://sultansdinebd.com/",
+      "robots": "rules read",
+      "pages_fetched": 1,
+      "offers_extracted": 2,
+      "status": "worked: 2 offers"
+    },
+    "Kacchi Bhai": {
+      "city": "Dhaka",
+      "base": "https://www.kacchibhai.com/",
+      "robots": "no rules found",
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "Madchef": {
+      "city": "Dhaka",
+      "base": "https://madchef.com.bd/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://madchef.com.bd/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "pages_fetched": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://madchef.com.bd/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Takeout": {
+      "city": "Dhaka",
+      "base": "http://bdtakeout.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "Chillox": {
+      "city": "Dhaka",
+      "base": "http://chillox.com/",
+      "robots": "rules read",
+      "fetch_errors": [
+        "http://chillox.com/: little/no text in fetched HTML (JS-rendered?)"
+      ],
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages (some pages failed: http://chillox.com/: little/no text in fetched HTML (JS-rendered?))"
+    },
+    "PizzaBurg": {
+      "city": "Dhaka",
+      "base": "https://www.pizzaburg.com/",
+      "robots": "rules read",
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "BFC (Best Fried Chicken)": {
+      "city": "Dhaka",
+      "base": "https://bfcbd.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "Amari Dhaka (Amaya Food Gallery)": {
+      "city": "Dhaka",
+      "base": "https://www.amari.com/dhaka",
+      "robots": "rules read",
+      "pages_fetched": 1,
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Dhaka Regency Hotel & Resort": {
+      "city": "Dhaka",
+      "base": "https://www.dhakaregency.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": 4,
+      "offers_extracted": 2,
+      "status": "worked: 2 offers"
+    },
+    "Six Seasons Hotel (Sky Pool / Bunka)": {
+      "city": "Dhaka",
+      "base": "https://sixseasonshotel.com/",
+      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "fetch_errors": [
+        "https://sixseasonshotel.com/: RemoteDisconnected Remote end closed connection without response"
+      ],
+      "pages_fetched": 0,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://sixseasonshotel.com/: RemoteDisconnected Remote end closed connection without response"
+    },
+    "Lakeshore Hotel Gulshan": {
+      "city": "Dhaka",
+      "base": "https://lakeshorehotel.com.bd/",
+      "robots": "no rules found",
+      "fetch_errors": [
+        "https://lakeshorehotel.com.bd/: site suspended page"
+      ],
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages (some pages failed: https://lakeshorehotel.com.bd/: site suspended page)"
+    },
+    "The Peninsula Chittagong (Laguna Restaurant)": {
+      "city": "Chattogram",
+      "base": "https://www.peninsulactg.com/",
+      "robots": "rules read",
+      "pages_fetched": 7,
+      "offers_extracted": 3,
+      "status": "worked: 3 offers"
+    },
+    "Grand Sylhet Hotel & Resort (Signature Restaurant)": {
+      "city": "Sylhet",
+      "base": "https://grandsylhet.com/",
+      "robots": "rules read",
+      "pages_fetched": 2,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "Grand Sultan Tea Resort & Golf": {
+      "city": "Sreemangal",
+      "base": "https://grandsultanresort.com/",
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://grandsultanresort.com/restaurants-and-cafes/fowara-dine/: HTTPError HTTP Error 403: Forbidden"
+      ],
+      "pages_fetched": 8,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages (some pages failed: https://grandsultanresort.com/restaurants-and-cafes/fowara-dine/: HTTPError HTTP Error 403: Forbidden)"
+    },
+    "Grand River View Hotel (Karnaphuli Restaurant)": {
+      "city": "Rajshahi",
+      "base": "https://www.grandriverviewbd.com/",
+      "robots": "no rules found",
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "Seagull Hotel Cox's Bazar": {
+      "city": "Cox's Bazar",
+      "base": "https://seagullhotelbd.com/",
+      "robots": "rules read",
+      "pages_fetched": 9,
+      "offers_extracted": 3,
+      "status": "worked: 3 offers"
+    },
+    "Sayeman Beach Resort (Casablanca Restaurant)": {
+      "city": "Cox's Bazar",
+      "base": "https://sayemanresort.com/",
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://sayemanresort.com/seafood_restaurants-bar/casablanca-restaurant/: HTTPError HTTP Error 404: Not Found",
+        "https://sayemanresort.com/seafood_restaurants-bar/surf-side-cafe/: HTTPError HTTP Error 404: Not Found",
+        "https://sayemanresort.com/seafood_restaurants-bar/sunset-bar-grill-restaurant/: HTTPError HTTP Error 404: Not Found"
+      ],
+      "pages_fetched": 4,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages (some pages failed: https://sayemanresort.com/seafood_restaurants-bar/casablanca-restaurant/: HTTPError HTTP Error 404: Not Found)"
+    },
+    "Long Beach Hotel Cox's Bazar": {
+      "city": "Cox's Bazar",
+      "base": "https://longbeachhotelbd.com/",
+      "robots": "rules read",
+      "pages_fetched": 2,
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Sandy Land Hotel & Resort": {
+      "city": "Cox's Bazar",
+      "base": "https://www.sandylandbd.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "Hotel Amin International": {
+      "city": "Cox's Bazar",
+      "base": "https://hotel-amin.com/",
+      "robots": "rules read",
+      "fetch_errors": [
+        "https://hotel-amin.com/offer/successSummary?.payment_url: HTTPError HTTP Error 404: Not Found",
+        "https://hotel-amin.com/offer/successSummary?.pdf_url: HTTPError HTTP Error 404: Not Found"
+      ],
+      "pages_fetched": 3,
+      "offers_extracted": 4,
+      "status": "worked: 4 offers"
+    },
+    "Ocean Paradise Hotel & Resort (Curry Leaf)": {
+      "city": "Cox's Bazar",
+      "base": "https://www.oceanparadisehotel.com/",
+      "robots": "rules read",
+      "robots_disallowed": [
+        "https://www.oceanparadisehotel.com/"
+      ],
+      "pages_fetched": 0,
+      "offers_extracted": 0,
+      "status": "robots.txt disallows offer paths (respected)"
+    },
+    "D'More Hotels (Hotel The Cox Today)": {
+      "city": "Cox's Bazar",
+      "base": "https://hoteldmore.com/",
+      "robots": "rules read",
+      "pages_fetched": 1,
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
+    },
+    "Sikder Resort & Villas": {
+      "city": "Kuakata",
+      "base": "https://www.sikderresort.com/",
+      "robots": "rules read",
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "Hotel Grand Park Barishal (Bell's Diner)": {
+      "city": "Barishal",
+      "base": "https://hotelgrandparkbarisal.com/",
+      "robots": "rules read",
+      "pages_fetched": 2,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "City Inn Ltd Khulna": {
+      "city": "Khulna",
+      "base": "https://cityinnltd.com/",
+      "robots": "robots.txt unreadable (HTTPError)",
+      "pages_fetched": 1,
+      "offers_extracted": 0,
+      "status": "no current food offers stated in fetched official pages"
+    },
+    "KFC Bangladesh": {
+      "city": "Dhaka",
+      "offers_extracted": 0,
+      "status": "skipped: kfcbd.com robots.txt disallows crawling (probed 2026-12-28, respected)"
+    },
+    "Pizza Hut Bangladesh": {
+      "city": "Dhaka",
+      "offers_extracted": 0,
+      "status": "skipped: pizzahutbd.com robots.txt disallows crawling (probed 2026-12-28, respected)"
+    }
+  },
+  "offers": [
+    {
+      "restaurant": "Sultan's Dine",
+      "city": "Dhaka",
+      "area": "Multiple branches (also Chattogram, Sylhet, Rajshahi, Khulna, Narayanganj)",
+      "type": "Platter",
+      "title": "Kacchi Platter",
+      "detail": "roduct page ৳ 535 – ৳ 3,649 Price range: ৳ 535 through ৳ 3,649 Rated 5.00 out of 5 Kacchi Platter Kacchi , Wedding Bonanza Comes with Kacchi, Chicken Roast, Jali Kabab, Beef Rezala, Borhani, Chutney, Salad, Jorda/ Firni Select options This product has multiple variants. The options may be chosen",
+      "price": 535,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://sultansdinebd.com/menu/",
+      "imageUrl": null,
+      "logoDomain": "sultansdinebd.com",
+      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Sultan's Dine",
+      "city": "Dhaka",
+      "area": "Multiple branches (also Chattogram, Sylhet, Rajshahi, Khulna, Narayanganj)",
+      "type": "Platter",
+      "title": "Plain Polao Platter",
+      "detail": "chosen on the product page ৳ 999 – ৳ 4,449 Price range: ৳ 999 through ৳ 4,449 Plain Polao Platter Polao , Wedding Bonanza Comes with Plain Polaw, Chicken Roast, Jali Kabab, Beef Rezala, Borhani, Chutney, Salad, Jorda/ Firni Select options This product has multiple variants. The options may be cho",
+      "price": 999,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://sultansdinebd.com/menu/",
+      "imageUrl": null,
+      "logoDomain": "sultansdinebd.com",
+      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Amari Dhaka (Amaya Food Gallery)",
+      "city": "Dhaka",
+      "area": "Gulshan-2",
+      "type": "Discount",
+      "title": "30% Off — Dining",
+      "detail": "tional value with every stay. Join Now Sign-in More Benefits. More Value. More You. Up to 30% Off Dining & Spa Up to 1,000 Birthday Bonus Points Complimentary Room Upgrades Early Check-In & Late Check-Out (Subject to availability) It's free to join, easy to earn, and rewarding every time. Join to",
+      "price": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.amari.com/dhaka/special-offers",
+      "imageUrl": "https://media.onyx-hospitality.com/-/media/project/amari/common/property/dhaka/share/special-offers.jpg?w=1200&rev=c4a162af2e5e4c119af6a300f950a20d&hash=B8090BEEFB5CCDE849E8EA283EF0C8E5",
+      "logoDomain": "amari.com",
+      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Dhaka Regency Hotel & Resort",
+      "city": "Dhaka",
+      "area": "Airport Road, Nikunja",
+      "type": "BOGO",
+      "title": "Weekend Buffet — Dine2Pay1",
+      "detail": "ncy WeekendDelicacy View Details 2 day 11 hours 21 mins 57 sec left. weekend buffet offer #DhakaRegency #FusionBuffet #GrandioseRestaurant #Dine2Pay1 #FoodLovers #DhakaDining #BuffetNight #TasteTheWorld View Details Sign Up For Newsletters Get E-mail updates about our latest services and special offers Subscribe Room &",
+      "price": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.dhakaregency.com/offer",
+      "imageUrl": null,
+      "logoDomain": "dhakaregency.com",
+      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Dhaka Regency Hotel & Resort",
+      "city": "Dhaka",
+      "area": "Airport Road, Nikunja",
+      "type": "Buffet",
+      "title": "Weekend Buffet Offer",
+      "detail": "weekend buffet offer. ub Gallery Offer Blog Book Now Go Back weekend buffet offer Valid until December 31, 2026 Dhaka Regency Hotel & Resort Book Now Terms & Conditions Others Offers Sign Up For Newslet",
+      "price": null,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.dhakaregency.com/offer/weekend-buffet-offer",
+      "imageUrl": null,
+      "logoDomain": "dhakaregency.com",
+      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "The Peninsula Chittagong (Laguna Restaurant)",
+      "city": "Chattogram",
+      "area": "GEC Circle, CDA Avenue",
+      "type": "Discount",
+      "title": "20% Off — F&B",
+      "detail": "la Chittagong. Gold Membership (Paid) Annual Fee: BDT 20,000 Benefits: 60% Room Discount, 20% F&B discount, 5% discount on Liqour, 1 Complimentary night stay, additional perks on spa, laundry, and gym, and event space privileges. Exclusive invitations to member-only events and early access to",
+      "price": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "Membership/loyalty offer — শর্ত official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.peninsulactg.com/offer-details-2-copy",
+      "imageUrl": null,
+      "logoDomain": "peninsulactg.com",
+      "lastChecked": "2026-12-28 18:38 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "The Peninsula Chittagong (Laguna Restaurant)",
+      "city": "Chattogram",
+      "area": "GEC Circle, CDA Avenue",
+      "type": "Discount",
+      "title": "10% Off — Food",
+      "detail": "p (Complementary) Annual Fee: Complimentary access for distinguished corporates Benefits: 10% discount on food & beverage at specific outlets, 10% discount on spa services, 20% on laundry, and gym discounts. No hall charges for gatherings of 100+ guests for special family events Join now and step into",
+      "price": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.peninsulactg.com/offer-details-2-copy",
+      "imageUrl": null,
+      "logoDomain": "peninsulactg.com",
+      "lastChecked": "2026-12-28 18:38 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "The Peninsula Chittagong (Laguna Restaurant)",
+      "city": "Chattogram",
+      "area": "GEC Circle, CDA Avenue",
+      "type": "BOGO",
+      "title": "Friday Feast Lunch Buffet — B1G3",
+      "detail": "guna Restaurant for our FRIDAY FEAST LUNCH BUFFET starting from BDT 2200 (all-inclusive)– where every bite is a celebration. Special Offer: B1G3 & B1G1 on selected bank cards Reserve your table now: 017 5555 4579 Contact us Quick Menu Home About Us Rooms and Suites Restaurants and bar Contact Address Bulbul Center, 486",
+      "price": 2200,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "Selected bank cards only — শর্ত official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.peninsulactg.com/offer-details-three",
+      "imageUrl": null,
+      "logoDomain": "peninsulactg.com",
+      "lastChecked": "2026-12-28 18:38 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Seagull Hotel Cox's Bazar",
+      "city": "Cox's Bazar",
+      "area": "Hotel Motel Zone, Sea Beach",
+      "type": "Platter",
+      "title": "Murog Special",
+      "detail": "Murog Special | BDT 495/- (All inclusive) Tandori Murog 1⁄4 Mixed Salad Raita Butter Nan 1 pc Bottled Water Sea Fish Barbecue | BDT 565/- (All inclusive) Sea Fis",
+      "price": 495,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://seagullhotelbd.com/bbq-blast/",
+      "imageUrl": null,
+      "logoDomain": "seagullhotelbd.com",
+      "lastChecked": "2026-12-28 18:39 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Seagull Hotel Cox's Bazar",
+      "city": "Cox's Bazar",
+      "area": "Hotel Motel Zone, Sea Beach",
+      "type": "Platter",
+      "title": "Sea Fish Barbecue",
+      "detail": "Sea Fish Barbecue | BDT 565/- (All inclusive) Sea Fish Tikka 04 pcs Mixed Salad Raita Butter Nan 1 pc Bottled Water Red Meat Kebab | BDT 595/- (All Inclusive) Beef S",
+      "price": 565,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://seagullhotelbd.com/bbq-blast/",
+      "imageUrl": null,
+      "logoDomain": "seagullhotelbd.com",
+      "lastChecked": "2026-12-28 18:39 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Seagull Hotel Cox's Bazar",
+      "city": "Cox's Bazar",
+      "area": "Hotel Motel Zone, Sea Beach",
+      "type": "Platter",
+      "title": "Red Meat Kebab",
+      "detail": "Red Meat Kebab | BDT 595/- (All Inclusive) Beef Sheek Kebab Mixed Salad Raita Butter Nan 1 pc Bottled Water For booking, please contact below: 9am – 6pm 017666665",
+      "price": 595,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://seagullhotelbd.com/bbq-blast/",
+      "imageUrl": null,
+      "logoDomain": "seagullhotelbd.com",
+      "lastChecked": "2026-12-28 18:39 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Long Beach Hotel Cox's Bazar",
+      "city": "Cox's Bazar",
+      "area": "Kolatoli, Hotel-Motel Zone",
+      "type": "Buffet",
+      "title": "Tea Daily Buffet",
+      "detail": "ed Coffee And Hot Tea Bangladeshi BDT 450 Choice of Egg, Parata, Shabji, Juice, Freshly Brewed Coffee And Hot Tea Daily Buffet BDT 700 SOUP Seafood Gumbo Soup BDT 300 Seafood Chowder Soup BDT 320 Eight Treasure Soup BDT 180 Clear Mixed Vegetable Soup BDT 150 Cream of Chicken Soup BDT 220 Cream of Mushroom Soup BDT 200 ",
+      "price": 700,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://longbeachhotelbd.com/eat-drink/cozy-restaurant/",
+      "imageUrl": "https://longbeachhotelbd.com/wp-content/uploads/2024/01/Restaurant002-780x520.jpg",
+      "logoDomain": "longbeachhotelbd.com",
+      "lastChecked": "2026-12-28 18:39 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Hotel Amin International",
+      "city": "Cox's Bazar",
+      "area": "Kolatoli Dolphin Circle",
+      "type": "Buffet",
+      "title": "Breakfast Breakfast Buffet",
+      "detail": "fast Lunch & Dinner Meat Items Bhaji & Vorta Fish Items Afternoon Snack Chinese Food Drinks & Water Breakfast Breakfast Buffet (Outside Guest) সকালের বুফে (বাইরের অতিথি) Per person Regular ৳250 Special ৳300 Plain Parata প্লেইন পরটা ৳20 Mughdaal Bhuna মুগডাল ভুনা ৳50 Chanardaal Bhuna চনারডাল ভুনা ৳50 Mixed Vaji মিক্সড ভ",
+      "price": 250,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://hotel-amin.com/restaurant",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Hotel Amin International",
+      "city": "Cox's Bazar",
+      "area": "Kolatoli Dolphin Circle",
+      "type": "Platter",
+      "title": "Ready meals Set Menu",
+      "detail": "m Intercom 555 Dial from your room phone 📞 Restaurant Direct Line 01886966602 Ready meals Set Menus Set Menu-1 Serves 1 Plain Rice, Loitta Fry, Vorta (2 Type), Broiler Chicken Bhuna, Plain Dal, Green Salad, Mineral Water ৳399 Set Menu-2 Serves 1 Plain Rice, Coral Bhuna, Vorta (2 Type), Mixed Veget",
+      "price": 399,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://hotel-amin.com/restaurant",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Hotel Amin International",
+      "city": "Cox's Bazar",
+      "area": "Kolatoli Dolphin Circle",
+      "type": "Platter",
+      "title": "Set Menu",
+      "detail": "ta Fry, Vorta (2 Type), Broiler Chicken Bhuna, Plain Dal, Green Salad, Mineral Water ৳399 Set Menu-2 Serves 1 Plain Rice, Coral Bhuna, Vorta (2 Type), Mixed Vegetable, Plain Dal, Green Salad, Mineral Water ৳495 Set Menu-3 Serves 1 Plain Rice, Beef Bhuna, Vorta (2 Type), Mixed Vegetable, Plain Dal,",
+      "price": 495,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://hotel-amin.com/restaurant",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "Hotel Amin International",
+      "city": "Cox's Bazar",
+      "area": "Kolatoli Dolphin Circle",
+      "type": "Platter",
+      "title": "Set Menu",
+      "detail": ", Beef Bhuna, Vorta (2 Type), Mixed Vegetable, Plain Dal, Green Salad, Mineral Water ৳495 Set Menu-4 Serves 1 Plain Rice, Rupchanda Bhuna, Loitta Fry, Sutki Vorta, Mixed Vegetable, Plain Dal, Green Salad, Mineral Water ৳799 Couple Menu Serves 2 Plain Rice, Beef Bhuna, Loitta Fry (4pcs), Sutki Vort",
+      "price": 799,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://hotel-amin.com/restaurant",
+      "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
+      "logoDomain": "hotel-amin.com",
+      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "restaurant": "D'More Hotels (Hotel The Cox Today)",
+      "city": "Cox's Bazar",
+      "area": "Participating D'More restaurants",
+      "type": "Discount",
+      "title": "20% Off — Dining",
+      "detail": "mming pool vouchers and 12 complimentary gym and fitness vouchers during your membership. 20% Off Exclusive Dining Savings Discover exceptional culinary experiences with a 20% discount on à la carte food and eligible takeaway orders at participating D'More restaurants. 50% Off Spa & Wellness Rewa",
+      "price": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "Membership/loyalty offer — শর্ত official page-এ যাচাই করুন।",
+      "sourceUrl": "https://hoteldmore.com/",
+      "imageUrl": "https://hoteldmore.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdmore-hero-1-tropical-sunset-resort.fff4c355.png&w=1200&q=75",
+      "logoDomain": "hoteldmore.com",
+      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "isReal": true
+    }
+  ]
+}
