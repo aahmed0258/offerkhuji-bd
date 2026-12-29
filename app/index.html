@@ -964,8 +964,10 @@
   .topnav a:hover{background:#f2f4f7;border-color:transparent;color:#1f2937;transform:none}
   .topnav a.active{background:#0077b6;color:#fff;border-color:#0077b6;box-shadow:none}
   .sample-banner{background:#fff;border-bottom:1px solid var(--line);color:#475467;
-    font-weight:500;font-size:.9rem;padding:9px 18px;backdrop-filter:none;
-    text-align:center;white-space:normal;overflow:visible;overflow-wrap:anywhere;
+    font-weight:500;font-size:.9rem;padding:9px 28px;backdrop-filter:none;
+    text-align:center;white-space:normal;overflow:visible;overflow-wrap:break-word;
+    word-break:normal;letter-spacing:0;text-indent:0;margin:0 auto;width:100%;
+    max-width:100%;box-sizing:border-box;
     line-height:1.5;animation:none;transform:none}
   /* Segment nav: wrap cleanly on laptop so no segment hides off-screen;
      single scrollable row only on small phones. */
@@ -6094,7 +6096,7 @@ function updateBannerTotal(){
   var banner = document.getElementById("sampleBanner");
   if (banner) banner.textContent = bnNum(totalOfferCount()) + "টা আসল discount offer + " +
     bnNum((typeof DOCTORS_DATA!=="undefined"&&DOCTORS_DATA.doctors)?DOCTORS_DATA.doctors.length:0) +
-    " জন doctor-এর তথ্য — প্রতি ৬ ঘণ্টায় update হয়। পছন্দের offer-এ click করলেই সরাসরি shop-এর page-এ যাবেন।";
+    " জন doctor-এর তথ্য — প্রতি ৬ ঘণ্টায় update হয়।";
 }
 function renderHomePreview(){
   var grid = document.getElementById("homeBrandGrid");
@@ -7164,10 +7166,15 @@ function renderDoctors(){
     (doctorState.specialty ? " · " + doctorState.specialty : "");
   document.getElementById("doctorEmpty").style.display = list.length ? "none" : "block";
   grid.innerHTML = list.map(doctorCardHtml).join("");
+  var chamberHospitals={};
+  list.forEach(function(d){ (d.chambers||[]).forEach(function(c){
+    if (!doctorState.city || c.city===doctorState.city) chamberHospitals[c.hospital]=true;
+  }); });
   var hospitals=(DOCTORS_DATA.hospitals||[]).filter(function(h){
-    if (doctorState.city && h.city!==doctorState.city) return false;
+    if (doctorState.city && h.city!==doctorState.city && !chamberHospitals[h.name]) return false;
+    if (doctorState.specialty && !chamberHospitals[h.name]) return false;
     if (q && (h.name+" "+h.city+" "+(h.area||"")).toLowerCase().indexOf(q)===-1 &&
-        !list.some(function(d){ return (d.chambers||[]).some(function(c){ return c.hospital===h.name; }); }))
+        !chamberHospitals[h.name])
       return false;
     return true;
   });
