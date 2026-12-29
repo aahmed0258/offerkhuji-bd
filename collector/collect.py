@@ -914,6 +914,16 @@ def main():
             print(f"Total {label} offers: {len(payload['offers'])}")
         except Exception as exc:  # segment run must not kill others
             print(f"{label} collector failed: {type(exc).__name__} {exc}")
+    # Doctor/hospital directory -> doctors.json (directory, not offers;
+    # merges regional doctor_*.json, refreshes lastChecked from the
+    # official source pages, robots-respecting).
+    try:
+        from collect_doctors import collect_doctors
+        doctor_payload = collect_doctors()
+        print(f"Total doctors: {doctor_payload['totals']['doctors']} "
+              f"doctors, {doctor_payload['totals']['hospitals']} hospitals")
+    except Exception as exc:  # doctor run must not kill others
+        print(f"Doctor collector failed: {type(exc).__name__} {exc}")
 
 
 if __name__ == "__main__":

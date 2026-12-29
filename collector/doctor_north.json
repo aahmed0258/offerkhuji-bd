@@ -1,0 +1,980 @@
+{
+  "hospitals": [
+    {
+      "name": "Rajshahi Medical College Hospital",
+      "city": "Rajshahi",
+      "area": "Laxmipur",
+      "type": "Government medical college hospital",
+      "website": "https://rmch.gov.bd/",
+      "phone": "02588857150",
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Barind Medical College & Hospital",
+      "city": "Rajshahi",
+      "area": "Choto Bongram, Chandrima",
+      "type": "Private medical college hospital",
+      "website": "https://www.bmc.edu.bd/",
+      "phone": "",
+      "source": "https://www.bmc.edu.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Islami Bank Medical College Hospital, Rajshahi",
+      "city": "Rajshahi",
+      "area": "Nowdapara, Sopura",
+      "type": "Private medical college hospital",
+      "website": "https://ibmchr.com/",
+      "phone": "09601561000",
+      "source": "https://ibmchr.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Shaheed Ziaur Rahman Medical College & Hospital",
+      "city": "Bogura",
+      "area": "Silimpur",
+      "type": "Government medical college hospital",
+      "website": "https://szmc.gov.bd/",
+      "phone": "+88051-69965",
+      "source": "https://daktarlist.com/hospital/szmc-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "TMSS Medical College & Rafatullah Community Hospital",
+      "city": "Bogura",
+      "area": "Rangpur Road, Thengamara",
+      "type": "Private medical college hospital",
+      "website": "https://tmcrch.com/",
+      "phone": "+8809611901562",
+      "source": "https://tmcrch.com/home/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Popular Diagnostic Centre Ltd. (Bogura Branch)",
+      "city": "Bogura",
+      "area": "Thanthania, Sherpur Road",
+      "type": "Private diagnostic and consultation centre",
+      "website": "https://www.populardiagnostic.com/",
+      "phone": "09666-787812",
+      "source": "https://bangladeshdoctor.com/popular-diagnostic-centre-ltd-bogura-branch/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Rangpur Medical College Hospital",
+      "city": "Rangpur",
+      "area": "Dhap",
+      "type": "Government medical college hospital",
+      "website": "https://www.rpmc.edu.bd/hospital",
+      "phone": "+8802588878355",
+      "source": "https://www.rpmc.edu.bd/hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Rangpur Community Medical College Hospital",
+      "city": "Rangpur",
+      "area": "Medical East Gate",
+      "type": "Private medical college hospital",
+      "website": "https://rcmch.com.bd/contact-us.php",
+      "phone": "02589966365",
+      "source": "https://rcmch.com.bd/contact-us.php",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prime Medical College Hospital",
+      "city": "Rangpur",
+      "area": "Pirjabad, Badargonj Road",
+      "type": "Private medical college hospital",
+      "website": "https://pmcbd.org/web/",
+      "phone": "",
+      "source": "https://pmcbd.org/web/",
+      "lastChecked": "2026-12-29"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Abdullah Al Mamun Hussain",
+      "specialty": "Psychiatry",
+      "qualifications": "MBBS, M.Phil, Ph.D, FCPS (Psychiatry)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Most. Afroza Nazneen",
+      "specialty": "Plastic and Reconstructive Surgery",
+      "qualifications": "FCPS (Plastic and Reconstructive Surgery)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Azizul Hoque",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, MD (Internal Medicine)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Intakhab Alam",
+      "specialty": "Anesthesia",
+      "qualifications": "MBBS, DA, MCPS, FCPS (Anaes.)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Kafil Uddin",
+      "specialty": "Neuromedicine",
+      "qualifications": "MBBS, FCPS (Med), MD (Neurology)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Moazzem Hossain",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS, DDV",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Moksedur Rahman",
+      "specialty": "Dermatology and Venereology",
+      "qualifications": "MBBS, DDV, MD (Dermatology and Venereology)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Abdul Momen",
+      "specialty": "Surgery",
+      "qualifications": "MBBS, FCPS (Surgery)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A. K. M. Monoarul Islam",
+      "specialty": "Clinical Nephrology",
+      "qualifications": "MBBS, DCM, MD (Clinical Nephrology)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Rais Uddin Mondol",
+      "specialty": "Cardiology",
+      "qualifications": "FCPS (Medicine), MD (Cardiology)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shahela Jesmin",
+      "specialty": "Obstetrics & Gynecology",
+      "qualifications": "MBBS, FCPS (Gynae), DGU, HCPS (Gynae)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Suzon Al Hasan",
+      "specialty": "Physical Medicine",
+      "qualifications": "MBBS, FCPS (Physical Medicine)",
+      "chambers": [
+        {
+          "hospital": "Rajshahi Medical College Hospital",
+          "city": "Rajshahi",
+          "area": "Laxmipur",
+          "days": "",
+          "time": "",
+          "phone": "02588857150"
+        }
+      ],
+      "source": "https://rmc.edu.bd/our-faculties/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Belal Uddin",
+      "specialty": "Paediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Barind Medical College & Hospital",
+          "city": "Rajshahi",
+          "area": "Choto Bongram, Chandrima",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.bmc.edu.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Samir Chandra Majumder",
+      "specialty": "Chest Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Barind Medical College & Hospital",
+          "city": "Rajshahi",
+          "area": "Choto Bongram, Chandrima",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.bmc.edu.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Habibullah Sarkar",
+      "specialty": "Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Barind Medical College & Hospital",
+          "city": "Rajshahi",
+          "area": "Choto Bongram, Chandrima",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.bmc.edu.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Pervez Amin",
+      "specialty": "Neuro Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Barind Medical College & Hospital",
+          "city": "Rajshahi",
+          "area": "Choto Bongram, Chandrima",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.bmc.edu.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Zahidus Sayeed",
+      "specialty": "Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Barind Medical College & Hospital",
+          "city": "Rajshahi",
+          "area": "Choto Bongram, Chandrima",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.bmc.edu.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Khalilur Rahman",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Barind Medical College & Hospital",
+          "city": "Rajshahi",
+          "area": "Choto Bongram, Chandrima",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.bmc.edu.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Mst. Abeda Khatun",
+      "specialty": "Obstetrics & Gynecology",
+      "qualifications": "MBBS, DGO, FCPS(Gyn)",
+      "chambers": [
+        {
+          "hospital": "Islami Bank Medical College Hospital, Rajshahi",
+          "city": "Rajshahi",
+          "area": "Nowdapara, Sopura",
+          "days": "",
+          "time": "",
+          "phone": "09601561000"
+        }
+      ],
+      "source": "https://ibmchr.com/doctor-profile/131",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asst. Prof. Dr. Khadiza tul Kobra (Moni)",
+      "specialty": "Obstetrics & Gynecology",
+      "qualifications": "MBBS, MCPS, MS (Gynae)",
+      "chambers": [
+        {
+          "hospital": "Islami Bank Medical College Hospital, Rajshahi",
+          "city": "Rajshahi",
+          "area": "Nowdapara, Sopura",
+          "days": "",
+          "time": "",
+          "phone": "09601561000"
+        }
+      ],
+      "source": "https://ibmchr.com/doctor-profile/134",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Zakir Hossain",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "TMSS Medical College & Rafatullah Community Hospital",
+          "city": "Bogura",
+          "area": "Rangpur Road, Thengamara",
+          "days": "",
+          "time": "",
+          "phone": "+8809611901562"
+        }
+      ],
+      "source": "https://tmcrch.com/home/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Abdul Mazid",
+      "specialty": "Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "TMSS Medical College & Rafatullah Community Hospital",
+          "city": "Bogura",
+          "area": "Rangpur Road, Thengamara",
+          "days": "",
+          "time": "",
+          "phone": "+8809611901562"
+        }
+      ],
+      "source": "https://tmcrch.com/home/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Sultana Razia",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "TMSS Medical College & Rafatullah Community Hospital",
+          "city": "Bogura",
+          "area": "Rangpur Road, Thengamara",
+          "days": "",
+          "time": "",
+          "phone": "+8809611901562"
+        }
+      ],
+      "source": "https://tmcrch.com/home/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Rafiqul Islam",
+      "specialty": "Paediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "TMSS Medical College & Rafatullah Community Hospital",
+          "city": "Bogura",
+          "area": "Rangpur Road, Thengamara",
+          "days": "",
+          "time": "",
+          "phone": "+8809611901562"
+        }
+      ],
+      "source": "https://tmcrch.com/home/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Majibar Rahman Salim",
+      "specialty": "Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "TMSS Medical College & Rafatullah Community Hospital",
+          "city": "Bogura",
+          "area": "Rangpur Road, Thengamara",
+          "days": "",
+          "time": "",
+          "phone": "+8809611901562"
+        }
+      ],
+      "source": "https://tmcrch.com/home/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Md. Saiduzzaman",
+      "specialty": "Otorhinolaryngology & Head-Neck Surgery (ENT)",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "TMSS Medical College & Rafatullah Community Hospital",
+          "city": "Bogura",
+          "area": "Rangpur Road, Thengamara",
+          "days": "",
+          "time": "",
+          "phone": "+8809611901562"
+        }
+      ],
+      "source": "https://tmcrch.com/home/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Nazrul Islam Bakul",
+      "specialty": "Orthopedic & Traumatology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "TMSS Medical College & Rafatullah Community Hospital",
+          "city": "Bogura",
+          "area": "Rangpur Road, Thengamara",
+          "days": "",
+          "time": "",
+          "phone": "+8809611901562"
+        }
+      ],
+      "source": "https://tmcrch.com/home/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. A K M Ahasan Habib",
+      "specialty": "Oncology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "TMSS Medical College & Rafatullah Community Hospital",
+          "city": "Bogura",
+          "area": "Rangpur Road, Thengamara",
+          "days": "",
+          "time": "",
+          "phone": "+8809611901562"
+        }
+      ],
+      "source": "https://tmcrch.com/home/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.H.M. Sanjedul Haque Sumon",
+      "specialty": "Nephrology",
+      "qualifications": "MBBS, BCS (Health), MD (Nephrology)",
+      "chambers": [
+        {
+          "hospital": "Shaheed Ziaur Rahman Medical College & Hospital",
+          "city": "Bogura",
+          "area": "Silimpur",
+          "days": "",
+          "time": "",
+          "phone": "+88051-69965"
+        }
+      ],
+      "source": "https://daktarlist.com/hospital/szmc-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.K.M. Rezwanul Islam",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, BCS (Health), MD (Cardiology)",
+      "chambers": [
+        {
+          "hospital": "Shaheed Ziaur Rahman Medical College & Hospital",
+          "city": "Bogura",
+          "area": "Silimpur",
+          "days": "",
+          "time": "",
+          "phone": "+88051-69965"
+        }
+      ],
+      "source": "https://daktarlist.com/hospital/szmc-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.N.M Ehsanul Karim",
+      "specialty": "Nephrology",
+      "qualifications": "MBBS, FCPS (Medicine), MD (Nephrology)",
+      "chambers": [
+        {
+          "hospital": "Shaheed Ziaur Rahman Medical College & Hospital",
+          "city": "Bogura",
+          "area": "Silimpur",
+          "days": "",
+          "time": "",
+          "phone": "+88051-69965"
+        }
+      ],
+      "source": "https://daktarlist.com/hospital/szmc-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.Q.M Mahmudul Haque Mamun",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), DLO (BSMMU)",
+      "chambers": [
+        {
+          "hospital": "Shaheed Ziaur Rahman Medical College & Hospital",
+          "city": "Bogura",
+          "area": "Silimpur",
+          "days": "",
+          "time": "",
+          "phone": "+88051-69965"
+        }
+      ],
+      "source": "https://daktarlist.com/hospital/szmc-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.S.M Sadequl Islam",
+      "specialty": "Hepatology",
+      "qualifications": "MBBS, BCS (Health), MD (Hepatology), CCD, CMED",
+      "chambers": [
+        {
+          "hospital": "Shaheed Ziaur Rahman Medical College & Hospital",
+          "city": "Bogura",
+          "area": "Silimpur",
+          "days": "",
+          "time": "",
+          "phone": "+88051-69965"
+        }
+      ],
+      "source": "https://daktarlist.com/hospital/szmc-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Abdullah Al Muti Suborno",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, BCS (Health), MS (Ortho)",
+      "chambers": [
+        {
+          "hospital": "Shaheed Ziaur Rahman Medical College & Hospital",
+          "city": "Bogura",
+          "area": "Silimpur",
+          "days": "",
+          "time": "",
+          "phone": "+88051-69965"
+        }
+      ],
+      "source": "https://daktarlist.com/hospital/szmc-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Jakia Sultana",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, MCPS (Pediatrics), MD (Pediatric Nephrology)",
+      "chambers": [
+        {
+          "hospital": "Shaheed Ziaur Rahman Medical College & Hospital",
+          "city": "Bogura",
+          "area": "Silimpur",
+          "days": "",
+          "time": "",
+          "phone": "+88051-69965"
+        }
+      ],
+      "source": "https://daktarlist.com/hospital/szmc-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Hasina Akhter Rekha",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS, BCS (Health), MS (OBGYN), FCPS (OBGYN)",
+      "chambers": [
+        {
+          "hospital": "Shaheed Ziaur Rahman Medical College & Hospital",
+          "city": "Bogura",
+          "area": "Silimpur",
+          "days": "",
+          "time": "",
+          "phone": "+88051-69965"
+        }
+      ],
+      "source": "https://daktarlist.com/hospital/szmc-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Md Mokhlesur Rahman Sarker",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangpur Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Dhap",
+          "days": "",
+          "time": "",
+          "phone": "+8802588878355"
+        }
+      ],
+      "source": "https://www.rpmc.edu.bd/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Md Kumruzzaman Sarker",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangpur Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Dhap",
+          "days": "",
+          "time": "",
+          "phone": "+8802588878355"
+        }
+      ],
+      "source": "https://www.rpmc.edu.bd/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Shafiul Alam",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangpur Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Dhap",
+          "days": "",
+          "time": "",
+          "phone": "+8802588878355"
+        }
+      ],
+      "source": "https://www.rpmc.edu.bd/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Md Anowar Hossain",
+      "specialty": "General Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangpur Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Dhap",
+          "days": "",
+          "time": "",
+          "phone": "+8802588878355"
+        }
+      ],
+      "source": "https://www.rpmc.edu.bd/general-surgery",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Md Abdul Hadi",
+      "specialty": "General Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangpur Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Dhap",
+          "days": "",
+          "time": "",
+          "phone": "+8802588878355"
+        }
+      ],
+      "source": "https://www.rpmc.edu.bd/general-surgery",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Syeda Shahnaz Nasrullah",
+      "specialty": "General Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangpur Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Dhap",
+          "days": "",
+          "time": "",
+          "phone": "+8802588878355"
+        }
+      ],
+      "source": "https://www.rpmc.edu.bd/general-surgery",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Mosabber Hossain",
+      "specialty": "Urology",
+      "qualifications": "MBBS, FCPS (Surgery), MS (Urology), DMU (Ultra)",
+      "chambers": [
+        {
+          "hospital": "Rangpur Community Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Medical East Gate",
+          "days": "",
+          "time": "",
+          "phone": "02589966365"
+        }
+      ],
+      "source": "https://doctors24.bd/hospital/rangpur-community-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Rezaul Alam",
+      "specialty": "Dermatology & Venereology",
+      "qualifications": "MBBS, DD (Thailand), MPH (Dhaka), CCL (India), CCD (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Rangpur Community Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Medical East Gate",
+          "days": "",
+          "time": "",
+          "phone": "02589966365"
+        }
+      ],
+      "source": "https://doctors24.bd/hospital/rangpur-community-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Muhammad Abdul Monem",
+      "specialty": "Psychiatry",
+      "qualifications": "MBBS, M.Phil (Psychiatry)",
+      "chambers": [
+        {
+          "hospital": "Rangpur Community Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Medical East Gate",
+          "days": "",
+          "time": "",
+          "phone": "02589966365"
+        }
+      ],
+      "source": "https://doctors24.bd/hospital/rangpur-community-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Hamidul Haque Khandker",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, D-ORTHO, MS (ORTHO)",
+      "chambers": [
+        {
+          "hospital": "Rangpur Community Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Medical East Gate",
+          "days": "",
+          "time": "",
+          "phone": "02589966365"
+        }
+      ],
+      "source": "https://doctors24.bd/hospital/rangpur-community-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Zafirul Hassan",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS, MCPS, FCPS (OBGYN)",
+      "chambers": [
+        {
+          "hospital": "Rangpur Community Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Medical East Gate",
+          "days": "",
+          "time": "",
+          "phone": "02589966365"
+        }
+      ],
+      "source": "https://doctors24.bd/hospital/rangpur-community-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Nimai Chandra Karmakar",
+      "specialty": "Ophthalmology",
+      "qualifications": "MBBS, DO, FCPS (EYE)",
+      "chambers": [
+        {
+          "hospital": "Rangpur Community Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Medical East Gate",
+          "days": "",
+          "time": "",
+          "phone": "02589966365"
+        }
+      ],
+      "source": "https://doctors24.bd/hospital/rangpur-community-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Noor Islam",
+      "specialty": "Medicine",
+      "qualifications": "MBBS; M.Phil; FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Prime Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Pirjabad, Badargonj Road",
+          "days": "Except Friday",
+          "time": "10.30 AM to 2.30 PM",
+          "phone": ""
+        }
+      ],
+      "source": "https://pmcbd.org/hospital/wp-content/uploads/2023/12/Prof.-Dr.-Md.-Noor-Islam.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Rabiul Islam",
+      "specialty": "Medicine",
+      "qualifications": "MBBS; MD (Internal Medicine)",
+      "chambers": [
+        {
+          "hospital": "Prime Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Pirjabad, Badargonj Road",
+          "days": "Except Friday",
+          "time": "10.30 AM to 02.30 PM",
+          "phone": ""
+        }
+      ],
+      "source": "https://pmcbd.org/hospital/wp-content/uploads/2023/12/Dr.-Md.-Rabiul-Islam-2.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Shahi Farzana Tasmin",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS, FCPS (OBGYN)",
+      "chambers": [
+        {
+          "hospital": "Prime Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Pirjabad, Badargonj Road",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/hospital/prime-medical-college-hospital-rangpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Shariful Haque",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, D-ORTHO (BSMMU)",
+      "chambers": [
+        {
+          "hospital": "Prime Medical College Hospital",
+          "city": "Rangpur",
+          "area": "Pirjabad, Badargonj Road",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/hospital/prime-medical-college-hospital-rangpur",
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}

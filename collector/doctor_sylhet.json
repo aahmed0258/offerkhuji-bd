@@ -1,0 +1,1188 @@
+{
+  "hospitals": [
+    {
+      "name": "Mount Adora Hospital, Akhalia",
+      "city": "Sylhet",
+      "area": "Akhalia, Sylhet-Sunamganj Road",
+      "type": "Private hospital",
+      "website": "https://mountadora.com/",
+      "phone": "09610848484",
+      "source": "https://mountadora.com/doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Mount Adora Hospital, Nayasarak",
+      "city": "Sylhet",
+      "area": "Mirboxtula, Nayasarak",
+      "type": "Private hospital",
+      "website": "https://mountadora.com/",
+      "phone": "09610858585",
+      "source": "https://mountadora.com/doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Ibn Sina Hospital Sylhet Limited",
+      "city": "Sylhet",
+      "area": "Subhanighat Point, Mirabazar-Subhanighat Road",
+      "type": "Private hospital",
+      "website": "http://www.ibnsinahospitalsylhet.com.bd/",
+      "phone": "09610009640",
+      "source": "https://doctorbangladesh.bd/ibn-sina-hospital-sylhet",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Al Haramain Hospital, Sylhet",
+      "city": "Sylhet",
+      "area": "Samato-30, Chali Bandar, Bishwa Road, Subhanighat",
+      "type": "Private hospital",
+      "website": "https://www.haramainhospital.com/",
+      "phone": "10607",
+      "source": "https://doctordirectory.bd/hospitals/al-haramain-hospital-sylhet/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Sylhet MAG Osmani Medical College Hospital",
+      "city": "Sylhet",
+      "area": "Medical Road, Kajolshah",
+      "type": "Government medical college hospital",
+      "website": "https://www.somch.gov.bd/",
+      "phone": "02996631213",
+      "source": "https://www.somch.gov.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "North East Medical College & Hospital",
+      "city": "Sylhet",
+      "area": "Gohorpur Road, South Surma",
+      "type": "Private medical college hospital",
+      "website": "https://nemc.edu.bd/",
+      "phone": "02996635180",
+      "source": "https://www.nemc.edu.bd/contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Jalalabad Ragib-Rabeya Medical College & Hospital",
+      "city": "Sylhet",
+      "area": "Pathantula",
+      "type": "Private medical college hospital",
+      "website": "https://www.jrrmc.edu.bd/",
+      "phone": "",
+      "source": "https://test.jrrmc.edu.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Sylhet Women's Medical College & Hospital",
+      "city": "Sylhet",
+      "area": "Mirboxtula",
+      "type": "Private medical college hospital",
+      "website": "https://www.swmc.edu.bd/",
+      "phone": "02997706866",
+      "source": "https://www.swmc.edu.bd/meu_res_cell",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Parkview Medical College & Hospital, Sylhet",
+      "city": "Sylhet",
+      "area": "VIP Road, Taltola",
+      "type": "Private medical college hospital",
+      "website": "https://pmch.edu.bd/",
+      "phone": "0821727296",
+      "source": "https://pmch.edu.bd/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Popular Medical Center, Sylhet",
+      "city": "Sylhet",
+      "area": "New Medical Road, Kajolshah",
+      "type": "Private hospital / diagnostic centre",
+      "website": "http://www.popularsylhet.com/",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/popular-medical-center-sylhet",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Labaid Diagnostic Limited, Sylhet",
+      "city": "Sylhet",
+      "area": "New Medical Road, Kajol Shah",
+      "type": "Diagnostic centre",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors-habiganj",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Oasis Hospital, Sylhet",
+      "city": "Sylhet",
+      "area": "Bishwa Road, Subhanighat",
+      "type": "Private hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors/dr-shourov-biswas-shuvro",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Square Hospitals Consultation & Diagnostic Centre, Sylhet",
+      "city": "Sylhet",
+      "area": "156 Kajalshah, MAG Osmani Medical College Road",
+      "type": "Consultation & diagnostic centre",
+      "website": "https://www.squarehospital.com/",
+      "phone": "10616",
+      "source": "https://www.squarehospital.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed District Sadar Hospital, Moulvibazar",
+      "city": "Moulvibazar",
+      "area": "Moulvibazar Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/2107/profile",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Life Line Diagnostic & Cardiac Hospital, Moulvibazar",
+      "city": "Moulvibazar",
+      "area": "Srimangal Road, Moulvibazar Sadar",
+      "type": "Private cardiac hospital & diagnostic centre",
+      "website": "https://www.lifelinecardiachospital.com/",
+      "phone": "",
+      "source": "https://www.lifelinecardiachospital.com/about-life-line/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Moulvibazar BNSB Eye Hospital",
+      "city": "Moulvibazar",
+      "area": "Matarkapon, Shamsher Nagar Road",
+      "type": "Eye hospital (NGO)",
+      "website": "https://bnsbmoulvibazar.org/",
+      "phone": "086152670",
+      "source": "https://bnsbmoulvibazar.org/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Mother Care Diagnostic Center, Moulvibazar",
+      "city": "Moulvibazar",
+      "area": "179 Sreemangal Road, Berirpar",
+      "type": "Diagnostic centre",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Doctors Diagnostic Center, Moulvibazar",
+      "city": "Moulvibazar",
+      "area": "30 Srimangal Road, Moulvibazar Sadar",
+      "type": "Diagnostic centre",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors/dr-polash-roy",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Health Aid Diagnostic & Consultation Center, Moulvibazar",
+      "city": "Moulvibazar",
+      "area": "30 Sreemangal Road, Moulvibazar Sadar",
+      "type": "Diagnostic centre",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors/dr-as-ad-din-mahmood-asad",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The Pulse Computerized Diagnostic Center, Moulvibazar",
+      "city": "Moulvibazar",
+      "area": "Sreemangal Road, Moulvibazar Sadar",
+      "type": "Diagnostic centre",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed District Sadar Hospital, Habiganj",
+      "city": "Habiganj",
+      "area": "Habiganj Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "02996606004",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/2062/profile",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Habiganj Medical College",
+      "city": "Habiganj",
+      "area": "Habiganj Sadar (temporary campus in 250 Bed District Hospital building)",
+      "type": "Government medical college",
+      "website": "",
+      "phone": "",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/23247/profile",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Chander Hasi Hospital, Habiganj",
+      "city": "Habiganj",
+      "area": "Muktijoddha Complex, Old Hospital Road / Sabujbag Unit, Habiganj Sadar",
+      "type": "Private hospital",
+      "website": "http://chanderhasi.com/",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors-habiganj",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Fayez General Hospital, Habiganj",
+      "city": "Habiganj",
+      "area": "New Bus Terminal Road, Habiganj Sadar",
+      "type": "Private hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors/dr-parash-ullah",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Jaspus Habiganj Adhunik Eye Hospital",
+      "city": "Habiganj",
+      "area": "Court Station Road, Habiganj Sadar",
+      "type": "Eye hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors/dr-md-burhan-uddin",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Moon Doctors Chamber and Diagnostic, Habiganj",
+      "city": "Habiganj",
+      "area": "Puraton Hospital Sarak, Sobujbag, Habiganj Sadar",
+      "type": "Diagnostic centre / chamber",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors/dr-masrun-mostafa-chowdhury",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The Lab Aid Hospital, Habiganj",
+      "city": "Habiganj",
+      "area": "Court Station Road, Habiganj Sadar",
+      "type": "Private hospital / diagnostic centre",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors/dr-pallab-sarma-roy",
+      "lastChecked": "2026-12-29"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Salma Akter",
+      "specialty": "Gynaecology, Obstetrics Specialists and Surgeon",
+      "qualifications": "MBBS (DMC), FCPS (Obs & Gynae), BCS (Health)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday (3pm - 6pm) Sunday, Tuesday, Wednesday (6pm - 9pm)",
+          "time": "3pm - 6pm; 6pm - 9pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-salma-akter/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Manajjir Ali",
+      "specialty": "Pediatrics Specialist",
+      "qualifications": "MBBS, FCPS (CHILD), DMEd (UK), FRCP (EDIN, UK)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday, Sunday & Tuesday - Thursday (4pm - 8pm)",
+          "time": "4pm - 8pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/prof-dr-md-manajjir-ali/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Benzamin",
+      "specialty": "Pediatric Gastroenterology Department",
+      "qualifications": "MBBS, BCS (Health), MPH (Nutrition), MCPS (Paediatrics), MD ( Paediatric Gastroenterology)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday, Sunday, Tuesday, Wednesday (4pm - 8pm)",
+          "time": "4pm - 8pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-md-benzamin/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sumit Purkayastha",
+      "specialty": "General & Laparoscopic Surgery",
+      "qualifications": "MBBS, FCPS(General Surgery)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday, Monday,Wednesday (6pm - 9pm) & Sunday, Tuesday, Thursday (8pm - 10pm)",
+          "time": "6pm - 9pm; 8pm - 10pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-sumit-purkayastha/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ishtiaqe Bakht",
+      "specialty": "Nephrology Department",
+      "qualifications": "MBBS, BCS (Health), MD (Nephrology)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Nayasarak",
+          "city": "Sylhet",
+          "area": "Mirboxtula, Nayasarak",
+          "days": "Sunday, Tuesday, & Thursday (3:30pm -5:30pm)",
+          "time": "3:30pm -5:30pm",
+          "phone": "09610858585"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-md-ishtiaqe-bakht/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Mostafa Taufiq Ahmed",
+      "specialty": "Neuro Surgery",
+      "qualifications": "MBBS, BCS(Health), MS(Neuro Surgery)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday, Sunday, Tuesday, Wednesday (4:30pm - 8:30pm)",
+          "time": "4:30pm - 8:30pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/prof-dr-mostafa-taufiq-ahmed/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sadia Tahsin",
+      "specialty": "Dental",
+      "qualifications": "BDS (DU), MS (Prosthodontics) BMU",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday, Monday, Wednesday (5pm -9pm) & Sunday, Tuesday, Thursday  (10am -2pm)",
+          "time": "5pm -9pm; 10am -2pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-sadia-tahsin/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Nazrul Islam",
+      "specialty": "Neurology",
+      "qualifications": "MBBS, MCPS (Medicine), MD (Neurology), FAAN (USA), FRCP (GLASGO), EAN",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Wednesday (3pm - 8pm)",
+          "time": "3pm - 8pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/prof-dr-md-nazrul-islam/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Rezwana Salam Bushra",
+      "specialty": "General & Laparoscopic Surgery",
+      "qualifications": "MBBS, MCPS (Surgery), FCPS (Surgery)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Thursday (5pm - 9pm)",
+          "time": "5pm - 9pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-rezwana-salam-bushra/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sayful Hasan (Shofi)",
+      "specialty": "Nephrology Department",
+      "qualifications": "MBBS, BCS (Health) MD (Nephrology), BSMMU",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Thursday (5pm - 9pm)",
+          "time": "5pm - 9pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-sayful-hasan-shofi/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Forhad Ahmed Chowdhury",
+      "specialty": "General & Laparoscopic Surgery",
+      "qualifications": "MBBS,BCS (Health), FCPS,(Surgery), MRCSED (Uk)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Thursday (5pm - 9pm)",
+          "time": "5pm - 9pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-forhad-ahmed-chowdhury/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammed Kamal Hossain Ovi",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS (SOMCH),BCS,MD Cardiology (BSMMU)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Monday & Wednesday-Thursday (5pm - 9pm)",
+          "time": "5pm - 9pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-mohammed-kamal-hossain-ovi/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Maya Rani Das",
+      "specialty": "Gynaecology and Obstetrics Specialists and Surgeon",
+      "qualifications": "MBBS (Dhaka), BCS (Health) MCPS, FCPS (Gynae & Obs)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Thursday (5pm - 7pm)",
+          "time": "5pm - 7pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-maya-rani-das/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Abdul Mannan",
+      "specialty": "Burn, Trauma, Plastic and General Surgery",
+      "qualifications": "MBBS, MCPS, FCPS(Surgery), FCPS(Plastic and Reconstructive Surgery)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Monday & Wednesday (5pm - 9pm)",
+          "time": "5pm - 9pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-md-abdul-mannan/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Nazmul Islam",
+      "specialty": "Hematology",
+      "qualifications": "MBBS, BCS(Health), MD(Hematology)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday, Monday,Wednesday (6pm - 9pm) & Sunday, Tuesday, Thursday (3pm - 5pm)",
+          "time": "6pm - 9pm; 3pm - 5pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-mohammad-nazmul-islam/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shyam Datta",
+      "specialty": "Medicine Specialist",
+      "qualifications": "MBBS, BCS (Health), MCPS (Medicine), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Thursday (5pm -9pm)",
+          "time": "5pm -9pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-shyam-datta/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Aminur Rahman Laskar",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, D.Card (DU)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday- Wednesday (5pm - 8pm)",
+          "time": "5pm - 8pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/prof-dr-md-aminur-rahman-laskar/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Abdus Salam Titu",
+      "specialty": "Dermatology Specialist",
+      "qualifications": "MBBS (SOMC), BCS (Health), MD (Skin and venereal diseases), BSSMU, Dhaka",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Nayasarak",
+          "city": "Sylhet",
+          "area": "Mirboxtula, Nayasarak",
+          "days": "Saturday-Thursday (5:30pm -9pm)",
+          "time": "5:30pm -9pm",
+          "phone": "09610858585"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-md-abdus-salam-titu/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Yemin Ahmed",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS (DU), BCS (Health) MD (Cardiology), BSMMU FCPS (Medicine, Final )",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Sunday- Tuesday & Thursday (5pm - 10pm)",
+          "time": "5pm - 10pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-yemin-ahmed/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md Mosharul Haque",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, BCS(health), D-Card, MD(Cardiology)NICVD",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Nayasarak",
+          "city": "Sylhet",
+          "area": "Mirboxtula, Nayasarak",
+          "days": "Saturday-Monday & Wednesday-Thursday  (3pm - 8pm)",
+          "time": "3pm - 8pm",
+          "phone": "09610858585"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-md-mosharul-haque/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Jalal Hussain",
+      "specialty": "Medicine Specialist",
+      "qualifications": "MBBS, BCS(Health) FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Thursday (5pm - 8:30pm)",
+          "time": "5pm - 8:30pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/prof-dr-jalal-hussain/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Ehtashamul Haq Chowdhury",
+      "specialty": "Medicine Specialist",
+      "qualifications": "MBBS, BCS (Health), MCPS (Medicine), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Thursday (5pm -9pm)",
+          "time": "5pm -9pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-ehtashamul-haq-chowdhury/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Azizur Rahman Roman",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, BCS(Health), MD(Cardiology)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Road",
+          "days": "Saturday-Thursday (5pm - 9pm)",
+          "time": "5pm - 9pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-md-azizur-rahman-roman/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Mohammad Zabed Zillul Bari",
+      "specialty": "Medicine Specialist",
+      "qualifications": "MBBS, BCS(Health) MD(Medicine)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Nayasarak",
+          "city": "Sylhet",
+          "area": "Mirboxtula, Nayasarak",
+          "days": "Saturday-Thursday (5pm - 10pm)",
+          "time": "5pm - 10pm",
+          "phone": "09610858585"
+        }
+      ],
+      "source": "https://mountadora.com/doctors/dr-mohammad-zabed-zillul-bari/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Akhlas Bhuiyan",
+      "specialty": "Orthopaedics, Arthroscopy, Arthroplasty & Sports Injury",
+      "qualifications": "MBBS, MS (Orthopaedics)",
+      "chambers": [
+        {
+          "hospital": "Al Haramain Hospital, Sylhet",
+          "city": "Sylhet",
+          "area": "Subhanighat",
+          "days": "Everyday (as listed in Bengali: daily)",
+          "time": "9am to 1pm",
+          "phone": "10607"
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Habibur Rahman",
+      "specialty": "Urology",
+      "qualifications": "MBBS, FCPS (Surgery), MS (Urology)",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital, Sylhet",
+          "city": "Sylhet",
+          "area": "Subhanighat Point, Mirabazar-Subhanighat Road",
+          "days": "Saturday to Thursday (Closed: Friday)",
+          "time": "3pm to 7pm",
+          "phone": "09610009640"
+        },
+        {
+          "hospital": "Chander Hasi Hospital, Habiganj",
+          "city": "Habiganj",
+          "area": "Muktijoddha Complex, Old Hospital Road, Habiganj Sadar",
+          "days": "Every Friday",
+          "time": "10am to 6pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-md-habiburrahman",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Fajlul Haque (Sohail)",
+      "specialty": "Physical Medicine & Rehabilitation",
+      "qualifications": "MBBS (Dhaka), BCS (Health), CCD (BIRDEM), MD (Physical Medicine)",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital, Sylhet",
+          "city": "Sylhet",
+          "area": "Subhanighat Point, Mirabazar-Subhanighat Road",
+          "days": "Saturday to Thursday (Closed: Friday)",
+          "time": "3pm to 6pm",
+          "phone": "09610009640"
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-fajlul-haque-sohail",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Sirajur Rahman Sarwar",
+      "specialty": "Cardiology & Medicine",
+      "qualifications": "MBBS (DMC), BCS (Health), MD (Cardiology), FCPS (Final)",
+      "chambers": [
+        {
+          "hospital": "Chander Hasi Hospital, Habiganj",
+          "city": "Habiganj",
+          "area": "Muktijoddha Complex, Old Hospital Road, Habiganj Sadar",
+          "days": "Every Friday",
+          "time": "10am to 5pm",
+          "phone": ""
+        },
+        {
+          "hospital": "Zamzam Medical Services, Habiganj",
+          "city": "Habiganj",
+          "area": "Court Station Road, Habiganj Sadar",
+          "days": "Every Thursday",
+          "time": "5pm to 10pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-md-sirajur-rahman-sarowar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. M.A. Quddus",
+      "specialty": "Paediatric Neurology & Neurodevelopment",
+      "qualifications": "MBBS, BCS (Health), MD (Paediatric Neurology & Neurodevelopment)",
+      "chambers": [
+        {
+          "hospital": "Mount Adora Hospital, Akhalia",
+          "city": "Sylhet",
+          "area": "Akhalia, Sylhet-Sunamganj Highway",
+          "days": "Saturday, Tuesday & Thursday",
+          "time": "6pm to 9:30pm",
+          "phone": "09610848484"
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-habiganj",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Mujibul Hoque",
+      "specialty": "Pediatrics (Neonatal, Adolescent & Child Diseases)",
+      "qualifications": "MBBS, BCS (Health), MD (Pediatrics)",
+      "chambers": [
+        {
+          "hospital": "Labaid Diagnostic Limited, Sylhet",
+          "city": "Sylhet",
+          "area": "New Medical Road, Kajol Shah",
+          "days": "Saturday to Thursday (Closed: Friday)",
+          "time": "4pm to 9pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-habiganj",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Pallab Sarma Roy",
+      "specialty": "Urology",
+      "qualifications": "MBBS, BCS (Health), MS (Urology), FCPS (Final)",
+      "chambers": [
+        {
+          "hospital": "Labaid Diagnostic Limited, Sylhet",
+          "city": "Sylhet",
+          "area": "New Medical Road, Kajol Shah",
+          "days": "Saturday, Sunday, Monday, Thursday (Closed: Tuesday & Wednesday)",
+          "time": "5pm to 9pm",
+          "phone": ""
+        },
+        {
+          "hospital": "The Lab Aid Hospital, Habiganj",
+          "city": "Habiganj",
+          "area": "Court Station Road, Habiganj Sadar",
+          "days": "Every Tuesday",
+          "time": "4pm to 9pm",
+          "phone": ""
+        },
+        {
+          "hospital": "The Plasma Diagnostic and Consultation Centre, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Sreemangal Road, Moulvibazar Sadar",
+          "days": "Every Wednesday",
+          "time": "6pm to 9pm",
+          "phone": ""
+        },
+        {
+          "hospital": "Medihelp Diagnostic and Consultation Centre, Sreemangal",
+          "city": "Moulvibazar",
+          "area": "Station Road, Sreemangal",
+          "days": "Every Wednesday",
+          "time": "4pm to 6pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-pallab-sarma-roy",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Himangshu Das Soumya",
+      "specialty": "Gynaecology, Obstetrics & Infertility",
+      "qualifications": "MBBS, FCPS (Gynae & Obs), Fellowship in Infertility (India), Diploma in ART (India)",
+      "chambers": [
+        {
+          "hospital": "Labaid Diagnostic Limited, Sylhet",
+          "city": "Sylhet",
+          "area": "New Medical Road, Kajolshah",
+          "days": "Saturday, Sunday, Tuesday & Thursday",
+          "time": "6:30pm to 9pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. As-Ad Din Mahmood (Asad)",
+      "specialty": "Burn, Plastic & Reconstructive Surgery",
+      "qualifications": "MBBS, BCS (Health), MPH, MS (Plastic Surgery)",
+      "chambers": [
+        {
+          "hospital": "Popular Medical Center, Sylhet",
+          "city": "Sylhet",
+          "area": "New Medical Road, Kajolshah",
+          "days": "Saturday, Sunday, Monday, Wednesday, Thursday (Closed: Tuesday & Friday)",
+          "time": "2:30pm to 4pm",
+          "phone": ""
+        },
+        {
+          "hospital": "Health Aid Diagnostic & Consultation Center, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Sreemangal Road, Moulvibazar Sadar",
+          "days": "2nd & 4th Friday",
+          "time": "10am to 5pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-as-ad-din-mahmood-asad",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Debashish Paul",
+      "specialty": "Cardiology & Medicine",
+      "qualifications": "MBBS, MD (Cardiology), Training in Echocardiography (India)",
+      "chambers": [
+        {
+          "hospital": "Trust Medical Services, Sylhet",
+          "city": "Sylhet",
+          "area": "Modhushahid, New Medical Road",
+          "days": "Saturday to Thursday (Closed: Friday)",
+          "time": "5pm to 9pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Burhan Uddin",
+      "specialty": "Eye (Ophthalmology) & Phaco Surgery",
+      "qualifications": "MBBS, DCO, ICO",
+      "chambers": [
+        {
+          "hospital": "Shumit Optics and Medicine, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Central Road, Moulvibazar Sadar",
+          "days": "Monday & Wednesday",
+          "time": "5pm to 7pm",
+          "phone": ""
+        },
+        {
+          "hospital": "Muhammadi Pharmacy, Rajnagar",
+          "city": "Moulvibazar",
+          "area": "Rajnagar Bazar",
+          "days": "Saturday",
+          "time": "6pm to 8pm",
+          "phone": ""
+        },
+        {
+          "hospital": "Shelim Optics, Kulaura",
+          "city": "Moulvibazar",
+          "area": "Kulaura",
+          "days": "Sunday",
+          "time": "4:30pm to 8pm",
+          "phone": ""
+        },
+        {
+          "hospital": "Jaspus Habiganj Adhunik Eye Hospital",
+          "city": "Habiganj",
+          "area": "Court Station Road, Habiganj Sadar",
+          "days": "Friday",
+          "time": "10am to 3pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-md-burhan-uddin",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shajeda Khanom",
+      "specialty": "Eye (Ophthalmology) & Phaco Surgery",
+      "qualifications": "MBBS, DO, Microsurgical Training in SICS, PHACO",
+      "chambers": [
+        {
+          "hospital": "Eyecare, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Chowmuhona, Moulvibazar Sadar",
+          "days": "Saturday to Thursday (Closed: Friday)",
+          "time": "6pm to 8pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sadia Khan",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "MBBS, CMU (Ultra), PGT (Obs & Gynae)",
+      "chambers": [
+        {
+          "hospital": "Mother Care Diagnostic Center, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Sreemangal Road, Berirpar",
+          "days": "Everyday",
+          "time": "11:30am to 8pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sheikh Md. Zakaria",
+      "specialty": "Medicine, Skin, Sex & Allergy",
+      "qualifications": "MBBS (SDFMU) China, CMU, CCGP (Medicine), DOC (Skin, Sex & Allergy)",
+      "chambers": [
+        {
+          "hospital": "Mother Care Diagnostic Center, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Sreemangal Road, Berirpar",
+          "days": "Everyday",
+          "time": "11am to 2pm & 4pm to 8pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Abdur Rahim",
+      "specialty": "Oral & Dental Surgery",
+      "qualifications": "BDS, PGT (OMS)",
+      "chambers": [
+        {
+          "hospital": "Smile Dental Care, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Sreemangal Road, Moulvibazar Sadar",
+          "days": "Saturday to Friday (Closed: Sunday)",
+          "time": "4pm to 8pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Polash Roy",
+      "specialty": "Psychiatry (Mental Health & Sexual Diseases)",
+      "qualifications": "MBBS, MPhil (Psychiatry), Fellow of the European Committee of Sexual Medicine",
+      "chambers": [
+        {
+          "hospital": "Doctors Diagnostic Center, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Srimangal Road, Moulvibazar Sadar",
+          "days": "Thursday; Friday",
+          "time": "Thu 3pm to 9pm; Fri 10am to 5pm",
+          "phone": ""
+        },
+        {
+          "hospital": "The Unique Diagnostic Center, Sylhet",
+          "city": "Sylhet",
+          "area": "Stadium Market, Rikabibazar",
+          "days": "Saturday, Sunday, Monday, Wednesday, Thursday (Closed: Tuesday & Friday)",
+          "time": "5pm to 9pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-polash-roy",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Nahidur Rahman Arman",
+      "specialty": "Nephrology (Kidney) & Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Nephrology - Thesis Part), PGT (Medicine)",
+      "chambers": [
+        {
+          "hospital": "The Pulse Computerized Diagnostic Center, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Sreemangal Road, Moulvibazar Sadar",
+          "days": "Every Friday",
+          "time": "10am to 1pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Ramendra Singha",
+      "specialty": "Anesthesiology & General Medicine",
+      "qualifications": "MBBS (FMC), BCS (Health), DA (BMU), Trainings (Intensive Care Medicine)",
+      "chambers": [
+        {
+          "hospital": "Modern Diagnostic and Consultations Centre, Juri",
+          "city": "Moulvibazar",
+          "area": "Post Office Road, Juri",
+          "days": "Saturday to Thursday; Friday",
+          "time": "Sat-Thu 4pm to 8pm; Fri 10am to 6pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mostafa Mahmud Imran Talukder",
+      "specialty": "Medicine, Diabetes, Child, Skin & VD",
+      "qualifications": "MBBS (CU), CCD (Diabetes, BIRDEM), MPH (Epidemiology), DOC (Skin and VD, Child), CMU (Ultrasound)",
+      "chambers": [
+        {
+          "hospital": "Lifespring Doctor's Chamber, Kulaura",
+          "city": "Moulvibazar",
+          "area": "Thana Road, Kulaura",
+          "days": "Saturday to Thursday (Closed: Friday)",
+          "time": "10am to 2pm & 4pm to 8pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. M.R.M. Miftwaus Swalahin",
+      "specialty": "Oral & Dental Surgery",
+      "qualifications": "BDS (Dhaka), PGT (Oral and Maxillofacial Surgery)",
+      "chambers": [
+        {
+          "hospital": "Classic Dental Care, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Sreemangal Road, near Moulvibazar Model Thana",
+          "days": "Days not stated on source listing",
+          "time": "10am to 2pm & 4pm to 10pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-moulvibazar?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ferdous Mian",
+      "specialty": "Neurology",
+      "qualifications": "MBBS, MD (Neurology)",
+      "chambers": [
+        {
+          "hospital": "Life Line Diagnostic & Cardiac Hospital, Moulvibazar",
+          "city": "Moulvibazar",
+          "area": "Srimangal Road, Moulvibazar Sadar",
+          "days": "Only Friday",
+          "time": "10:30am to 5pm",
+          "phone": ""
+        },
+        {
+          "hospital": "New Care Diagnostic Center, Sreemangal",
+          "city": "Moulvibazar",
+          "area": "Mulaiam Plaza, Srimangal",
+          "days": "Only Friday",
+          "time": "6pm to 9pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://medic.bd/doctor/dr-md-ferdous-mian-neurologist-dhaka",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Parash Ullah",
+      "specialty": "Gastroenterology & Liver",
+      "qualifications": "MBBS, BCS (Health), MD (Gastroenterology), MACP, MACG (USA), MRCPS (Glasgow)",
+      "chambers": [
+        {
+          "hospital": "Fayez General Hospital, Habiganj",
+          "city": "Habiganj",
+          "area": "New Bus Terminal Road, Habiganj Sadar",
+          "days": "Friday",
+          "time": "9am to 6pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-parash-ullah",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shourov Biswas (Shuvro)",
+      "specialty": "Oncology (Cancer)",
+      "qualifications": "MBBS, MD (Oncology)",
+      "chambers": [
+        {
+          "hospital": "Chander Hasi Hospital, Habiganj",
+          "city": "Habiganj",
+          "area": "Sabujbag Unit, Habiganj Sadar",
+          "days": "Wednesday & Thursday; Friday",
+          "time": "Wed-Thu 3pm to 6pm; Fri 10am to 3pm",
+          "phone": ""
+        },
+        {
+          "hospital": "Oasis Hospital, Sylhet",
+          "city": "Sylhet",
+          "area": "Bishwa Road, Subhanighat",
+          "days": "Friday; Saturday",
+          "time": "Fri 6pm to 8pm; Sat 2pm to 4pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-shourov-biswas-shuvro",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Masrun Mostafa Chowdhury",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS, DDV (Dermatology), CCD",
+      "chambers": [
+        {
+          "hospital": "Moon Doctors Chamber and Diagnostic, Habiganj",
+          "city": "Habiganj",
+          "area": "Puraton Hospital Sarak, Sobujbag, Habiganj Sadar",
+          "days": "Only Friday",
+          "time": "10am to 5pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-masrun-mostafa-chowdhury",
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}

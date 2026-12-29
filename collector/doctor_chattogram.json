@@ -1,0 +1,1251 @@
+{
+  "hospitals": [
+    {
+      "name": "Evercare Hospital Chattogram",
+      "city": "Chattogram",
+      "area": "Anannya CDA Residential Area, Oxygen-Kuwaish Road",
+      "type": "Private",
+      "website": "https://www.evercarebd.com/en/chattogram/doctors/all",
+      "phone": "10663",
+      "source": "https://www.evercarebd.com/en/chattogram/doctors/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Parkview Hospital Limited",
+      "city": "Chattogram",
+      "area": "94/103 Katalganj Road, Panchlaish",
+      "type": "Private",
+      "website": "https://parkview.com.bd/",
+      "phone": "+8809610-818888",
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Apollo Imperial Hospitals",
+      "city": "Chattogram",
+      "area": "2158/A Zakir Hossain Road, Khulshi",
+      "type": "Private",
+      "website": "https://aihlbd.org/",
+      "phone": "09610-847847",
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Max Hospital & Diagnostics Ltd.",
+      "city": "Chattogram",
+      "area": "35/36 Mehedibag Road",
+      "type": "Private",
+      "website": "https://maxhospitalbd.com/",
+      "phone": "",
+      "source": "https://maxhospitalbd.com/nephrology/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Chattogram Maa-O-Shishu Hospital",
+      "city": "Chattogram",
+      "area": "Agrabad",
+      "type": "Private not-for-profit",
+      "website": "https://www.cmoshbd.org/",
+      "phone": "09610800999",
+      "source": "https://www.cmoshbd.org/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Fouad Al-Khateeb Hospital",
+      "city": "Cox's Bazar",
+      "area": "Central Jame Mosjid Road",
+      "type": "Private",
+      "website": "https://www.fouadhospitalbd.com/",
+      "phone": "09640-122122",
+      "source": "https://www.fouadhospitalbd.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Cox's Bazar Medical College & Hospital",
+      "city": "Cox's Bazar",
+      "area": "Chittagong-Cox's Bazar Highway",
+      "type": "Government medical college hospital",
+      "website": "http://coxmc.edu.bd",
+      "phone": "",
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Union Hospital, Cox's Bazar",
+      "city": "Cox's Bazar",
+      "area": "Hospital Road",
+      "type": "Private",
+      "website": "",
+      "phone": "+8801404051811",
+      "source": "https://doctorbangladesh.bd/union-hospital-coxs-bazar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Moon Hospital Limited",
+      "city": "Cumilla",
+      "area": "Shahid Khawaja Nizamuddin Road, Jhawtala",
+      "type": "Private",
+      "website": "https://www.moonhospitalltd.com/",
+      "phone": "+88 09678 770 121",
+      "source": "https://www.moonhospitalltd.com/doctors/6b19415353ee078f52b29429",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Eastern Medical College & Hospital",
+      "city": "Cumilla",
+      "area": "Kabila, Burichang",
+      "type": "Private medical college hospital",
+      "website": "https://www.emccomilla.com/",
+      "phone": "+8801733559488",
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Cumilla Medical College Hospital",
+      "city": "Cumilla",
+      "area": "Kuchaitoli, Dr Akhtar Hameed Khan Road",
+      "type": "Government medical college hospital",
+      "website": "https://comch.gov.bd/",
+      "phone": "081-65401",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/862/profile",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Concept Hospital",
+      "city": "Feni",
+      "area": "Trunk Road (Cumilla Bus Stand)",
+      "type": "Private",
+      "website": "https://hospital.conceptfeni.com/",
+      "phone": "09652-865540",
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Feni 250 Bed District Sadar Hospital",
+      "city": "Feni",
+      "area": "Feni Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "02337734069",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/948/profile",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Feni Care Hospital",
+      "city": "Feni",
+      "area": "Feni Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Prof. Dr. A. S. M. Zahed",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Sunday, Tuesday, Thursday",
+          "time": "4:30 pm to 9 pm",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Moinuddin Chowdhury",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Monday, Wednesday; Sunday, Tuesday, Thursday",
+          "time": "4 pm to 8 pm (Sat, Mon, Wed); 8 pm to 10 pm (Sun, Tue, Thu)",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Rezaul Karim",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), MD (Internal Medicine)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Monday, Thursday",
+          "time": "4 pm to 6 pm",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Istiak Ahmad",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), MCPS, FCPS (Medicine), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Sunday, Tuesday, Wednesday, Thursday",
+          "time": "6:30 pm to 9 pm",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Muhitul Islam",
+      "specialty": "Neurology",
+      "qualifications": "MBBS, MD (Neuro Medicine)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Monday, Wednesday",
+          "time": "",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Muhammad Tayeb",
+      "specialty": "Neurology",
+      "qualifications": "MBBS, BCS (Health), MD (Neurology)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Monday, Wednesday",
+          "time": "5 pm to 7 pm",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Jashim Uddin",
+      "specialty": "Gastroenterology",
+      "qualifications": "MBBS, FCPS (Medicine), MD (Gastroenterology)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Sunday, Monday",
+          "time": "2 pm to 8 pm",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. M. M. Alam Sadi",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, MCPS (Medicine), MD (Cardiology)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday to Thursday",
+          "time": "5 pm to 10 pm",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Chowdhury Chiranjib Barua",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, DCH, FCPS (Child Health), MD (Newborn Medicine), PhD, PGPN (USA)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday to Thursday",
+          "time": "10 am to 1 pm",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Roksana Ahmed",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, MCPS, MRCPCH, FCPS (Child Health)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday to Thursday",
+          "time": "3 pm to 6 pm",
+          "phone": "+8809610-818888"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. A A Mohammed Ryhan Uddin",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, FCPS, MCPS (Internal Medicine), MRCEM (London)",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Razaul Karim",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Faisal Aziz",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Tazrian Khurshid",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Zaved Mehedi Hossain",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Lt Col Dr. Md Iftekharul Alam",
+      "specialty": "ENT & Head Neck Surgery",
+      "qualifications": "MBBS, DLO, MCPS, FCPS (ENT)",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/doctors/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.B.M. Tofazzal Hossain",
+      "specialty": "ENT & Head Neck Surgery",
+      "qualifications": "MBBS, MCPS (ENT), DLO (BSMMU), FRCS (Edin)",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/doctors/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Tanvir Habib",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, MD, CCD (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Aneek Chanda",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Kutubuddin",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MD (Infectious Disease and Tropical Medicine), MRCP",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Nabina Lala Muna",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MRCP (London), MRCP SCE (Rheumatology and Acute Medicine)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Parijat Biswas",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, FCPS (Medicine), MCPS (Medicine), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Najmun Nahar",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MCPS (Medicine), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Pradip Kumar Dutta",
+      "specialty": "Nephrology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Max Hospital & Diagnostics Ltd.",
+          "city": "Chattogram",
+          "area": "Mehedibag",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://maxhospitalbd.com/nephrology/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Satyajit Roy",
+      "specialty": "Nephrology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Max Hospital & Diagnostics Ltd.",
+          "city": "Chattogram",
+          "area": "Mehedibag",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://maxhospitalbd.com/nephrology/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Ratan Kanti Saha",
+      "specialty": "Nephrology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Max Hospital & Diagnostics Ltd.",
+          "city": "Chattogram",
+          "area": "Mehedibag",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://maxhospitalbd.com/nephrology/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Manjur Hossain",
+      "specialty": "Cardiac and Thoracic Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Friday",
+          "time": "",
+          "phone": "09640-122122"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ahsanul Hoque Chowdhury",
+      "specialty": "Physical Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Wednesday, Thursday",
+          "time": "4 pm to 8 pm",
+          "phone": "09640-122122"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Laboni Dey",
+      "specialty": "Gynaecology and Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Daily",
+          "time": "4 pm to 9 pm",
+          "phone": "09640-122122"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Fatima Jannat",
+      "specialty": "Gynaecology and Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Daily",
+          "time": "10 am to 2 pm and 5 pm to 9 pm",
+          "phone": "09640-122122"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. G.R.M. Jihadul Islam",
+      "specialty": "Dermatology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Saturday to Thursday",
+          "time": "3 pm to 9 pm",
+          "phone": "09640-122122"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Musab Khalil",
+      "specialty": "Gastroenterology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Thursday, Friday",
+          "time": "",
+          "phone": "09640-122122"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Ayatullah",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Saturday to Thursday",
+          "time": "3:30 pm to 9 pm",
+          "phone": "09640-122122"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Suman Sen",
+      "specialty": "Neuromedicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Every day",
+          "time": "3 pm to 9 pm",
+          "phone": "09640-122122"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Zahirul Haque Bhuiyan",
+      "specialty": "Physical Medicine & Rehabilitation",
+      "qualifications": "MBBS, BCS (Health), FCPS (Physical Medicine & Rehabilitation)",
+      "chambers": [
+        {
+          "hospital": "Cox's Bazar Medical College & Hospital",
+          "city": "Cox's Bazar",
+          "area": "Chittagong-Cox's Bazar Highway",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ziaur Rahman Bhuiyan",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS (CMC), BCS (Health), MCPS, FCPS (Dermatology)",
+      "chambers": [
+        {
+          "hospital": "Cox's Bazar Medical College & Hospital",
+          "city": "Cox's Bazar",
+          "area": "Chittagong-Cox's Bazar Highway",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Anupam Barua",
+      "specialty": "Hematology",
+      "qualifications": "MBBS, FCPS (Hematology), MD (Internal Medicine)",
+      "chambers": [
+        {
+          "hospital": "Cox's Bazar Medical College & Hospital",
+          "city": "Cox's Bazar",
+          "area": "Chittagong-Cox's Bazar Highway",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Liakat Hossain Tapan",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, BCS (Health), D-Card, MSC HS",
+      "chambers": [
+        {
+          "hospital": "Cox's Bazar Medical College & Hospital",
+          "city": "Cox's Bazar",
+          "area": "Chittagong-Cox's Bazar Highway",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. H. M. Kaiser",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Union Hospital, Cox's Bazar",
+          "city": "Cox's Bazar",
+          "area": "Hospital Road",
+          "days": "Thursday, Friday",
+          "time": "6 pm to 10 pm (Thursday); 10 am to 8 pm (Friday)",
+          "phone": "+8801404051811"
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-h-m-kaiser",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Nazimul Islam",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS, DD (UK)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/6b19415353ee078f52b29429",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Abdullah Al Hasan",
+      "specialty": "Neurology",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MD (Neuro Medicine)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/690b21a670938742f19f56d5",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Lipi Paul",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "MBBS (DMC), MCPS, FCPS (Gynae & Obs)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/690ef53f70938742f19fc853",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Nasrin Akter Popy",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "MBBS, BCS (Health), FCPS (Gynae), FCPS (Gynae Oncology)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/690ee08770938742f19fc64e",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shah Imran",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (Dhaka), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/6908406870938742f19f0b91",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Ali",
+      "specialty": "General & Laparoscopic Surgery",
+      "qualifications": "MBBS, BCS (Health), FCPS (Surgery), FACS (USA)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/691c06b79584c4c1465aba3e",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kazi Shahadat Hossain",
+      "specialty": "Orthopaedics",
+      "qualifications": "MBBS (CU), D-Ortho (BMU)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/6a7b1c1981e7b85af5ee22dc",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Zakir Hossain",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), DLO, MCPS",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/6909f31b70938742f19f385f",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Kalim Ullah",
+      "specialty": "ENT",
+      "qualifications": "MBBS, DLO",
+      "chambers": [
+        {
+          "hospital": "Eastern Medical College & Hospital",
+          "city": "Cumilla",
+          "area": "Kabila, Burichang",
+          "days": "",
+          "time": "",
+          "phone": "+8801733559488"
+        }
+      ],
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Shahab Uddin",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine), FRCP (Glasgow)",
+      "chambers": [
+        {
+          "hospital": "Eastern Medical College & Hospital",
+          "city": "Cumilla",
+          "area": "Kabila, Burichang",
+          "days": "",
+          "time": "",
+          "phone": "+8801733559488"
+        }
+      ],
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Azizul Haque",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine), MACP",
+      "chambers": [
+        {
+          "hospital": "Eastern Medical College & Hospital",
+          "city": "Cumilla",
+          "area": "Kabila, Burichang",
+          "days": "",
+          "time": "",
+          "phone": "+8801733559488"
+        }
+      ],
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kamrun Naher",
+      "specialty": "Obstetrics & Gynaecology",
+      "qualifications": "MBBS, MCPS, DGO",
+      "chambers": [
+        {
+          "hospital": "Eastern Medical College & Hospital",
+          "city": "Cumilla",
+          "area": "Kabila, Burichang",
+          "days": "",
+          "time": "",
+          "phone": "+8801733559488"
+        }
+      ],
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.K Azad",
+      "specialty": "Orthopaedics",
+      "qualifications": "MBBS, D-Ortho",
+      "chambers": [
+        {
+          "hospital": "Cumilla Medical College Hospital",
+          "city": "Cumilla",
+          "area": "Kuchaitoli",
+          "days": "",
+          "time": "",
+          "phone": "081-65401"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/cumilla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.N.M Jane Alam",
+      "specialty": "General & Laparoscopic Surgery",
+      "qualifications": "MBBS, BCS (Health), FCPS (Surgery)",
+      "chambers": [
+        {
+          "hospital": "Cumilla Medical College Hospital",
+          "city": "Cumilla",
+          "area": "Kuchaitoli",
+          "days": "",
+          "time": "",
+          "phone": "081-65401"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/cumilla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Abu Mohammad",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (DMC), BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Cumilla Medical College Hospital",
+          "city": "Cumilla",
+          "area": "Kuchaitoli",
+          "days": "",
+          "time": "",
+          "phone": "081-65401"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/cumilla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Masum Kabir",
+      "specialty": "Orthopaedics & Trauma",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Saturday to Thursday; Friday",
+          "time": "11 am to 1 pm and 4 pm to 8 pm (Sat-Thu); 10 am to 1 pm (Fri)",
+          "phone": "09652-865540"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kawsar Uddin Soaib",
+      "specialty": "General Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Sunday to Thursday",
+          "time": "4 pm to 7 pm",
+          "phone": "09652-865540"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Abdul Motin",
+      "specialty": "Medicine & Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Saturday to Thursday; Friday",
+          "time": "7 pm to 9 pm (Sat-Thu); 10 am to 1 pm (Fri)",
+          "phone": "09652-865540"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Nurul Absar (Mamun)",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Every day except Thursday",
+          "time": "4 pm to 7 pm",
+          "phone": "09652-865540"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Farjana Jesmin (Ratna)",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Every day",
+          "time": "4 pm to 7 pm",
+          "phone": "09652-865540"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Mosharrof Hossain",
+      "specialty": "ENT",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Sunday, Tuesday, Thursday; Friday",
+          "time": "5 pm to 7 pm (Sun, Tue, Thu); 10 am to 12 pm (Fri)",
+          "phone": "09652-865540"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asst. Prof. Dr. Kamrun Nahar (Roli)",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Thursday",
+          "time": "3 pm to 9 pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Asif Uddin",
+      "specialty": "ENT",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Saturday to Thursday",
+          "time": "3 pm to 5 pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Piyas Kanti Paul",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Saturday to Thursday",
+          "time": "3 pm to 9 pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Jannatul Ferdous",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Saturday to Thursday",
+          "time": "4:30 pm to 6 pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Iqbal Hossain",
+      "specialty": "Orthopaedics & Trauma Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Saturday to Thursday",
+          "time": "1 pm to 3 pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}

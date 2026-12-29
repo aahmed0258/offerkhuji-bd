@@ -1,0 +1,2399 @@
+{
+  "generatedAt": "2026-12-29 02:09 (Asia/Dhaka)",
+  "note": "Brand audit 2026-12-29: brands missed/0-offer vs existing collector JSONs (170 shops with offers). Robots respected; no bypass. Offers = real old>new + photo + deep link only; tiles = no-discount link-out entries.",
+  "existingShopsWithOffers": 144,
+  "offers": [
+    {
+      "shopName": "ILLIYEEN",
+      "brand": "ILLIYEEN",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "ILLIYEEN Legends Panjabi (LB262068)",
+      "oldPrice": 4950,
+      "newPrice": 1499,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ilyn.global/bd/en/p/legends-panjabi-LB262068",
+      "imageUrl": "https://d3j1z37yk0dbyk.cloudfront.net/media/images/2026/08/lb262068__4_5__20260818063153693_medium.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "ILLIYEEN",
+      "brand": "ILLIYEEN",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "ILLIYEEN Legends Panjabi (LB262050)",
+      "oldPrice": 4950,
+      "newPrice": 1499,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ilyn.global/bd/en/p/legends-panjabi-LB262050",
+      "imageUrl": "https://d3j1z37yk0dbyk.cloudfront.net/media/images/lb262050__4_5__20260115061335551_width_600.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "ILLIYEEN",
+      "brand": "ILLIYEEN",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "ILLIYEEN Legends Panjabi (LB262084)",
+      "oldPrice": 4950,
+      "newPrice": 1499,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ilyn.global/bd/en/p/legends-panjabi-LB262084",
+      "imageUrl": "https://d3j1z37yk0dbyk.cloudfront.net/media/images/lb262084__4_5__20260115061544989_width_600.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "ILLIYEEN",
+      "brand": "ILLIYEEN",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "ILLIYEEN Legends Panjabi (LB262006)",
+      "oldPrice": 4950,
+      "newPrice": 1499,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ilyn.global/bd/en/p/legends-panjabi-LB262006",
+      "imageUrl": "https://d3j1z37yk0dbyk.cloudfront.net/media/images/2026/07/lb262006__4_5__20260706062812390_medium.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "ILLIYEEN",
+      "brand": "ILLIYEEN",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "ILLIYEEN Legends Panjabi (LB262005)",
+      "oldPrice": 4950,
+      "newPrice": 1499,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ilyn.global/bd/en/p/legends-panjabi-LB262005",
+      "imageUrl": "https://d3j1z37yk0dbyk.cloudfront.net/media/images/2026/07/lb262005__4_5__20260706062525014_medium.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "ILLIYEEN",
+      "brand": "ILLIYEEN",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "ILLIYEEN Sahara Panjabi (267032)",
+      "oldPrice": 9950,
+      "newPrice": 2999,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ilyn.global/bd/en/p/sahara-panjabi-267032",
+      "imageUrl": "https://d3j1z37yk0dbyk.cloudfront.net/media/images/267032__4_5__20250902063639259_width_600.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "ILLIYEEN",
+      "brand": "ILLIYEEN",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "ILLIYEEN Legends Panjabi (LB262049)",
+      "oldPrice": 4950,
+      "newPrice": 1499,
+      "discountPercent": 70,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ilyn.global/bd/en/p/legends-panjabi-LB262049",
+      "imageUrl": "https://d3j1z37yk0dbyk.cloudfront.net/media/images/lb262049__4_5__20260115061332151_width_600.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "ILLIYEEN",
+      "brand": "ILLIYEEN",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "ILLIYEEN Velvet Edition Sahara Panjabi (277066)",
+      "oldPrice": 9450,
+      "newPrice": 2999,
+      "discountPercent": 68,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://ilyn.global/bd/en/p/sahara-panjabi-277066",
+      "imageUrl": "https://d3j1z37yk0dbyk.cloudfront.net/media/images/277066__4_5__20260314063700749_width_600.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Dorjibari",
+      "brand": "Dorjibari",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Dress",
+      "title": "Dorjibari Coat:Semi Fit_Solid-Slub_108#1",
+      "oldPrice": 4590,
+      "newPrice": 2295,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.dorjibari.com.bd/products/coat-semi-fit_solid-slub_108-1",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0650/4605/3047/files/01_b6e47138-d759-49ce-8ae0-3d969ab0e78d.jpg?v=1729505741",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Dorjibari",
+      "brand": "Dorjibari",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Jacket",
+      "title": "Dorjibari Sweater:Full Sleeve_Semi Fit_Solid_124#2",
+      "oldPrice": 1290,
+      "newPrice": 645,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.dorjibari.com.bd/products/sweater-full-sleeve_semi-fit_check_124-2",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0650/4605/3047/files/1_63cc25df-954d-41b2-be47-a1de6a10fae2.jpg?v=1731755830",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Dorjibari",
+      "brand": "Dorjibari",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Jacket",
+      "title": "Dorjibari Sweater:Full Sleeve_Semi Fit_Solid_122#1",
+      "oldPrice": 1590,
+      "newPrice": 795,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.dorjibari.com.bd/products/sweater-full-sleeve_semi-fit_solid_122-1",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0650/4605/3047/files/01_ea489bc2-bc63-4d93-889f-f31d897c3886.jpg?v=1728995939",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Dorjibari",
+      "brand": "Dorjibari",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Jacket",
+      "title": "Dorjibari Streetwear Jacket:Full Sleeve_Semi Fit_Check_105#2",
+      "oldPrice": 2290,
+      "newPrice": 1145,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://www.dorjibari.com.bd/products/streetwear-jacket-full-sleeve_semi-fit_check_105-2",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0650/4605/3047/files/01_6cfbfdcd-e9e2-47b3-850d-e53de61e382f.jpg?v=1763032527",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Peplos",
+      "brand": "Peplos",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Shirt",
+      "title": "Peplos Cuban Unisex Shirt 001 Grape",
+      "oldPrice": 1050,
+      "newPrice": 600,
+      "discountPercent": 43,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://peplos.shop/product/cuban-unisex-shirt-001-grape/",
+      "imageUrl": "https://peplos.shop/wp-content/uploads/2026/03/DSC00975-300x300.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Peplos",
+      "brand": "Peplos",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Shirt",
+      "title": "Peplos Cuban Unisex Shirt 001 Banana",
+      "oldPrice": 1050,
+      "newPrice": 600,
+      "discountPercent": 43,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://peplos.shop/product/cuban-unisex-shirt-001-banana/",
+      "imageUrl": "https://peplos.shop/wp-content/uploads/2026/03/DSC00986-300x300.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Peplos",
+      "brand": "Peplos",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Dress",
+      "title": "Peplos Pant 002 Black (Unisex)",
+      "oldPrice": 1250,
+      "newPrice": 850,
+      "discountPercent": 32,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://peplos.shop/product/pant-002-black-unisex/",
+      "imageUrl": "https://peplos.shop/wp-content/uploads/2025/12/retouch_20260329022731921-300x300.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Peplos",
+      "brand": "Peplos",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Dress",
+      "title": "Peplos Pant 002 Navy Blue (Unisex)",
+      "oldPrice": 1250,
+      "newPrice": 850,
+      "discountPercent": 32,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://peplos.shop/product/pant-002-navy-blue-unisex/",
+      "imageUrl": "https://peplos.shop/wp-content/uploads/2025/12/retouch_20260329022857571-300x300.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Peplos",
+      "brand": "Peplos",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Dress",
+      "title": "Peplos Pant 002 Sky Blue (Unisex)",
+      "oldPrice": 1250,
+      "newPrice": 850,
+      "discountPercent": 32,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://peplos.shop/product/pant-002-sky-blue-unisex/",
+      "imageUrl": "https://peplos.shop/wp-content/uploads/2025/12/retouch_20260329022414791-300x300.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Peplos",
+      "brand": "Peplos",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Shoes",
+      "title": "Peplos Bootcut pant 004 (baige)",
+      "oldPrice": 980,
+      "newPrice": 750,
+      "discountPercent": 23,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://peplos.shop/product/bootcut-pant-004-baige/",
+      "imageUrl": "https://peplos.shop/wp-content/uploads/2026/03/DSC00606-300x300.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Peplos",
+      "brand": "Peplos",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Shoes",
+      "title": "Peplos Bootcut pant 004 (black)",
+      "oldPrice": 980,
+      "newPrice": 750,
+      "discountPercent": 23,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://peplos.shop/product/bootcut-pant-004-black/",
+      "imageUrl": "https://peplos.shop/wp-content/uploads/2026/03/DSC00601-300x300.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Peplos",
+      "brand": "Peplos",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Shoes",
+      "title": "Peplos Bootcut pant 004 (brown)",
+      "oldPrice": 980,
+      "newPrice": 750,
+      "discountPercent": 23,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://peplos.shop/product/bootcut-pant-004-brown/",
+      "imageUrl": "https://peplos.shop/wp-content/uploads/2026/03/DSC00627-300x300.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "iStock BD",
+      "brand": "iStock BD",
+      "segment": "gadget",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Smartphone",
+      "title": "iStock BD iPhone 15",
+      "oldPrice": 87000,
+      "newPrice": 81990,
+      "discountPercent": 6,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://istockbd.com/products/iphone-15-price-in-bd",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0471/6039/3896/files/iPhone15.jpg?v=1797885793",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "iStock BD",
+      "brand": "iStock BD",
+      "segment": "gadget",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Gadget",
+      "title": "iStock BD MacBook Pro M5 Pro and M5 Max 14-inch",
+      "oldPrice": 334999,
+      "newPrice": 319990,
+      "discountPercent": 4,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://istockbd.com/products/macbook-pro-14-inch-m5-pro-and-m5-max",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0471/6039/3896/files/MacBook-Pro-14-inch-M5-Pro-M5-Max.webp?v=1797885970",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit collector: robots-checked public page/feed, old>new price pair with photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "OpticoBD",
+      "brand": "OpticoBD",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Accessories",
+      "title": "OpticoBD Miu Miu Frosted White Transparent Wood Texture Eyeglasses",
+      "oldPrice": 999,
+      "newPrice": 799,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://opticobd.com/product/miu-miu-frosted-white-transparent-wood-texture-eyeglasses/",
+      "imageUrl": "https://media.opticobd.com/wp-content/uploads/2026/05/Miu-Miu-Frosted-White-Transparent-Wood-Texture-Eyeglasses-3-1000x1000.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "OpticoBD",
+      "brand": "OpticoBD",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Accessories",
+      "title": "OpticoBD Classic Rectangular Wooden Grey Transparent",
+      "oldPrice": 1199,
+      "newPrice": 799,
+      "discountPercent": 33,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://opticobd.com/product/classic-rectangular-wooden-grey-transparent/",
+      "imageUrl": "https://media.opticobd.com/wp-content/uploads/2026/06/OpticoBD-20-1000x1000.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "OpticoBD",
+      "brand": "OpticoBD",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Accessories",
+      "title": "OpticoBD Silhouette Classic Silver Rimless Eyeglasses",
+      "oldPrice": 999,
+      "newPrice": 699,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://opticobd.com/product/silhouette-classic-silver-rimless-eyeglasses/",
+      "imageUrl": "https://media.opticobd.com/wp-content/uploads/2026/05/Silhouette-Classic-Silver-Rimless-Eyeglasses-1-1000x1000-3-1000x1000.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "OpticoBD",
+      "brand": "OpticoBD",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Accessories",
+      "title": "OpticoBD TomFord Black Bold Rectangular Eyeglasses",
+      "oldPrice": 999,
+      "newPrice": 799,
+      "discountPercent": 20,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://opticobd.com/product/tomford-black-bold-rectangular-eyeglasses/",
+      "imageUrl": "https://media.opticobd.com/wp-content/uploads/2026/05/TomFord-Black-Bold-Rectangular-Eyeglasses-2-1000x1000.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "OpticoBD",
+      "brand": "OpticoBD",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Accessories",
+      "title": "OpticoBD Silhouette Classic Rimless Black Eyeglasses",
+      "oldPrice": 999,
+      "newPrice": 699,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://opticobd.com/product/silhouette-classic-rimless-black-eyeglasses/",
+      "imageUrl": "https://media.opticobd.com/wp-content/uploads/2026/05/Silhouette-Classic-Rimless-Black-Eyeglasses-1-1000x1000-3-1000x1000.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "OpticoBD",
+      "brand": "OpticoBD",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Accessories",
+      "title": "OpticoBD 6704 Silhouette Brown Rimless Rectangular Eyewear Frame",
+      "oldPrice": 1035,
+      "newPrice": 690,
+      "discountPercent": 33,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://opticobd.com/product/6704-silhouette-brown-rimless-rectangular-eyewear-frame/",
+      "imageUrl": "https://media.opticobd.com/wp-content/uploads/2026/09/Silhouette-6704-Brown-Rimless-Rectangle-Prescription-Eyeglasses-Frame_4-1000x1000.png",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "OpticoBD",
+      "brand": "OpticoBD",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Accessories",
+      "title": "OpticoBD Square Gentle Monster Silver & Translucent Grey Frame",
+      "oldPrice": 999,
+      "newPrice": 750,
+      "discountPercent": 25,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://opticobd.com/product/square-gentle-monster-silver-translucent-grey-frame/",
+      "imageUrl": "https://media.opticobd.com/wp-content/uploads/2026/09/Gentle-Monster-Silver-Translucent-Grey-Square-Sunglasses_5-1000x1000.png",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Emart Skincare",
+      "brand": "Emart Skincare",
+      "segment": "beauty",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Beauty & Personal Care",
+      "title": "Emart Skincare Neutrogena T/Gel 2-In-1 Anti Dandruff Shampoo & Conditioner 250ml",
+      "oldPrice": 2390,
+      "newPrice": 2090,
+      "discountPercent": 13,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://e-mart.com.bd/shop/neutrogena-t-gel-2-in-1-anti-dandruff-shampoo-conditioner-250ml/",
+      "imageUrl": "https://e-mart.com.bd/wp-content/uploads/2026/12/neutrogena.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Emart Skincare",
+      "brand": "Emart Skincare",
+      "segment": "beauty",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Beauty & Personal Care",
+      "title": "Emart Skincare Neutrogena T/Gel Dry Hair Anti Dandruff Shampoo 150ml",
+      "oldPrice": 2650,
+      "newPrice": 1799,
+      "discountPercent": 32,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://e-mart.com.bd/shop/neutrogena-t-gel-dry-hair-anti-dandruff-shampoo-150ml/",
+      "imageUrl": "https://e-mart.com.bd/wp-content/uploads/2026/12/d7d73421-141c-4f81-b83b-d6f2273384fd.png",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Emart Skincare",
+      "brand": "Emart Skincare",
+      "segment": "beauty",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Beauty & Personal Care",
+      "title": "Emart Skincare Neutrogena T/Gel Anti-Dandruff Dry Scalp Shampoo 250ml",
+      "oldPrice": 2390,
+      "newPrice": 1990,
+      "discountPercent": 17,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://e-mart.com.bd/shop/neutrogena-t-gel-anti-dandruff-dry-scalp-shampoo-250ml/",
+      "imageUrl": "https://e-mart.com.bd/wp-content/uploads/2026/12/neutrogena-t-gel-anti-dandruff-dry-scalp-shampoo.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Emart Skincare",
+      "brand": "Emart Skincare",
+      "segment": "beauty",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Beauty & Personal Care",
+      "title": "Emart Skincare PAULAS CHOICE Skin Perfecting 2% BHA Liquid Exfoliant 118ml",
+      "oldPrice": 5200,
+      "newPrice": 4990,
+      "discountPercent": 4,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://e-mart.com.bd/shop/paulas-choice-skin-perfecting-2-bha-liquid-exfoliant-118ml/",
+      "imageUrl": "https://e-mart.com.bd/wp-content/uploads/2022/04/Paulas-Choice-Skin-Perfecting-2-BHA-Liquid-Exfoliant-dhaka-bangladesh-apothecary.jpg",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Emart Skincare",
+      "brand": "Emart Skincare",
+      "segment": "beauty",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Beauty & Personal Care",
+      "title": "Emart Skincare SKIN1004 Madagascar Centella Hyalu-Cica Sleeping Pack 30ml",
+      "oldPrice": 650,
+      "newPrice": 487,
+      "discountPercent": 25,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://e-mart.com.bd/shop/skin1004-madagascar-centella-hyalu-cica-sleeping-pack-30ml/",
+      "imageUrl": "https://e-mart.com.bd/wp-content/uploads/2026/07/skin1004-hyalu-cica-sleeping-pack-30ml_72.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page/embedded feed, old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Texmart",
+      "brand": "Texmart",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "Texmart Zaviyar Premium Panjabi (25083 Mauve)",
+      "oldPrice": 3450,
+      "newPrice": 2415,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://texmart.store/zaviyar-premium-panjabi-mauve-3/",
+      "imageUrl": "https://texmart.store/wp-content/uploads/2022/09/48-H-Logo-badge.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page (texmart.store/all/products/man-sale), old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Texmart",
+      "brand": "Texmart",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "Texmart Zaviyar Premium Panjabi (25083 Sapphire)",
+      "oldPrice": 3450,
+      "newPrice": 2415,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://texmart.store/zaviyar-premium-panjabi-sapphire/",
+      "imageUrl": "https://texmart.store/wp-content/uploads/2022/09/48-H-Logo-badge.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page (texmart.store/all/products/man-sale), old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Texmart",
+      "brand": "Texmart",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "Texmart Zaviyar Premium Panjabi (25083 Coconut)",
+      "oldPrice": 3450,
+      "newPrice": 2415,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://texmart.store/zaviyar-premium-panjabi-coconut-4/",
+      "imageUrl": "https://texmart.store/wp-content/uploads/2022/09/48-H-Logo-badge.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page (texmart.store/all/products/man-sale), old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Texmart",
+      "brand": "Texmart",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "Texmart Zaviyar Premium Panjabi (25044 Deep Green)",
+      "oldPrice": 3600,
+      "newPrice": 2520,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://texmart.store/zaviyar-premium-panjabi-deep-green/",
+      "imageUrl": "https://texmart.store/wp-content/uploads/2022/09/48-H-Logo-badge.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page (texmart.store/all/products/man-sale), old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Texmart",
+      "brand": "Texmart",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "Texmart Zaviyar Premium Panjabi (25044 Dark purple)",
+      "oldPrice": 3600,
+      "newPrice": 2520,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://texmart.store/zaviyar-premium-panjabi-dark-purple/",
+      "imageUrl": "https://texmart.store/wp-content/uploads/2022/09/48-H-Logo-badge.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page (texmart.store/all/products/man-sale), old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Texmart",
+      "brand": "Texmart",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "Texmart Zaviyar Premium Panjabi (25044 Chocolate)",
+      "oldPrice": 3600,
+      "newPrice": 2520,
+      "discountPercent": 30,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://texmart.store/zaviyar-premium-panjabi-chocolate-5/",
+      "imageUrl": "https://texmart.store/wp-content/uploads/2022/09/48-H-Logo-badge.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page (texmart.store/all/products/man-sale), old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Texmart",
+      "brand": "Texmart",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "Texmart Occult Ethnic Club Panjabi (25188 Periwinkle)",
+      "oldPrice": 2480,
+      "newPrice": 1240,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://texmart.store/occult-ethnic-club-panjabi-periwinkle/",
+      "imageUrl": "https://texmart.store/wp-content/uploads/2022/09/48-H-Logo-badge.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page (texmart.store/all/products/man-sale), old>new + photo + deep link",
+      "isReal": true
+    },
+    {
+      "shopName": "Texmart",
+      "brand": "Texmart",
+      "segment": "fashion",
+      "city": "Online",
+      "area": "Online shop / nationwide outlets",
+      "category": "Panjabi",
+      "title": "Texmart Occult Ethnic Club Panjabi (25188 Oat)",
+      "oldPrice": 2480,
+      "newPrice": 1240,
+      "discountPercent": 50,
+      "validFrom": null,
+      "validTo": null,
+      "sourceType": "Website",
+      "sourceUrl": "https://texmart.store/occult-ethnic-club-panjabi-oat/",
+      "imageUrl": "https://texmart.store/wp-content/uploads/2022/09/48-H-Logo-badge.webp",
+      "conditions": "দাম ও মেয়াদ shop-এর page-এ যাচাই করুন। +VAT প্রযোজ্য হতে পারে।",
+      "lastChecked": "2026-12-29 02:09 (Asia/Dhaka)",
+      "method": "brand-audit supplement: robots-checked public sale page (texmart.store/all/products/man-sale), old>new + photo + deep link",
+      "isReal": true
+    }
+  ],
+  "tiles": [
+    {
+      "name": "Aarong",
+      "segment": "fashion",
+      "website": "https://www.aarong.com/",
+      "note": "BRAC ethnic/lifestyle; JS-rendered previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Yellow",
+      "segment": "fashion",
+      "website": "https://www.yellowclothing.net/",
+      "note": "Beximco; Shopify, 50-off collection previously had no compare-at. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Rise",
+      "segment": "fashion",
+      "website": "https://www.rise-brand.com/",
+      "note": "Shopify sale collection empty previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Cats Eye",
+      "segment": "fashion",
+      "website": "https://catseye.com.bd/",
+      "note": "Menswear since 1980; robots disallowed product paths previously. robots.txt HTTP 403 - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Easy Fashion",
+      "segment": "fashion",
+      "website": "https://easyfashion.com.bd/",
+      "note": "Budget menswear. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Anjan's",
+      "segment": "fashion",
+      "website": "https://www.anjans.com/",
+      "note": "Ethnic; 403 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Mbrella",
+      "segment": "fashion",
+      "website": "https://www.mbrellabd.com/",
+      "note": "Mondol Group, 27 stores claimed; panjabi 20-40% off posts. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Deshal",
+      "segment": "fashion",
+      "website": "https://deshal.net/",
+      "note": "Minimalist ethnic. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Rang Bangladesh",
+      "segment": "fashion",
+      "website": "https://www.rang-bd.com/",
+      "note": "Festive deshi wear; JS collections previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Noir",
+      "segment": "fashion",
+      "website": "https://noirbd.com/",
+      "note": "Premium menswear; JS previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Aranya",
+      "segment": "fashion",
+      "website": "https://www.aranya.com.bd/",
+      "note": "Craft/ethnic; JS shell previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Sadakalo",
+      "segment": "fashion",
+      "website": "http://sadakalo.net/",
+      "note": "Black-white ethnic; origin down previously. robots.txt HTTP 523 - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Jatra",
+      "segment": "fashion",
+      "website": "https://www.jatrabangladesh.com/",
+      "note": "Ethnic/craft; JS previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Nogordola",
+      "segment": "fashion",
+      "website": "http://www.nogordolabd.com/",
+      "note": "Ethnic; fetch failed previously. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "NogorPolli",
+      "segment": "fashion",
+      "website": "https://www.nogorpolli.com/",
+      "note": "Ladies dress. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Grameen Uniqlo",
+      "segment": "fashion",
+      "website": "https://www.grameenuniqlo.com/",
+      "note": "Verify still operating. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Menz Klub",
+      "segment": "fashion",
+      "website": "https://www.menzklub.com/",
+      "note": "Menswear; fetch failed previously. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Mens World",
+      "segment": "fashion",
+      "website": "https://mensworld.com.bd/",
+      "note": "Menswear online. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Artisan Outfitters",
+      "segment": "fashion",
+      "website": "https://theartisanclothing.com/",
+      "note": "Menswear; fetch failed previously. robots.txt unreachable (TimeoutError) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Westecs",
+      "segment": "fashion",
+      "website": "http://westecs.com/",
+      "note": "Fashion; fetch failed previously. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Lavender",
+      "segment": "fashion",
+      "website": "https://www.lavenderbd.com/",
+      "note": "Fashion house. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Nabila",
+      "segment": "fashion",
+      "website": "http://www.nabila.com.bd/",
+      "note": "Boutique/ladies. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Adjective",
+      "segment": "fashion",
+      "website": "https://adjectivebd.com/",
+      "note": "Khulna fashion; 403 previously. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Raw Nation",
+      "segment": "fashion",
+      "website": "https://www.rawnation.net/",
+      "note": "Premium casual; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Plus Point",
+      "segment": "fashion",
+      "website": "https://pluspoint.com.bd/",
+      "note": "Menswear 30+ outlets claimed; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Top Ten Mart",
+      "segment": "fashion",
+      "website": "https://toptenmartltd.com/",
+      "note": "Family fashion; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "HOOR",
+      "segment": "fashion",
+      "website": "https://hoor.com.bd/",
+      "note": "Women ethnic, Jamuna Group; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Fascino",
+      "segment": "fashion",
+      "website": "https://www.fascinobd.com/",
+      "note": "Womenswear; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Tangail Saree Kutir",
+      "segment": "fashion",
+      "website": "https://www.tskbd.com/",
+      "note": "Saree since 1982; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Gorur Ghash",
+      "segment": "fashion",
+      "website": "https://gorurghash.com/",
+      "note": "Unisex casual online; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Orange Lifestyle",
+      "segment": "fashion",
+      "website": "https://orangelifestyle.com.bd/",
+      "note": "Lifestyle fashion; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Shordindu",
+      "segment": "fashion",
+      "website": "https://shordindu.com.bd/",
+      "note": "Fashion; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Baby Shop Limited",
+      "segment": "fashion",
+      "website": "https://babyshopltd.com/",
+      "note": "Kids/baby chain; flat 50% posts (Aug-Sep 2026). Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Hello Junior",
+      "segment": "fashion",
+      "website": "https://hellojunior.com.bd/",
+      "note": "Baby/kids/mother online shop, offers/deals claimed. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Bay Emporium",
+      "segment": "fashion",
+      "website": "https://www.amarbay.com/",
+      "note": "~22 branches; season sale 40-60% claimed Dec 2026 (missing-shops.csv). Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Orion Footwear",
+      "segment": "fashion",
+      "website": "https://orionfootwearltd.com/",
+      "note": "~30 outlets; flat 25-70% promoted. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Walkar Footwear",
+      "segment": "fashion",
+      "website": "https://walkarfootwear.com/",
+      "note": "PRAN-RFL, ~70 outlets; online via Othoba per search. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Leatherex",
+      "segment": "fashion",
+      "website": "https://www.leatherex-fashion.com/",
+      "note": "Leather shoes/bags; flat 30% promoted. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Footloose BD",
+      "segment": "fashion",
+      "website": "https://footloosebd.com/",
+      "note": "Women leather footwear. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Jennys Shoes",
+      "segment": "fashion",
+      "website": "https://jennysshoesltd.com/",
+      "note": "Footwear brand (UNB list). Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Fortuna Footwear",
+      "segment": "fashion",
+      "website": "https://fortunabangladesh.com/",
+      "note": "~15 stores claimed (UNB list). Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Pegasus Shoes",
+      "segment": "fashion",
+      "website": "https://www.pegasusshoes.com.bd/",
+      "note": "Manufacturer; verify retail offers. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Walton Plaza",
+      "segment": "electronics",
+      "website": "https://waltonplaza.com.bd/",
+      "note": "Walton B2C shop; blocked previously. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Singer BD",
+      "segment": "electronics",
+      "website": "https://www.singerbd.com/",
+      "note": "Blocked at robots previously. robots.txt HTTP 403 - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Vision",
+      "segment": "electronics",
+      "website": "https://vision.com.bd/",
+      "note": "PRAN-RFL electronics; no old>new previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "RFL Best Buy",
+      "segment": "electronics",
+      "website": "https://rflbestbuy.com/",
+      "note": "RFL retail; Winter Fest flat 50% selected (Nov 2026, expired). Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Best Electronics",
+      "segment": "electronics",
+      "website": "https://www.bestelectronics.com.bd/",
+      "note": "Zaman Group multi-brand; blocked previously. robots.txt HTTP 403 - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Sony Rangs",
+      "segment": "electronics",
+      "website": "https://shop.rangs.com.bd/",
+      "note": "Sony/LG distributor shop; single price previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Marcel",
+      "segment": "electronics",
+      "website": "https://www.marcelbd.com/",
+      "note": "Walton Group brand; no old>new previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Butterfly (LG)",
+      "segment": "electronics",
+      "website": "https://www.butterflygroupbd.com/",
+      "note": "LG distributor. robots.txt HTTP 403 - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Fair Electronics",
+      "segment": "electronics",
+      "website": "https://fairelectronics.com.bd/",
+      "note": "Samsung manufacturer BD; blocked previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Esquire Electronics",
+      "segment": "electronics",
+      "website": "https://esquireelectronicsltd.com/",
+      "note": "Sharp/General distributor; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Miyako",
+      "segment": "electronics",
+      "website": "https://miyako.com.bd/",
+      "note": "Kitchen/home appliances; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Super Star (SSG)",
+      "segment": "electronics",
+      "website": "https://ssgeshop.com/",
+      "note": "Lighting/fans/electrical e-shop; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Haier BD",
+      "segment": "electronics",
+      "website": "https://www.haier.com/bd/",
+      "note": "Official brand site, sales via partners. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Ryans Computers",
+      "segment": "gadget",
+      "website": "https://www.ryans.com/",
+      "note": "Computer chain (ryans.com). Robots now Allow:/ but homepage returned HTTP 403 to collector 2026-12-29 - not bypassed; link-out tile only."
+    },
+    {
+      "name": "Techland BD",
+      "segment": "gadget",
+      "website": "https://www.techlandbd.com/",
+      "note": "Year End Winter Mega Sale 15-31 Dec 2026 (official offers page indexed). robots.txt HTTP 403 - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Sumash Tech",
+      "segment": "gadget",
+      "website": "https://www.sumashtech.com/",
+      "note": "Phone/gadget chain; robots 403 previously. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Kry International",
+      "segment": "gadget",
+      "website": "https://kryinternational.com/",
+      "note": "Phone/gadget chain; JS previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "UCC",
+      "segment": "gadget",
+      "website": "https://www.ucc.com.bd/",
+      "note": "Computer/gaming; latest-offer page. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Smart Technologies",
+      "segment": "gadget",
+      "website": "https://www.smartbd.com/",
+      "note": "ICT distributor/retail; connection reset previously. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "PC House",
+      "segment": "gadget",
+      "website": "https://www.pchouse.com.bd/",
+      "note": "Computer chain Multiplan/IDB/Elephant Road. robots.txt HTTP 403 - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Computer Mania BD",
+      "segment": "gadget",
+      "website": "https://www.computermania.com.bd/",
+      "note": "Computer chain, Chattogram flagship. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "PCB Store",
+      "segment": "gadget",
+      "website": "https://pcbstore.com.bd/",
+      "note": "PC builder store Mirpur; e-commerce launched Jan 2026 per site. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Binary Logic",
+      "segment": "gadget",
+      "website": "https://www.binarylogic.com.bd/",
+      "note": "Computer shop; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Gadget Kingdom",
+      "segment": "gadget",
+      "website": "https://gadgetkingdom.com/",
+      "note": "Gadget shop; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Mobile Club BD",
+      "segment": "gadget",
+      "website": "https://www.mobileclub.com.bd/",
+      "note": "Mobile shop; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Hatil",
+      "segment": "furniture",
+      "website": "https://hatil.com/",
+      "note": "Furniture chain; no old>new previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Nadia Furniture",
+      "segment": "furniture",
+      "website": "https://www.nadiafurniture.com/",
+      "note": "Furniture; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Akhtar Furnishers",
+      "segment": "furniture",
+      "website": "https://akhtar.com.bd/",
+      "note": "Furniture; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Partex Furniture",
+      "segment": "furniture",
+      "website": "https://www.partexfurniture.com/",
+      "note": "Furniture; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Regal Furniture",
+      "segment": "furniture",
+      "website": "https://regalfurniturebd.com/",
+      "note": "RFL furniture; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Navana Furniture",
+      "segment": "furniture",
+      "website": "https://www.navanafurniture.com/",
+      "note": "Furniture; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "ISHO",
+      "segment": "furniture",
+      "website": "https://www.isho.com/",
+      "note": "Furniture/home; blocked previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "JMG Furniture",
+      "segment": "furniture",
+      "website": "https://jmg.furniture/",
+      "note": "Furniture; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Living Room",
+      "segment": "furniture",
+      "website": "https://livingroombd.com/",
+      "note": "Bedding/decor; blocked previously. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Diamond World",
+      "segment": "jewellery",
+      "website": "https://www.diamondworldltd.com/",
+      "note": "Gold/diamond chain; bKash up to Tk1,000 off till 31 Dec 2026 (press). Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Amin Jewellers",
+      "segment": "jewellery",
+      "website": "https://aminjewellers.com/",
+      "note": "Since 1966; bKash up to Tk1,000 off till 31 Dec 2026 (press). robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Apan Jewellers",
+      "segment": "jewellery",
+      "website": "https://www.apanjewellers.com.bd/",
+      "note": "Gold/diamond chain, 7 Dhaka branches; site under construction per directory; bKash offer till 31 Dec 2026. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Al-Amin Jewellers",
+      "segment": "jewellery",
+      "website": "https://www.alaminjewellers.com/",
+      "note": "Gold jewellery online (separate from Amin Jewellers). Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Bagdoom",
+      "segment": "ecommerce",
+      "website": "https://www.bagdoom.com/",
+      "note": "Marketplace lifestyle/fashion; status verify. robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "PriyoShop",
+      "segment": "ecommerce",
+      "website": "https://priyoshop.com/",
+      "note": "Now B2B retailer marketplace per earlier check. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Meena Bazar",
+      "segment": "superstore",
+      "website": "https://www.meenabazar.com.bd/",
+      "note": "Superstore chain; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Unimart",
+      "segment": "superstore",
+      "website": "https://unimart.online/",
+      "note": "Superstore; 0 previously. Currently no verifiable discount collected (no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only); link-out tile - check website/Facebook for current offers."
+    },
+    {
+      "name": "Chaldal",
+      "segment": "superstore",
+      "website": "https://chaldal.com/",
+      "note": "Online grocery; tile/affiliate route previously. robots.txt unreachable (TimeoutError) - skipped, not bypassed; link-out tile only, no offers extracted."
+    },
+    {
+      "name": "Moment Fashion",
+      "segment": "fashion",
+      "website": "https://momentfashion.com.bd/",
+      "note": "Category pages show old>new (e.g. hijab 750->500) but no product deep links in fetched HTML - tile only, not published as product offers."
+    },
+    {
+      "name": "Flora Beauty",
+      "segment": "beauty",
+      "website": "https://florabeauty.com.bd/",
+      "note": "Skincare/makeup online shop since Sep 2026, 250+ brands claimed; JS-rendered, no old>new pair in fetched HTML - tile only."
+    },
+    {
+      "name": "Nine Optic",
+      "segment": "fashion",
+      "website": "https://nineoptic.com/",
+      "note": "Eyewear since 2017; up to 70% off frames + 20% off shades claimed on homepage (search 2026-12-29); JS, no verifiable product pair extracted - tile only."
+    }
+  ],
+  "siteReport": {
+    "ILLIYEEN": {
+      "website": "https://ilyn.global/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow: | www.ilyn.global robots Disallow:/ respected (not fetched); apex allow-all",
+      "pagesFetched": [
+        "https://ilyn.global/bd/en/s/panjabi-65--6358"
+      ],
+      "offers": 8,
+      "status": "worked: 8 offers",
+      "note": "Year End Sale Grand Finale 50-70% (brand FB 2026-12-22); panjabi 65%+ page on apex host; www host robots disallows all - not fetched"
+    },
+    "Aarong": {
+      "website": "https://www.aarong.com/",
+      "segment": "fashion",
+      "robots": "robots read: <!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_",
+      "pagesFetched": [
+        "https://www.aarong.com/bgd"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "BRAC ethnic/lifestyle; JS-rendered previously"
+    },
+    "Yellow": {
+      "website": "https://www.yellowclothing.net/",
+      "segment": "fashion",
+      "robots": "robots read: # Shopify storefront. Public product, collection, page, blog, policy, cart, and localized HTML is crawlable. # Agent instructions: https://www.yellowclothing.ne",
+      "pagesFetched": [
+        "https://www.yellowclothing.net/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Beximco; Shopify, 50-off collection previously had no compare-at"
+    },
+    "Rise": {
+      "website": "https://www.rise-brand.com/",
+      "segment": "fashion",
+      "robots": "robots read: # Shopify storefront. Public product, collection, page, blog, policy, cart, and localized HTML is crawlable. # Agent instructions: https://rise-brand.com/agents",
+      "pagesFetched": [
+        "https://rise-brand.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Shopify sale collection empty previously"
+    },
+    "Cats Eye": {
+      "website": "https://catseye.com.bd/",
+      "segment": "fashion",
+      "robots": "robots.txt HTTP 403 - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt HTTP 403 - skipped, not bypassed"
+    },
+    "Easy Fashion": {
+      "website": "https://easyfashion.com.bd/",
+      "segment": "fashion",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://easyfashion.com.bd/",
+        "https://easyfashion.com.bd/shop/",
+        "https://easyfashion.com.bd/gift-card-offers/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Budget menswear"
+    },
+    "Anjan's": {
+      "website": "https://www.anjans.com/",
+      "segment": "fashion",
+      "robots": "robots read: <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\"> <script nonce=\"u29fnVnJ9XpiF",
+      "pagesFetched": [
+        "https://www.anjans.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Ethnic; 403 previously"
+    },
+    "Dorjibari": {
+      "website": "https://www.dorjibari.com.bd/",
+      "segment": "fashion",
+      "robots": "robots read: # Shopify storefront. Public product, collection, page, blog, policy, cart, and localized HTML is crawlable. # Agent instructions: https://dorjibari.com.bd/agen",
+      "pagesFetched": [
+        "https://dorjibari.com.bd/",
+        "https://dorjibari.com.bd/collections",
+        "https://dorjibari.com.bd/collections/new-year-sale"
+      ],
+      "offers": 4,
+      "status": "worked: 4 offers",
+      "note": "New Year 50% off winter products store+online (brand FB 2026-12-23, from 24 Dec, ~6-7 days)"
+    },
+    "Texmart": {
+      "website": "https://texmart.store/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow: /folder/ User-agent: * Disallow: /wp-admin/ Allow: /wp-admin/admin-ajax.php Sitemap: https://texmartonline.com/sitemap_index.xml User-ag",
+      "pagesFetched": [
+        "https://texmart.store/",
+        "https://texmart.store/all/products/man-sale/",
+        "https://texmart.store/all/products/sale/",
+        "https://texmart.store/monsoon-sale/"
+      ],
+      "offers": 8,
+      "status": "worked (supplement sale page): 8 offers",
+      "note": "Giant Group; Zaviyar panjabi sale prices indexed; old texmartfashion.com 403 previously"
+    },
+    "Mbrella": {
+      "website": "https://www.mbrellabd.com/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow:",
+      "pagesFetched": [
+        "https://www.mbrellabd.com/",
+        "https://www.mbrellabd.com/bgd/promotions",
+        "https://www.mbrellabd.com/bgd/promo-items/winter-sale"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Mondol Group, 27 stores claimed; panjabi 20-40% off posts"
+    },
+    "Deshal": {
+      "website": "https://deshal.net/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Allow: / Disallow: /api/ Disallow: /spike/ User-agent: GPTBot Allow: / Disallow: /api/ Disallow: /spike/ User-agent: OAI-SearchBot Allow: / Disall",
+      "pagesFetched": [
+        "https://deshal.net/",
+        "https://deshal.net/collections"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Minimalist ethnic"
+    },
+    "Rang Bangladesh": {
+      "website": "https://www.rang-bd.com/",
+      "segment": "fashion",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://www.rang-bd.com/",
+        "https://www.rang-bd.com/collections?brand=525",
+        "https://www.rang-bd.com/collections?brand=526",
+        "https://www.rang-bd.com/collections?brand=527"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Festive deshi wear; JS collections previously"
+    },
+    "Noir": {
+      "website": "https://noirbd.com/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: Googlebot User-agent: Slurp User-agent: bingbot Allow: / User-agent: * Allow: / Sitemap: https://noirbd.com/sitemap.xml",
+      "pagesFetched": [
+        "https://noirbd.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Premium menswear; JS previously"
+    },
+    "Aranya": {
+      "website": "https://www.aranya.com.bd/",
+      "segment": "fashion",
+      "robots": "robots read: User-Agent: * Allow: / Disallow: /account/ Disallow: /checkout/ Disallow: /api/ User-Agent: GPTBot User-Agent: ChatGPT-User User-Agent: Google-Extended User-Age",
+      "pagesFetched": [
+        "https://www.aranya.com.bd/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Craft/ethnic; JS shell previously"
+    },
+    "Sadakalo": {
+      "website": "http://sadakalo.net/",
+      "segment": "fashion",
+      "robots": "robots.txt HTTP 523 - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt HTTP 523 - skipped, not bypassed"
+    },
+    "Jatra": {
+      "website": "https://www.jatrabangladesh.com/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow:",
+      "pagesFetched": [
+        "https://www.jatrabangladesh.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Ethnic/craft; JS previously"
+    },
+    "Nogordola": {
+      "website": "http://www.nogordolabd.com/",
+      "segment": "fashion",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "NogorPolli": {
+      "website": "https://www.nogorpolli.com/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow: /wp-content/uploads/wc-logs/ Disallow: /wp-content/uploads/woocommerce_transient_files/ Disallow: /wp-content/uploads/woocommerce_upload",
+      "pagesFetched": [
+        "https://www.nogorpolli.com/",
+        "https://www.nogorpolli.com/shop/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Ladies dress"
+    },
+    "Grameen Uniqlo": {
+      "website": "https://www.grameenuniqlo.com/",
+      "segment": "fashion",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Menz Klub": {
+      "website": "https://www.menzklub.com/",
+      "segment": "fashion",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Mens World": {
+      "website": "https://mensworld.com.bd/",
+      "segment": "fashion",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://mensworld.com.bd/",
+        "https://mensworld.com.bd/shop"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Menswear online"
+    },
+    "Artisan Outfitters": {
+      "website": "https://theartisanclothing.com/",
+      "segment": "fashion",
+      "robots": "robots.txt unreachable (TimeoutError) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (TimeoutError) - skipped, not bypassed"
+    },
+    "Westecs": {
+      "website": "http://westecs.com/",
+      "segment": "fashion",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Lavender": {
+      "website": "https://www.lavenderbd.com/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Allow: / Disallow: /admin Disallow: /api Sitemap: https://lavenderbd.com/sitemap.xml",
+      "pagesFetched": [
+        "https://www.lavenderbd.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Fashion house"
+    },
+    "Nabila": {
+      "website": "http://www.nabila.com.bd/",
+      "segment": "fashion",
+      "robots": "no robots.txt (404)",
+      "pagesFetched": [
+        "http://www.nabila.com.bd/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Boutique/ladies"
+    },
+    "Peplos": {
+      "website": "https://peplos.shop/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow: /wp-content/uploads/wc-logs/ Disallow: /wp-content/uploads/woocommerce_transient_files/ Disallow: /wp-content/uploads/woocommerce_upload",
+      "pagesFetched": [
+        "https://peplos.shop/",
+        "https://peplos.shop/product-category/sale/"
+      ],
+      "offers": 8,
+      "status": "worked: 8 offers",
+      "note": "Jeans-focused; JS previously"
+    },
+    "Adjective": {
+      "website": "https://adjectivebd.com/",
+      "segment": "fashion",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Raw Nation": {
+      "website": "https://www.rawnation.net/",
+      "segment": "fashion",
+      "robots": "no robots.txt (404)",
+      "pagesFetched": [
+        "https://www.rawnation.net/",
+        "https://www.rawnation.net/catalog2/category/puja-sale-men",
+        "https://www.rawnation.net/catalog2/category/puja-sale-women",
+        "https://www.rawnation.net/page2/offers"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Premium casual; 0 previously"
+    },
+    "Plus Point": {
+      "website": "https://pluspoint.com.bd/",
+      "segment": "fashion",
+      "robots": "robots read: # Shopify storefront. Public product, collection, page, blog, policy, cart, and localized HTML is crawlable. # Agent instructions: https://pluspoint.com.bd/agen",
+      "pagesFetched": [
+        "https://pluspoint.com.bd/",
+        "https://pluspoint.com.bd/cdn/shop/t/36/assets/component-discounts.css?v=152760482443307489271779977323"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Menswear 30+ outlets claimed; 0 previously"
+    },
+    "Top Ten Mart": {
+      "website": "https://toptenmartltd.com/",
+      "segment": "fashion",
+      "robots": "robots read: # Shopify storefront. Public product, collection, page, blog, policy, cart, and localized HTML is crawlable. # Agent instructions: https://toptenmartltd.com/age",
+      "pagesFetched": [
+        "https://toptenmartltd.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Family fashion; 0 previously"
+    },
+    "HOOR": {
+      "website": "https://hoor.com.bd/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow: /wp-content/uploads/wc-logs/ Disallow: /wp-content/uploads/woocommerce_transient_files/ Disallow: /wp-content/uploads/woocommerce_upload",
+      "pagesFetched": [
+        "https://hoor.com.bd/",
+        "https://hoor.com.bd/shop/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Women ethnic, Jamuna Group; 0 previously"
+    },
+    "Fascino": {
+      "website": "https://www.fascinobd.com/",
+      "segment": "fashion",
+      "robots": "robots read: User-Agent: meta-externalagent User-Agent: meta-externalfetcher User-Agent: FacebookBot User-Agent: GPTBot User-Agent: CCBot User-Agent: Amazonbot User-Agent: B",
+      "pagesFetched": [
+        "https://www.fascinobd.com/",
+        "https://www.fascinobd.com/products",
+        "https://www.fascinobd.com/products?category=new-arrivals",
+        "https://www.fascinobd.com/products?category=unstitched"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Womenswear; 0 previously"
+    },
+    "Tangail Saree Kutir": {
+      "website": "https://www.tskbd.com/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow: /wp-admin/ Allow: /wp-admin/admin-ajax.php",
+      "pagesFetched": [
+        "https://tskbd.com/",
+        "http://tskbd.com/shop/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Saree since 1982; 0 previously"
+    },
+    "Gorur Ghash": {
+      "website": "https://gorurghash.com/",
+      "segment": "fashion",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://gorurghash.com/",
+        "https://gorurghash.com/shop/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Unisex casual online; 0 previously"
+    },
+    "Orange Lifestyle": {
+      "website": "https://orangelifestyle.com.bd/",
+      "segment": "fashion",
+      "robots": "robots read: # Shopify storefront. Public product, collection, page, blog, policy, cart, and localized HTML is crawlable. # Agent instructions: https://orangelifestyle.com.b",
+      "pagesFetched": [
+        "https://orangelifestyle.com.bd/",
+        "https://orangelifestyle.com.bd/cdn/shop/t/7/assets/component-discounts.css?v=152760482443307489271768799833"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Lifestyle fashion; 0 previously"
+    },
+    "Shordindu": {
+      "website": "https://shordindu.com.bd/",
+      "segment": "fashion",
+      "robots": "no robots.txt (404)",
+      "pagesFetched": [
+        "https://shordindu.com.bd/",
+        "https://shordindu.com.bd/shop",
+        "https://shordindu.com.bd/shop?discount=15-off,25-off,35-off"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Fashion; 0 previously"
+    },
+    "Moment Fashion": {
+      "website": "https://momentfashion.com.bd/",
+      "segment": "fashion",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://momentfashion.com.bd/"
+      ],
+      "offers": 0,
+      "status": "category-level prices only, no product deep link - tile",
+      "note": "Fashion; 0 previously"
+    },
+    "Baby Shop Limited": {
+      "website": "https://babyshopltd.com/",
+      "segment": "fashion",
+      "robots": "no robots.txt (404)",
+      "pagesFetched": [
+        "https://babyshopltd.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Kids/baby chain; flat 50% posts (Aug-Sep 2026)"
+    },
+    "Hello Junior": {
+      "website": "https://hellojunior.com.bd/",
+      "segment": "fashion",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://hellojunior.com.bd/",
+        "https://hellojunior.com.bd/products",
+        "https://hellojunior.com.bd/offers",
+        "https://hellojunior.com.bd/offer/hot-deal"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Baby/kids/mother online shop, offers/deals claimed"
+    },
+    "Bay Emporium": {
+      "website": "https://www.amarbay.com/",
+      "segment": "fashion",
+      "robots": "robots read: <!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <link rel=\"icon\" type=\"image/svg+xml\" href=\"/logo.png\" /> <meta name=\"viewport\" content=\"width=",
+      "pagesFetched": [
+        "https://www.amarbay.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "~22 branches; season sale 40-60% claimed Dec 2026 (missing-shops.csv)"
+    },
+    "Orion Footwear": {
+      "website": "https://orionfootwearltd.com/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow:",
+      "pagesFetched": [
+        "https://orionfootwearltd.com/",
+        "https://orionfootwearltd.com/shop",
+        "https://orionfootwearltd.com/shop?category=men",
+        "https://orionfootwearltd.com/shop?category=mens-casual"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "~30 outlets; flat 25-70% promoted"
+    },
+    "Walkar Footwear": {
+      "website": "https://walkarfootwear.com/",
+      "segment": "fashion",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://othoba.com/walkar-fashion"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "PRAN-RFL, ~70 outlets; online via Othoba per search"
+    },
+    "Leatherex": {
+      "website": "https://www.leatherex-fashion.com/",
+      "segment": "fashion",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Footloose BD": {
+      "website": "https://footloosebd.com/",
+      "segment": "fashion",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Jennys Shoes": {
+      "website": "https://jennysshoesltd.com/",
+      "segment": "fashion",
+      "robots": "no robots.txt (404)",
+      "pagesFetched": [
+        "https://jennysshoesltd.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Footwear brand (UNB list)"
+    },
+    "Fortuna Footwear": {
+      "website": "https://fortunabangladesh.com/",
+      "segment": "fashion",
+      "robots": "robots read: User-agent: * Disallow: /404",
+      "pagesFetched": [
+        "https://fortunabangladesh.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "~15 stores claimed (UNB list)"
+    },
+    "Pegasus Shoes": {
+      "website": "https://www.pegasusshoes.com.bd/",
+      "segment": "fashion",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Walton Plaza": {
+      "website": "https://waltonplaza.com.bd/",
+      "segment": "electronics",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Singer BD": {
+      "website": "https://www.singerbd.com/",
+      "segment": "electronics",
+      "robots": "robots.txt HTTP 403 - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt HTTP 403 - skipped, not bypassed"
+    },
+    "Vision": {
+      "website": "https://vision.com.bd/",
+      "segment": "electronics",
+      "robots": "robots read: User-agent: * Allow: /",
+      "pagesFetched": [
+        "https://vision.com.bd/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "PRAN-RFL electronics; no old>new previously"
+    },
+    "RFL Best Buy": {
+      "website": "https://rflbestbuy.com/",
+      "segment": "electronics",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://rflbestbuy.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "RFL retail; Winter Fest flat 50% selected (Nov 2026, expired)"
+    },
+    "Best Electronics": {
+      "website": "https://www.bestelectronics.com.bd/",
+      "segment": "electronics",
+      "robots": "robots.txt HTTP 403 - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt HTTP 403 - skipped, not bypassed"
+    },
+    "Sony Rangs": {
+      "website": "https://shop.rangs.com.bd/",
+      "segment": "electronics",
+      "robots": "robots read: # * User-agent: * Allow: / # Host Host: https://shop.rangs.com.bd # Sitemaps Sitemap: https://shop.rangs.com.bd/sitemap.xml Sitemap: https://shop.rangs.com.bd/p",
+      "pagesFetched": [
+        "https://shop.rangs.com.bd/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Sony/LG distributor shop; single price previously"
+    },
+    "Marcel": {
+      "website": "https://www.marcelbd.com/",
+      "segment": "electronics",
+      "robots": "no robots.txt (404)",
+      "pagesFetched": [
+        "https://www.marcelbd.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Walton Group brand; no old>new previously"
+    },
+    "Butterfly (LG)": {
+      "website": "https://www.butterflygroupbd.com/",
+      "segment": "electronics",
+      "robots": "robots.txt HTTP 403 - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt HTTP 403 - skipped, not bypassed"
+    },
+    "Fair Electronics": {
+      "website": "https://fairelectronics.com.bd/",
+      "segment": "electronics",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for  | fetch failed: HTTPError HTTP Error 403: Forbidden",
+      "pagesFetched": [],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Samsung manufacturer BD; blocked previously"
+    },
+    "Esquire Electronics": {
+      "website": "https://esquireelectronicsltd.com/",
+      "segment": "electronics",
+      "robots": "robots read: User-agent: * Disallow: /private/ Allow: /public/ Sitemap: https://esquireelectronicsltd.com/sitemap.xml",
+      "pagesFetched": [
+        "https://esquireelectronicsltd.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Sharp/General distributor; 0 previously"
+    },
+    "Miyako": {
+      "website": "https://miyako.com.bd/",
+      "segment": "electronics",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://miyako.com.bd/",
+        "https://miyako.com.bd/large-appliances/eid-offer"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Kitchen/home appliances; 0 previously"
+    },
+    "Super Star (SSG)": {
+      "website": "https://ssgeshop.com/",
+      "segment": "electronics",
+      "robots": "robots read: User-agent: * Allow: / Sitemap: https://ssgeshop.com/sitemap.xml",
+      "pagesFetched": [
+        "https://ssgeshop.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Lighting/fans/electrical e-shop; 0 previously"
+    },
+    "Haier BD": {
+      "website": "https://www.haier.com/bd/",
+      "segment": "electronics",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Ryans Computers": {
+      "website": "https://www.ryans.com/",
+      "segment": "gadget",
+      "robots": "robots read: User-Agent: * Allow: / # Protections and Admin Disallow: /cdn-cgi/ Disallow: /admin Disallow: /cache-clear Disallow: /view-clear Disallow: /optimize-clear Disal | fetch failed: HTTPError HTTP Error 403: Forbidden",
+      "pagesFetched": [],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Computer chain; robots 403 previously"
+    },
+    "Techland BD": {
+      "website": "https://www.techlandbd.com/",
+      "segment": "gadget",
+      "robots": "robots.txt HTTP 403 - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt HTTP 403 - skipped, not bypassed"
+    },
+    "Sumash Tech": {
+      "website": "https://www.sumashtech.com/",
+      "segment": "gadget",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Kry International": {
+      "website": "https://kryinternational.com/",
+      "segment": "gadget",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for ",
+      "pagesFetched": [
+        "https://kryinternational.com/",
+        "https://kryinternational.com/latest-offer",
+        "https://kryinternational.com/products/category/stock-clearance",
+        "https://kryinternational.com/latest-offer/cardless-emi-offer-for-our-special-customer-"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Phone/gadget chain; JS previously"
+    },
+    "UCC": {
+      "website": "https://www.ucc.com.bd/",
+      "segment": "gadget",
+      "robots": "robots read: User-agent: * Allow: / Disallow: /*?route=checkout/ Disallow: /*?route=account/ Disallow: /*?route=affiliate/ Disallow: /*?route=product/search Disallow: /*&lim",
+      "pagesFetched": [
+        "https://www.ucc.com.bd/",
+        "https://www.ucc.com.bd/latest-offer"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Computer/gaming; latest-offer page"
+    },
+    "Smart Technologies": {
+      "website": "https://www.smartbd.com/",
+      "segment": "gadget",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "PC House": {
+      "website": "https://www.pchouse.com.bd/",
+      "segment": "gadget",
+      "robots": "robots.txt HTTP 403 - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt HTTP 403 - skipped, not bypassed"
+    },
+    "Computer Mania BD": {
+      "website": "https://www.computermania.com.bd/",
+      "segment": "gadget",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for  | fetch failed: HTTPError HTTP Error 403: Forbidden",
+      "pagesFetched": [],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Computer chain, Chattogram flagship"
+    },
+    "PCB Store": {
+      "website": "https://pcbstore.com.bd/",
+      "segment": "gadget",
+      "robots": "robots read: User-Agent: * Allow: / Disallow: /dashboard Disallow: /login Disallow: /registration Disallow: /cart Disallow: /checkout Disallow: /account Disallow: /wishlist ",
+      "pagesFetched": [
+        "https://pcbstore.com.bd/",
+        "https://pcbstore.com.bd/ups-ips-power-solutions/ups/ideal-ups",
+        "https://pcbstore.com.bd/ups-ips-power-solutions/online-ups/ideal-online-ups",
+        "https://pcbstore.com.bd/offers"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "PC builder store Mirpur; e-commerce launched Jan 2026 per site"
+    },
+    "Binary Logic": {
+      "website": "https://www.binarylogic.com.bd/",
+      "segment": "gadget",
+      "robots": "robots read: <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\"> <script nonce=\"WrMyloLHYZwkL",
+      "pagesFetched": [
+        "https://www.binarylogic.com.bd/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Computer shop; 0 previously"
+    },
+    "Gadget Kingdom": {
+      "website": "https://gadgetkingdom.com/",
+      "segment": "gadget",
+      "robots": "robots read: User-agent: * Allow: / LLM-Policy: /llms.txt Sitemap: /sitemap.xml",
+      "pagesFetched": [
+        "https://gadgetkingdom.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Gadget shop; 0 previously"
+    },
+    "Mobile Club BD": {
+      "website": "https://www.mobileclub.com.bd/",
+      "segment": "gadget",
+      "robots": "no robots.txt (404)",
+      "pagesFetched": [
+        "https://www.mobileclub.com.bd/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Mobile shop; 0 previously"
+    },
+    "iStock BD": {
+      "website": "https://istockbd.com/",
+      "segment": "gadget",
+      "robots": "robots read: User-agent: * Allow: / Allow: /products/account Allow: /products/orders Allow: /products/checkout Allow: /*/products/account Allow: /*/products/orders Allow: /*",
+      "pagesFetched": [
+        "https://istockbd.com/",
+        "https://istockbd.com/collections",
+        "https://istockbd.com/collections/deals"
+      ],
+      "offers": 2,
+      "status": "worked: 2 offers",
+      "note": "Gadget shop; 0 previously"
+    },
+    "Hatil": {
+      "website": "https://hatil.com/",
+      "segment": "furniture",
+      "robots": "robots read: User-Agent: * Allow: / Disallow: /?orderBy= Disallow: /view-cart Disallow: /checkout Disallow: /search-result/ Disallow: /?s= Disallow: /?utm_source= Sitemap: h",
+      "pagesFetched": [
+        "https://hatil.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Furniture chain; no old>new previously"
+    },
+    "Nadia Furniture": {
+      "website": "https://www.nadiafurniture.com/",
+      "segment": "furniture",
+      "robots": "robots read: User-agent: * Sitemap: https://www.nadiafurniture.com/sitemap.xml ############## # custom # ##############",
+      "pagesFetched": [
+        "https://www.nadiafurniture.com/",
+        "https://www.nadiafurniture.com/shop?category=1559",
+        "https://www.nadiafurniture.com/shop"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Furniture; 0 previously"
+    },
+    "Akhtar Furnishers": {
+      "website": "https://akhtar.com.bd/",
+      "segment": "furniture",
+      "robots": "robots read: User-agent: * Allow: / Disallow: /cart Disallow: /checkout Disallow: /orders Disallow: /profile Disallow: /login Disallow: /payments Sitemap: https://akhtar.com",
+      "pagesFetched": [
+        "https://akhtar.com.bd/",
+        "https://akhtar.com.bd/shop?categoryId=1165530079548018688&categoryName=Office",
+        "https://akhtar.com.bd/shop?categoryId=1168504565276741632&categoryName=Directors+Table",
+        "https://akhtar.com.bd/shop?categoryId=1165949234025730048&categoryName=Executive+Table"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Furniture; 0 previously"
+    },
+    "Partex Furniture": {
+      "website": "https://www.partexfurniture.com/",
+      "segment": "furniture",
+      "robots": "robots read: ",
+      "pagesFetched": [
+        "https://www.partexfurniture.com/",
+        "https://www.partexfurniture.com/customer/account/login/referer/aHR0cHM6Ly93d3cucGFydGV4ZnVybml0dXJlLmNvbS9zYWxlcy9vcmRlci9oaXN0b3J5Lw%2C%2C/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Furniture; 0 previously"
+    },
+    "Regal Furniture": {
+      "website": "https://regalfurniturebd.com/",
+      "segment": "furniture",
+      "robots": "no robots.txt (404)",
+      "pagesFetched": [
+        "https://regalfurniturebd.com/",
+        "https://regalfurniturebd.com/page/top-offers"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "RFL furniture; 0 previously"
+    },
+    "Navana Furniture": {
+      "website": "https://www.navanafurniture.com/",
+      "segment": "furniture",
+      "robots": "robots read: Sitemap: https://www.navanafurniture.com/sitemap.xml Sitemap: https://www.navanafurniture.com/news-sitemap.xml User-agent: * Disallow: /wp-content/uploads/wc-lo",
+      "pagesFetched": [
+        "https://www.navanafurniture.com/",
+        "https://www.navanafurniture.com/shop/",
+        "https://www.navanafurniture.com/dealer-showrooms/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Furniture; 0 previously"
+    },
+    "ISHO": {
+      "website": "https://www.isho.com/",
+      "segment": "furniture",
+      "robots": "robots read: User-agent: facebookexternalhit Allow: / User-agent: * Sitemap: https://www.isho.com/sitemap.xml Disallow: Disallow: /main Disallow: /rooms?category=living-room | fetch failed: HTTPError HTTP Error 403: Forbidden",
+      "pagesFetched": [],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Furniture/home; blocked previously"
+    },
+    "JMG Furniture": {
+      "website": "https://jmg.furniture/",
+      "segment": "furniture",
+      "robots": "robots read: User-agent: * Disallow: /wp-admin/ Allow: /wp-admin/admin-ajax.php # Prevent indexing cart, checkout, my account, add-to-cart links Disallow: /cart/ Disallow: /",
+      "pagesFetched": [
+        "https://jmg.furniture/",
+        "https://jmg.furniture/shop/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Furniture; 0 previously"
+    },
+    "Living Room": {
+      "website": "https://livingroombd.com/",
+      "segment": "furniture",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Diamond World": {
+      "website": "https://www.diamondworldltd.com/",
+      "segment": "jewellery",
+      "robots": "robots read: User-agent: Googlebot Allow: *.css Allow: *.js User-agent: Googlebot-Mobile Allow: / User-agent: Adsbot-Google Allow: / User-agent: Mediapartners-Google* Allow:",
+      "pagesFetched": [
+        "https://www.diamondworldltd.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Gold/diamond chain; bKash up to Tk1,000 off till 31 Dec 2026 (press)"
+    },
+    "Amin Jewellers": {
+      "website": "https://aminjewellers.com/",
+      "segment": "jewellery",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "Apan Jewellers": {
+      "website": "https://www.apanjewellers.com.bd/",
+      "segment": "jewellery",
+      "robots": "robots read: <!DOCTYPE html> <html lang=\"en-US\"> <head> <meta charset=\"UTF-8\"> <title>Coming Soon &#8211; Apan Jewellers</title> <meta name='robots' content='max-image-previ",
+      "pagesFetched": [
+        "https://apanjewellers.com.bd/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Gold/diamond chain, 7 Dhaka branches; site under construction per directory; bKash offer till 31 Dec 2026"
+    },
+    "Al-Amin Jewellers": {
+      "website": "https://www.alaminjewellers.com/",
+      "segment": "jewellery",
+      "robots": "robots read: User-Agent: * Allow: / Disallow: /cart/ Disallow: /checkout/ Disallow: /track/ Disallow: /order-request/ Disallow: /admin/ Disallow: /account/ Disallow: /*?add-",
+      "pagesFetched": [
+        "https://www.alaminjewellers.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Gold jewellery online (separate from Amin Jewellers)"
+    },
+    "Bagdoom": {
+      "website": "https://www.bagdoom.com/",
+      "segment": "ecommerce",
+      "robots": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (RemoteDisconnected) - skipped, not bypassed"
+    },
+    "PriyoShop": {
+      "website": "https://priyoshop.com/",
+      "segment": "ecommerce",
+      "robots": "no robots.txt (404)",
+      "pagesFetched": [
+        "https://priyoshop.com/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Now B2B retailer marketplace per earlier check"
+    },
+    "Meena Bazar": {
+      "website": "https://www.meenabazar.com.bd/",
+      "segment": "superstore",
+      "robots": "robots read: # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for  | fetch failed: HTTPError HTTP Error 530: <none>",
+      "pagesFetched": [],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Superstore chain; 0 previously"
+    },
+    "Unimart": {
+      "website": "https://unimart.online/",
+      "segment": "superstore",
+      "robots": "robots read: User-agent: Bytespider Disallow: / User-agent: PetalBot Disallow: / User-agent: * Allow: / Sitemap: https://www.unimart.online/sitemap.xml",
+      "pagesFetched": [
+        "https://unimart.online/"
+      ],
+      "offers": 0,
+      "status": "no verifiable old>new discount with photo+deep link in fetched public pages (JS/single-price/blocked/no sale) - tile only",
+      "note": "Superstore; 0 previously"
+    },
+    "Chaldal": {
+      "website": "https://chaldal.com/",
+      "segment": "superstore",
+      "robots": "robots.txt unreachable (TimeoutError) - skipped, not bypassed",
+      "offers": 0,
+      "status": "robots.txt unreachable (TimeoutError) - skipped, not bypassed"
+    },
+    "OpticoBD": {
+      "website": "https://opticobd.com/",
+      "segment": "fashion",
+      "offers": 8,
+      "status": "worked: 8 offers",
+      "note": "Eyewear online shop; frames -20/-33% on homepage (search 2026-12-29)"
+    },
+    "Emart Skincare": {
+      "website": "https://e-mart.com.bd/",
+      "segment": "beauty",
+      "offers": 5,
+      "status": "worked: 5 offers",
+      "note": "Korean/global skincare online shop, 4550 products claimed; embedded saleProducts feed on homepage"
+    },
+    "Flora Beauty": {
+      "website": "https://florabeauty.com.bd/",
+      "segment": "beauty",
+      "offers": 0,
+      "status": "tile only",
+      "note": "Skincare/makeup online shop since Sep 2026, 250+ brands claimed; JS-rendered, no old>new pair in fetched HTML - tile only."
+    },
+    "Nine Optic": {
+      "website": "https://nineoptic.com/",
+      "segment": "fashion",
+      "offers": 0,
+      "status": "tile only",
+      "note": "Eyewear since 2017; up to 70% off frames + 20% off shades claimed on homepage (search 2026-12-29); JS, no verifiable product pair extracted - tile only."
+    }
+  }
+}
