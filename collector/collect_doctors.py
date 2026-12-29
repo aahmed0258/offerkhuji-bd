@@ -60,6 +60,10 @@ REGION_FILES = [
     "doctor_exp_south.json",
     "doctor_exp_north.json",
     "doctor_exp_east.json",
+    "doctor_dochub.json",
+    "doctor_major.json",
+    "doctor_districts.json",
+    "doctor_manual.json",
 ]
 OUT = HERE / "doctors.json"
 DHAKA = timezone(timedelta(hours=6))
@@ -146,7 +150,7 @@ def facility_tokens(name, district):
         return " " + inner + " "
     text = re.sub(r"\(([^)]*)\)", _paren, text)
     text = text.replace("lab aid", "labaid").replace("ibne sina", "ibn sina")
-    text = text.replace("narayangonj", "narayanganj").replace("barisal", "barishal")
+    text = text.replace("banshree", "banasree").replace("narayangonj", "narayanganj").replace("barisal", "barishal")
     text = text.replace("chittagong", "chattogram").replace("comilla", "cumilla")
     text = text.replace("jessore", "jashore").replace("bogra", "bogura")
     toks = tokens(text)
@@ -276,7 +280,7 @@ def match_facility(name, district, area, facilities_by_district):
         ftoks = set(facility_tokens(f.get("name"), district))
         if ftoks == toks:
             return f
-        if (ftoks < toks or toks < ftoks) and not ((ftoks ^ toks) & _TYPE_WORDS):
+        if ftoks and toks and (ftoks < toks or toks < ftoks) and not ((ftoks ^ toks) & _TYPE_WORDS):
             if best is None or len(ftoks) > len(set(facility_tokens(best.get("name"), district))):
                 best = f
     return best
@@ -290,8 +294,123 @@ _TITLE_WORDS = {"prof", "professor", "dr", "doctor", "assistant", "associate",
 def doctor_name_key(name):
     text = re.sub(r"\(([^)]*)\)", lambda m: " " if m.group(1).strip().lower() in
                   ("retd", "retd.") else " " + m.group(1) + " ", str(name or "").lower())
-    return "".join(t for t in tokens(text) if t not in _TITLE_WORDS)
+    norm_toks = ["md" if t in ("mohammad", "mohammed", "muhammad", "mohd") else t
+                 for t in tokens(text)]
+    return "".join(t for t in norm_toks if t not in _TITLE_WORDS)
 
+
+# Bangla transliteration aliases for common Bangladeshi name tokens, so
+# searching in Bangla (বিশ্বজিৎ, পলাশ, রহমান...) finds English-listed doctors.
+_BANGLA_TOKENS = {
+ "md":"মোঃ","mohammad":"মোহাম্মদ","mohammed":"মোহাম্মদ","muhammad":"মুহাম্মদ",
+ "ahmed":"আহমেদ","ahmad":"আহমদ","rahman":"রহমান","islam":"ইসলাম","hossain":"হোসেন",
+ "hussain":"হোসেন","hasan":"হাসান","khan":"খান","ali":"আলী","uddin":"উদ্দিন",
+ "chowdhury":"চৌধুরী","sarkar":"সরকার","sarker":"সরকার","roy":"রায়","das":"দাস",
+ "deb":"দেব","debnath":"দেবনাথ","pal":"পাল","saha":"সাহা","dutta":"দত্ত",
+ "biswas":"বিশ্বাস","barua":"বড়ুয়া","chakraborty":"চক্রবর্তী","bhattacharjee":"ভট্টাচার্য",
+ "banerjee":"ব্যানার্জি","mukherjee":"মুখার্জি","ghosh":"ঘোষ","sen":"সেন","kar":"কর",
+ "nath":"নাথ","sharma":"শর্মা","singh":"সিংহ","singha":"সিংহ","akter":"আক্তার",
+ "aktar":"আক্তার","begum":"বেগম","khatun":"খাতুন","sultana":"সুলতানা","nasrin":"নাসরিন",
+ "fatema":"ফাতেমা","fatima":"ফাতিমা","ayesha":"আয়েশা","aisha":"আয়েশা","farhana":"ফারহানা",
+ "sharmin":"শারমিন","taslima":"তাসলিমা","rumana":"রুমানা","shahana":"শাহানা",
+ "rabeya":"রাবেয়া","salma":"সালমা","nazma":"নাজমা","shirin":"শিরিন","poly":"পলি",
+ "poli":"পলি","rasmina":"রাসমিনা","naima":"নাঈমা","nayma":"নাঈমা","nayema":"নাঈমা","binte":"বিনতে","bintye":"বিনতে","bintur":"বিনতে","hassan":"হাসান",
+ "binta":"বিনতে","abdullah":"আব্দুল্লাহ","abdul":"আব্দুল","baki":"বাকী","bakir":"বাকির",
+ "bishwajit":"বিশ্বজিৎ","biswajit":"বিশ্বজিৎ","polash":"পলাশ","palash":"পলাশ",
+ "ragib":"রাগিব","ahsan":"আহসান","al":"আল","tanvir":"তানভীর","syed":"সৈয়দ","sayed":"সৈয়দ","abul":"আবুল",
+ "fayez":"ফয়েজ","faiz":"ফয়েজ","foyez":"ফয়েজ","kamrul":"কামরুল","kamal":"কামাল",
+ "jamal":"জামাল","arif":"আরিফ","ashraf":"আশরাফ","azizul":"আজিজুল","aziz":"আজিজ",
+ "habib":"হাবিব","habibur":"হাবিবুর","mizanur":"মিজানুর","mizan":"মিজান","shahidul":"শহিদুল",
+ "shahid":"শহীদ","saiful":"সাইফুল","arifur":"আরিফুর","mahmud":"মাহমুদ","mahmood":"মাহমুদ",
+ "mamun":"মামুন","rasel":"রাসেল","rashed":"রাশেদ","rakib":"রাকিব","sakib":"সাকিব",
+ "sabbir":"সাব্বির","shakil":"শাকিল","shakib":"সাকিব","imran":"ইমরান","faruk":"ফারুক",
+ "faruq":"ফারুক","omar":"ওমর","umar":"উমর","usman":"উসমান","ibrahim":"ইব্রাহিম",
+ "ismail":"ইসমাইল","yusuf":"ইউসুফ","yousuf":"ইউসুফ","harun":"হারুন","anwar":"আনোয়ার",
+ "akbar":"আকবর","alam":"আলম","alamin":"আলামিন","aminul":"আমিনুল","amin":"আমিন",
+ "nur":"নূর","noor":"নূর","nurul":"নুরুল","shamsul":"শামসুল","shams":"শামস",
+ "kazi":"কাজী","qazi":"কাজী","mir":"মীর","sheikh":"শেখ","shaikh":"শেখ","molla":"মোল্লা",
+ "mollah":"মোল্লা","talukder":"তালুকদার","sikder":"সিকদার","howlader":"হাওলাদার",
+ "patwary":"পাটোয়ারী","bhuiyan":"ভূঁইয়া","bhuiya":"ভূঁইয়া","mazumder":"মজুমদার",
+ "majumder":"মজুমদার","khandaker":"খন্দকার","khondaker":"খন্দকার","dewans":"দেওয়ান",
+ "dewan":"দেওয়ান","pramanik":"প্রামাণিক","mondal":"মণ্ডল","mandal":"মণ্ডল",
+ "sarder":"সরদার","sardar":"সরদার","gazi":"গাজী","mridha":"মৃধা","akand":"আকন্দ",
+ "shah":"শাহ","shahjahan":"শাহজাহান","jahangir":"জাহাঙ্গীর","alamgir":"আলমগীর",
+ "humayun":"হুমায়ুন","kabir":"কবির","karim":"করিম","rahim":"রহিম","jalil":"জলিল",
+ "khalil":"খলিল","rashid":"রশিদ","hamid":"হামিদ","majid":"মজিদ","wahid":"ওয়াহিদ",
+ "sajjad":"সাজ্জাদ","sazzad":"সাজ্জাদ","towhid":"তৌহিদ","tauhid":"তৌহিদ","tawhid":"তৌহিদ",
+ "mehedi":"মেহেদী","mehdi":"মেহেদী","hasib":"হাসিব","nasir":"নাসির","nasiruddin":"নাসিরউদ্দিন",
+ "shafiul":"শফিউল","shafiqul":"শফিকুল","rafiqul":"রফিকুল","rafiq":"রফিক","shafiq":"শফিক",
+ "atiqur":"আতিকুর","atiq":"আতিক","ashiqur":"আশিকুর","ashik":"আশিক","anwarul":"আনোয়ারুল",
+ "enamul":"এনামুল","inamul":"ইনামুল","ekramul":"একরামুল","ikram":"ইকরাম",
+ "zahirul":"জহিরুল","zahir":"জহির","zahidul":"জাহিদুল","zahid":"জাহিদ","jahid":"জাহিদ",
+ "jahidul":"জাহিদুল","mahbub":"মাহবুব","mahbubur":"মাহবুবুর","maksud":"মাকসুদ",
+ "masud":"মাসুদ","masood":"মাসুদ","masum":"মাসুম","masoom":"মাসুম","ariful":"আরিফুল",
+ "shariful":"শরিফুল","sharif":"শরিফ","latif":"লতিফ","hanif":"হানিফ","munir":"মুনির",
+ "monir":"মনির","monirul":"মনিরুল","munirul":"মুনিরুল","zaman":"জামান","zamanur":"জামানুর",
+ "kumar":"কুমার","chandra":"চন্দ্র","kanti":"কান্তি","ranjan":"রঞ্জন","sanjay":"সঞ্জয়",
+ "sanjib":"সঞ্জীব","sajib":"সজীব","rajib":"রাজীব","rajiv":"রাজীব","dipak":"দীপক",
+ "deepak":"দীপক","dilip":"দিলীপ","pradip":"প্রদীপ","prodip":"প্রদীপ","sudipta":"সুদীপ্ত",
+ "sudip":"সুদীপ","sushil":"সুশীল","sunil":"সুনীল","anil":"অনিল","ashok":"অশোক",
+ "ashoke":"অশোক","asoke":"অশোক","tapan":"তপন","swapan":"স্বপন","suman":"সুমন",
+ "sohel":"সোহেল","suhel":"সুহেল","rubel":"রুবেল","robel":"রুবেল","jewel":"জুয়েল",
+ "jewell":"জুয়েল","liton":"লিটন","litun":"লিটন","mintu":"মিন্টু","pintu":"পিন্টু",
+ "babu":"বাবু","babul":"বাবুল","dulal":"দুলাল","kajal":"কাজল","sajal":"সজল",
+ "uttam":"উত্তম","gautam":"গৌতম","goutam":"গৌতম","subrata":"সুব্রত","subroto":"সুব্রত",
+ "debabrata":"দেবব্রত","pranab":"প্রণব","pronab":"প্রণব","manoj":"মনোজ","manojit":"মনোজিৎ",
+ "ranajit":"রণজিৎ","ranajita":"রণজিতা","suranjit":"সুরঞ্জিত","abhijit":"অভিজিৎ",
+ "avijit":"অভিজিৎ","arijit":"অরিজিৎ","indrajit":"ইন্দ্রজিৎ","indrojit":"ইন্দ্রজিৎ",
+ "satyajit":"সত্যজিৎ","debashish":"দেবাশীষ","debashis":"দেবাশীষ","ashish":"আশীষ",
+ "ashis":"আশীষ","manash":"মানস","manas":"মানস","tapas":"তাপস","taposh":"তাপস",
+ "utpal":"উৎপল","mrinal":"মৃণাল","shyamal":"শ্যামল","shamal":"শ্যামল","kamalendu":"কমলেন্দু",
+ "nitai":"নিতাই","gopal":"গোপাল","govinda":"গোবিন্দ","gobinda":"গোবিন্দ","krishna":"কৃষ্ণ",
+ "haridas":"হরিদাস","haripada":"হরিপদ","sree":"শ্রী","sri":"শ্রী","shree":"শ্রী",
+ "begam":"বেগম","khatoon":"খাতুন","parvin":"পারভীন","parveen":"পারভীন","pervin":"পারভীন",
+ "afroza":"আফরোজা","afrin":"আফরিন","afrose":"আফরোজ","jahan":"জাহান","jahanara":"জাহানারা",
+ "roksana":"রোকসানা","roksanaa":"রোকসানা","rukhsana":"রুখসানা","shahnaz":"শাহনাজ",
+ "shahina":"শাহিনা","shahida":"শাহিদা","shahinaa":"শাহিনা","kohinoor":"কোহিনূর",
+ "kohinur":"কোহিনূর","dilruba":"দিলরুবা","dilara":"দিলারা","dilaram":"দিলারাম",
+ "ferdousi":"ফেরদৌসী","ferdous":"ফেরদৌস","firdaus":"ফেরদৌস","firdous":"ফেরদৌস",
+ "jannatul":"জান্নাতুল","jannat":"জান্নাত","marzia":"মারজিয়া","marzina":"মারজিনা",
+ "marjana":"মারজানা","marjina":"মারজিনা","sabina":"সাবিনা","sabrina":"সাবরিনা",
+ "samina":"সামিনা","samia":"সামিয়া","samira":"সামিরা","sadia":"সাদিয়া","sadiya":"সাদিয়া",
+ "nadia":"নাদিয়া","nadiaa":"নাদিয়া","farida":"ফরিদা","farid":"ফরিদ","faridaa":"ফরিদা",
+ "rashida":"রশিদা","rashidah":"রশিদা","hamida":"হামিদা","majida":"মজিদা",
+ "wahida":"ওয়াহিদা","sajeda":"সাজেদা","sajida":"সাজিদা","abeda":"আবেদা",
+ "abida":"আবিদা","anisa":"আনিসা","anisha":"আনিশা","anika":"আনিকা","anikaa":"আনিকা",
+ "tanisha":"তানিশা","tanisa":"তানিসা","tania":"তানিয়া","taniya":"তানিয়া",
+ "tahmina":"তাহমিনা","tahmina":"তাহমিনা","tahmida":"তাহমিদা","tahsin":"তাহসিন",
+ "tasnim":"তাসনিম","tasneem":"তাসনিম","tasnia":"তাসনিয়া","tasniya":"তাসনিয়া",
+ "ishrat":"ইশরাত","israt":"ইসরাত","nusrat":"নুসরাত","nusratjahan":"নুসরাত জাহান",
+ "shamima":"শামিমা","shamim":"শামিম","shamimaa":"শামিমা","shimul":"শিমুল",
+ "shilpi":"শিল্পী","shilpa":"শিল্পা","shila":"শিলা","shilaa":"শিলা","shilpi":"শিল্পী",
+ "rekha":"রেখা","lekha":"লেখা","seema":"সীমা","sima":"সীমা","seemaa":"সীমা",
+ "geeta":"গীতা","gita":"গীতা","geetaa":"গীতা","rita":"রীতা","ritaa":"রীতা",
+ "mita":"মিতা","mitaa":"মিতা","smita":"স্মিতা","smitaa":"স্মিতা","kavita":"কবিতা",
+ "kabita":"কবিতা","kabitaa":"কবিতা","savita":"সবিতা","sabita":"সবিতা",
+ "anita":"অনিতা","anitaa":"অনিতা","sunita":"সুনিতা","sunitaa":"সুনিতা",
+ "mamata":"মমতা","mamataa":"মমতা","mamta":"মমতা","sumita":"সুমিতা","sumitaa":"সুমিতা",
+ "namita":"নমিতা","namitaa":"নমিতা","pramila":"প্রমিলা","pramilaa":"প্রমিলা",
+ "urmila":"ঊর্মিলা","urmilaa":"ঊর্মিলা","sharmila":"শর্মিলা","sharmilaa":"শর্মিলা",
+ "sushila":"সুশীলা","sushilaa":"সুশীলা","sushma":"সুষমা","sushmaa":"সুষমা",
+ "pushpa":"পুষ্পা","pushpaa":"পুষ্পা","pushpita":"পুষ্পিতা","pushpitaa":"পুষ্পিতা",
+}
+def bangla_aliases(name):
+    toks = [t for t in tokens(name) if t not in _TITLE_WORDS]
+    out = []
+    bangla = " ".join(_BANGLA_TOKENS.get(t, "") for t in toks).strip()
+    bangla = re.sub(r"\s+", " ", bangla)
+    if bangla:
+        out.append(bangla)
+    # English spelling variants
+    variants = {"polash":"palash","palash":"polash","bishwajit":"biswajit",
+                "biswajit":"bishwajit","fayez":"faiz","faiz":"fayez",
+                "naima":"nayma","nayma":"naima","nayema":"naima","poly":"poli","poli":"poly",
+                "binte":"bintye","bintye":"binte","bintur":"binte","ahsan":"hassan",
+                "hassan":"ahsan","mohammad":"md","md":"mohammad"}
+    for t in toks:
+        if t in variants:
+            out.append(" ".join(variants.get(x, x) for x in toks))
+    return sorted(set(out))
 
 def specialty_key(spec):
     s = " " + re.sub(r"[^a-z]+", " ", str(spec or "").lower()) + " "
@@ -387,7 +506,7 @@ def merge_doctors(raw, facilities):
     groups = {}
     order = []
     for doc in raw:
-        key = (doctor_name_key(doc.get("name")), specialty_key(doc.get("specialty")))
+        key = doctor_name_key(doc.get("name"))
         if key not in groups:
             groups[key] = []
             order.append(key)
@@ -400,14 +519,22 @@ def merge_doctors(raw, facilities):
             chambers = []
             for c in doc.get("chambers", []) or []:
                 district = canonical_district(c.get("district") or c.get("city"))
-                fac = match_facility(c.get("hospital"), district, c.get("area"), by_district)
+                if str(district).lower() in ("online", "virtual", ""):
+                    district = ""
+                fac = (match_facility(c.get("hospital"), district, c.get("area"), by_district)
+                       if district else None)
                 chamber = dict(c)
+                if isinstance(chamber.get("days"), str):
+                    chamber["days"] = [d.strip() for d in chamber["days"].split(",") if d.strip()]
                 chamber["district"] = district
                 chamber["city"] = c.get("city") or district
                 chamber["division"] = DISTRICT_DIVISION.get(district, "")
                 chamber["hospital"] = fac["name"] if fac else c.get("hospital")
                 chamber["category"] = (fac["category"] if fac else
                                        facility_category(c.get("hospital"), ""))
+                if not district and any(w in str(c.get("hospital") or "").lower()
+                                        for w in ("virtual", "online", "telemedicine")):
+                    chamber["category"] = "Virtual"
                 chamber["phone"] = strip_mobiles(c.get("phone"))
                 chamber["_fac_key"] = (norm(chamber["hospital"]) + "|" + norm(district))
                 chambers.append(chamber)
@@ -421,11 +548,27 @@ def merge_doctors(raw, facilities):
                 if far and conflict:
                     split_guard += 1
                     continue
+                # Same name, different specialty group + disjoint quals +
+                # no shared chamber => likely different people, split.
+                spec_a = specialty_group(doc.get("specialty"))
+                spec_b = specialty_group(cl.get("specialty"))
+                shared_chamber = bool(
+                    {c["_fac_key"] for c in chambers}
+                    & {c["_fac_key"] for c in cl["chambers"]})
+                qual_overlap = bool(quals and cl["_quals"] and (quals & cl["_quals"]))
+                if (spec_a != spec_b and spec_a != "Other" and spec_b != "Other"
+                        and not shared_chamber and not qual_overlap
+                        and cl["chambers"] and chambers):
+                    split_guard += 1
+                    continue
                 target = cl
                 break
             if target is None:
                 target = {"name": doc.get("name"), "specialty": doc.get("specialty"),
                           "qualifications": doc.get("qualifications"),
+                          "experience": doc.get("experience"),
+                          "designation": doc.get("designation"),
+                          "_custom_aliases": list(doc.get("aliases") or []),
                           "chambers": [], "source": doc.get("source"),
                           "sources": [], "lastChecked": doc.get("lastChecked"),
                           "_divisions": set(), "_quals": set()}
@@ -436,6 +579,13 @@ def merge_doctors(raw, facilities):
                 target["specialty"] = doc.get("specialty")
             if len(str(doc.get("qualifications") or "")) > len(str(target.get("qualifications") or "")):
                 target["qualifications"] = doc.get("qualifications")
+            if doc.get("experience") and not target.get("experience"):
+                target["experience"] = doc.get("experience")
+            if doc.get("designation") and not target.get("designation"):
+                target["designation"] = doc.get("designation")
+            for a in doc.get("aliases") or []:
+                if a not in target["_custom_aliases"]:
+                    target["_custom_aliases"].append(a)
             if not target.get("source") and doc.get("source"):
                 target["source"] = doc["source"]
             for s in [doc.get("source")] + list(doc.get("sources", []) or []):
@@ -452,7 +602,7 @@ def merge_doctors(raw, facilities):
                         continue
                     sched_e = _sched_key(e.get("days"), e.get("time"))
                     sched_c = _sched_key(chamber.get("days"), chamber.get("time"))
-                    if sched_e == sched_c or not any(sched_e) or not any(sched_c):
+                    if sched_e == sched_c or not any(sched_e) or not any(sched_c) or any(w in sched_e[0] and w in sched_c[0] for w in ("saturday","sunday","monday","tuesday","wednesday","thursday","friday")):
                         existing = e
                         break
                 if existing is None:
@@ -461,11 +611,14 @@ def merge_doctors(raw, facilities):
                     for field in ("area", "days", "time", "phone", "city"):
                         if chamber.get(field) and not existing.get(field):
                             existing[field] = chamber[field]
+                    if chamber.get("phone") and not existing.get("phone"):
+                        existing["phone"] = chamber["phone"]
         # end records
     for d in doctors:
         d.pop("_divisions", None); d.pop("_quals", None)
         for c in d["chambers"]:
             c.pop("_fac_key", None)
+        d["aliases"] = sorted(set(bangla_aliases(d.get("name"))) | set(d.pop("_custom_aliases", [])))
         d["specialtyGroup"] = specialty_group(d.get("specialty"))
         d["districts"] = sorted({c["district"] for c in d["chambers"] if c.get("district")})
         d["divisions"] = sorted({c["division"] for c in d["chambers"] if c.get("division")})
@@ -503,6 +656,8 @@ def merge_regions():
         by_district.setdefault(f["district"], []).append(f)
     for doc in doctors:
         for c in doc["chambers"]:
+            if not c.get("district"):
+                continue
             if match_facility(c["hospital"], c["district"], c.get("area"), by_district):
                 continue
             fac = {"name": c["hospital"], "city": c.get("city") or c["district"],
@@ -526,6 +681,12 @@ def refresh_last_checked(hospitals, doctors):
             if url and url not in urls:
                 urls.append(url)
     today = datetime.now(DHAKA).date().isoformat()
+    # Cap refresh so a several-thousand-doctor directory cannot time out
+    # the 6-hourly collector; rotate deterministically by date.
+    if len(urls) > 250:
+        import hashlib
+        seed = today.encode()
+        urls = sorted(urls, key=lambda u: hashlib.md5(seed + u.encode()).hexdigest())[:250]
     robots_by_host, refreshed = {}, set()
     report = {"checked": 0, "refreshed": 0, "robotsDisallowed": 0, "unreachable": 0}
     for url in urls:
@@ -630,7 +791,14 @@ def collect_doctors(fetch_sources=True):
         "hospitals": facilities,
         "doctors": doctors,
     }
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    def _strip_empty(obj):
+        if isinstance(obj, dict):
+            return {k: _strip_empty(v) for k, v in obj.items()
+                    if v not in (None, "", [], {}) and not (k == "sources" and v == [obj.get("source")])}
+        if isinstance(obj, list):
+            return [_strip_empty(v) for v in obj]
+        return obj
+    OUT.write_text(json.dumps(_strip_empty(payload), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return payload
 
 
