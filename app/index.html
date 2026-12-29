@@ -964,7 +964,19 @@
   .topnav a:hover{background:#f2f4f7;border-color:transparent;color:#1f2937;transform:none}
   .topnav a.active{background:#0077b6;color:#fff;border-color:#0077b6;box-shadow:none}
   .sample-banner{background:#fff;border-bottom:1px solid var(--line);color:#475467;
-    font-weight:500;font-size:.9rem;padding:9px 14px;backdrop-filter:none}
+    font-weight:500;font-size:.9rem;padding:9px 18px;backdrop-filter:none;
+    text-align:center;white-space:normal;overflow:visible;overflow-wrap:anywhere;
+    line-height:1.5;animation:none;transform:none}
+  /* Segment nav: wrap cleanly on laptop so no segment hides off-screen;
+     single scrollable row only on small phones. */
+  .topnav .wrap{display:flex;flex-wrap:wrap;justify-content:center;overflow:visible;
+    max-width:1240px;gap:4px;padding-top:7px;padding-bottom:7px}
+  .topnav a{flex:0 1 auto;white-space:nowrap;padding:6px 10px;font-size:.86rem;min-height:36px}
+  @media(max-width:760px){
+    .topnav .wrap{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;
+      -webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-left:56px;padding-right:56px}
+  }
+  @media(min-width:761px){header .wrap{padding-left:64px;padding-right:64px}}
   .corner-btn{background:#fff;color:#344054;border:1px solid var(--line);
     box-shadow:var(--shadow);backdrop-filter:none;border-radius:12px}
   .corner-btn:hover{border-color:#d0d5dd;transform:none}
@@ -1201,7 +1213,7 @@
     <div class="logo"><a href="#/" aria-label="OfferKhuji BD home">OfferKhuji<span class="dot">.</span>BD</a></div>
     <div class="tagline">বাংলাদেশের সব discount offer এক জায়গায় — brand shop, Facebook page, Daraz/Cartup সবখান থেকে।</div>
     <div class="hero-search-wrap"><div class="search-box"><input type="search" id="heroSearch" placeholder="কী খুঁজছেন? jeans, Doctor in Dhaka, Cox's Bazar hotel…" aria-label="Search offers" autocomplete="off"></div><div class="loc-suggestions" id="heroSuggestions" hidden></div></div>
-    <div class="hero-badges"><a class="hero-badge" href="#/fashion">👕 Fashion</a><a class="hero-badge" href="#/ecommerce">🛍️ E-commerce</a><a class="hero-badge" href="#/card">💳 Card &amp; MFS</a><a class="hero-badge" href="#/gadget">📱 Gadget</a><a class="hero-badge" href="#/restaurant">🍽️ Restaurant</a><a class="hero-badge" href="#/resort">🏨 Resort &amp; Hotel</a><a class="hero-badge" href="#/transport">✈️ Transport</a><a class="hero-badge" href="#/tourism">🧭 Tourism</a><a class="hero-badge" href="#/services">🛎️ Services</a><a class="hero-badge" href="#/vehicle">🚗 গাড়ি ও বাইক</a><a class="hero-badge" href="#/perfume">🌸 Perfume</a><a class="hero-badge" href="#/superstore">🛒 Superstore</a><a class="hero-badge" href="#/electronics">📺 Electronics</a><a class="hero-badge" href="#/furniture">🪑 Furniture</a><a class="hero-badge" href="#/doctor">🩺 Doctor ও Hospital</a><span class="hero-badge">প্রতি ৬ ঘণ্টায় update</span></div>
+    <div class="hero-badges"><span class="hero-badge">প্রতি ৬ ঘণ্টায় update</span></div>
   </div>
 </header>
 <nav class="topnav" aria-label="Offer segments"><div class="wrap">
@@ -6001,6 +6013,16 @@ function applyRoute(){
     routeStack.push(route); routeStackIndex = routeStack.length-1;
   }
   currentRoute = route;
+  if (changed){
+    var gs=document.getElementById("globalSearch"); if (gs) gs.value="";
+    var so=document.getElementById("searchOverlay"); if (so) so.classList.remove("open");
+    if (route!=="fashion"){
+      var hs=document.getElementById("heroSearch"); if (hs) hs.value="";
+      var si=document.getElementById("searchInput"); if (si) si.value="";
+      if (typeof state!=="undefined" && state.search){ state.search=""; if (typeof renderOffers==="function") renderOffers(); }
+      var hsg=document.getElementById("heroSuggestions"); if (hsg) hsg.hidden=true;
+    }
+  }
   Array.prototype.forEach.call(document.querySelectorAll(".view[data-view]"), function(view){
     view.hidden = view.getAttribute("data-view") !== route;
   });
@@ -6792,8 +6814,14 @@ function renderStrips(){
   bestPool = bestPool.concat(mergedElectronics()).concat(ecommerceOffers())
     .concat(perfumeOffers())
     .concat(typeof SUPERSTORE_OFFERS!=="undefined"?SUPERSTORE_OFFERS:[]);
+  var bestSeen={};
   var best = dedupeOffers(bestPool.filter(function(o){ return o.oldPrice && o.newPrice && o.newPrice < o.oldPrice; }))
-    .sort(function(a,b){ return discountPct(b)-discountPct(a); }).slice(0,12);
+    .sort(function(a,b){ return discountPct(b)-discountPct(a); })
+    .filter(function(o){
+      var k=((o.shopName||"")+"|"+(o.title||"")).toLowerCase().replace(/\s+/g," ").trim()
+        +"|"+o.oldPrice+"|"+o.newPrice;
+      if (bestSeen[k]) return false; bestSeen[k]=1; return true;
+    }).slice(0,12);
   document.getElementById("bestGrid").innerHTML = best.map(fashionCardHtml).join("");
   var pool = [];
   (typeof CARD_OFFERS!=="undefined"?CARD_OFFERS:[]).forEach(function(o){ pool.push({name:o.provider,title:o.title,validTo:o.validTo,url:o.sourceUrl,img:o.imageUrl,tag:"Card & MFS"}); });
@@ -7143,8 +7171,11 @@ function renderDoctors(){
       return false;
     return true;
   });
-  document.getElementById("hospitalResultCount").textContent =
-    bnNum(hospitals.length) + "টা hospital / diagnostic centre";
+  var hospTotal=(DOCTORS_DATA.hospitals||[]).length;
+  var hospFiltered = !!(q || doctorState.city || doctorState.specialty);
+  document.getElementById("hospitalResultCount").textContent = hospFiltered
+    ? "Filter অনুযায়ী " + bnNum(hospitals.length) + "টা hospital / diagnostic centre (মোট " + bnNum(hospTotal) + "টা)"
+    : bnNum(hospitals.length) + "টা hospital / diagnostic centre";
   document.getElementById("hospitalGrid").innerHTML = hospitals.map(hospitalCardHtml).join("");
   updateSegmentCounts();
 }
