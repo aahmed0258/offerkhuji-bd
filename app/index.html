@@ -1188,6 +1188,24 @@
     .segment-tile:hover,.offer-card:hover,.brand-tile:hover,.shop-tile:hover,
     .chip:hover,.topnav a:hover,a.hero-badge:hover,.visit-btn:hover{transform:none}
   }
+  /* Homepage top brands + all-brands directory (short homepage) */
+  #homeBrandGrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .brand-photo-wrap{position:relative;margin:-4px -2px 10px}
+  .brand-photo{width:100%;height:86px;object-fit:cover;border-radius:10px;display:block;background:#f2f4f7}
+  .brand-logo-badge{position:absolute;left:8px;bottom:8px;width:38px;height:38px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:3px;box-sizing:border-box}
+  .brand-max{display:inline-block;margin-top:7px;background:#fff1e6;color:#c2410c;border:1px solid #ffd6bd;border-radius:999px;padding:2px 9px;font-size:.8rem;font-weight:700}
+  .directory-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(152px,1fr));gap:10px}
+  .directory-item{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;padding:14px 9px;border-radius:14px;min-height:132px;justify-content:center;width:100%;box-sizing:border-box}
+  .directory-item .brand-logo{width:46px;height:46px;margin:0}
+  .directory-item .dir-photo{width:100%;height:62px;object-fit:cover;border-radius:9px}
+  .directory-item .dir-name{font-weight:600;color:#1f2937;overflow-wrap:anywhere}
+  .directory-item .dir-count{background:transparent;padding:0}
+  .directory-item .dir-max{color:#c2410c;font-weight:700;font-size:.82rem}
+  @media(max-width:640px){
+    #homeBrandGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .brand-photo{height:72px}
+    .directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
 </style>
 </head>
 <body>
@@ -1274,21 +1292,16 @@
 
   <section id="homeBrands">
     <h2>Search by Brand — জনপ্রিয় ব্র্যান্ড</h2>
-    <p class="sub">Brand-এ click করলেই Fashion page-এ সেই brand-এর offer দেখাবে।</p>
+    <p class="sub">সবচেয়ে জনপ্রিয় ৮টা brand — click করলেই সেই brand-এর offer দেখাবে।</p>
     <div class="brand-grid" id="homeBrandGrid"></div>
-    <a class="see-all-link" href="#/fashion">সব brand ও fashion offer দেখুন →</a>
-  </section>
-
-  <section id="brandDirectory">
-    <h2>🏬 Brand ও Shop Directory</h2>
-    <p class="sub">সব brand/shop একসাথে — offer countসহ। যেখানে এখন discount নেই, সেখানে সেটাই লেখা আছে।</p>
-    <div id="directoryGrid"></div>
+    <a class="see-all-link" href="#/brands">সব brand দেখুন →</a>
   </section>
 
   <section id="homeCategories">
     <h2>Shop by Category — ক্যাটাগরি</h2>
-    <p class="sub">Jeans, panjabi, saree, shoes, watch — বেছে নিন।</p>
+    <p class="sub">জনপ্রিয় category গুলো — বেছে নিন।</p>
     <div class="chip-row" id="homeCategoryChips"></div>
+    <a class="see-all-link" href="#/fashion">সব category দেখুন →</a>
   </section>
   <!-- Submit offer -->
   <section id="submit">
@@ -1312,14 +1325,35 @@
 
 </div>
 
+<div class="view" id="view-brands" data-view="brands" hidden>
+  <a class="back-home" href="#/">← হোমে ফিরুন</a>
+  <section id="brandDirectory">
+    <h2>🏬 সব Brand ও Shop</h2>
+    <p class="sub">সব brand/shop একসাথে — logo, offer count ও সবচেয়ে বড় discountসহ। Shop-এ click করলেই তার offer দেখাবে; যেখানে এখন discount নেই, সেখানে সেটাই লেখা আছে।</p>
+    <div id="directoryGrid"></div>
+  </section>
+</div>
+
+<div class="view" id="view-shop" data-view="shop" hidden>
+  <a class="back-home" href="#/brands">← সব brand-এ ফিরুন</a>
+  <section id="shopOffers">
+    <h2 id="shopTitle">Shop-এর offer</h2>
+    <p class="sub" id="shopSub"></p>
+    <p class="result-count" id="shopResultCount"></p>
+    <div class="offer-grid" id="shopOfferGrid"></div>
+    <div class="empty" id="shopEmpty" style="display:none"></div>
+  </section>
+</div>
+
 <div class="view" id="view-fashion" data-view="fashion" hidden>
   <a class="back-home" href="#/">← হোমে ফিরুন</a>
 
   <!-- 1. Search by Brand -->
   <section id="brands">
     <h2>Search by Brand — ব্র্যান্ড অনুযায়ী খুঁজুন</h2>
-    <p class="sub">Top brand shop ও popular showroom — ট্যাপ করলেই সেই brand-এর offer দেখাবে।</p>
+    <p class="sub">জনপ্রিয় brand গুলো — ট্যাপ করলেই সেই brand-এর offer দেখাবে।</p>
     <div class="brand-grid" id="brandGrid"></div>
+    <a class="see-all-link" href="#/brands">সব brand দেখুন →</a>
   </section>
 
   <!-- 2. Shop by Category -->
@@ -5957,7 +5991,7 @@ function mergedPlatformTiles(){
   return order.map(function(n){ return byName[n]; }).filter(function(t){ return t.renderTile !== false; });
 }
 function ecomGadgetOffers(){ return ECOM_GADGET_OFFERS.filter(function(o){ return o.segment==="gadget"; }); }
-function mergedGadget(){ var seen={},out=[]; GADGET_OFFERS.concat(TECH_OFFERS.filter(function(o){return o.category!=="Shoe";})).concat(GADGETSHOP_OFFERS).concat(ecomGadgetOffers()).concat(brandAuditOffers("gadget")).concat(LOCAL_OFFERS.filter(function(o){return o.category==="Trimmer"||(o.category==="Accessories"&&o.shopName==="Shaver Shop Bangladesh");})).forEach(function(o){ var k=o.sourceUrl||o.title; if(!seen[k]){seen[k]=1;out.push(o);} }); return out; }
+function mergedGadget(){ var seen={},out=[]; (typeof GADGET_OFFERS!=="undefined"&&GADGET_OFFERS||[]).concat(TECH_OFFERS.filter(function(o){return o.category!=="Shoe";})).concat(GADGETSHOP_OFFERS).concat(ecomGadgetOffers()).concat(brandAuditOffers("gadget")).concat(LOCAL_OFFERS.filter(function(o){return o.category==="Trimmer"||(o.category==="Accessories"&&o.shopName==="Shaver Shop Bangladesh");})).forEach(function(o){ var k=o.sourceUrl||o.title; if(!seen[k]){seen[k]=1;out.push(o);} }); return out; }
 function mergeShoeOffers(list){ var seen={}; list.forEach(function(o){seen[o.sourceUrl||o.title]=1;});
   var extra = TECH_OFFERS.filter(function(o){return o.category==="Shoe";})
     .concat(LOCAL_OFFERS.filter(function(o){return ["Shoe","Shoes","Shirt","T-Shirt","Panjabi","Dress","Jeans","Wallet","Belt"].indexOf(o.category)>=0 || (o.category==="Accessories"&&o.shopName==="SSB Leather");}))
@@ -5974,13 +6008,13 @@ function mergeShoeOffers(list){ var seen={}; list.forEach(function(o){seen[o.sou
 var ROUTES = { "": "home", "/": "home", "/fashion": "fashion", "/card": "card",
   "/gadget": "gadget", "/restaurant": "restaurant", "/resort": "resort",
   "/transport": "transport", "/tourism": "tourism", "/services": "services", "/vehicle": "vehicle", "/perfume": "perfume",
-  "/superstore": "superstore", "/electronics": "electronics",
+  "/superstore": "superstore", "/electronics": "electronics", "/brands": "brands", "/shop": "shop",
   "/furniture": "furniture", "/jewellery": "jewellery", "/ecommerce": "ecommerce", "/doctor": "doctor" };
 var LEGACY_ROUTES = { "#brands":"fashion", "#categories":"fashion", "#search":"fashion",
   "#offers":"fashion", "#gadgetOffers":"gadget", "#cardOffers":"card",
   "#restaurantOffers":"restaurant", "#resortOffers":"resort",
   "#transportOffers":"transport", "#tourismOffers":"tourism", "#servicesOffers":"services", "#perfumeOffers":"perfume", "#superstoreOffers":"superstore", "#electronicsOffers":"electronics", "#furnitureOffers":"furniture", "#bestToday":"home", "#endingSoon":"home",
-  "#comingSoon":"jewellery", "#submit":"home", "#ecommerceOffers":"ecommerce", "#doctorOffers":"doctor" };
+  "#comingSoon":"jewellery", "#submit":"home", "#brandDirectory":"brands", "#homeBrands":"home", "#ecommerceOffers":"ecommerce", "#doctorOffers":"doctor" };
 var currentRoute = "home";
 function routeFromHash(){
   var h = window.location.hash || "";
@@ -6098,36 +6132,75 @@ function updateBannerTotal(){
     bnNum((typeof DOCTORS_DATA!=="undefined"&&DOCTORS_DATA.doctors)?DOCTORS_DATA.doctors.length:0) +
     " জন doctor-এর তথ্য — প্রতি ৬ ঘণ্টায় update হয়।";
 }
+function offerPct(o){
+  if (o && o.discountPercent) return Math.round(o.discountPercent);
+  if (o && o.oldPrice && o.newPrice) return Math.round((1-o.newPrice/o.oldPrice)*100);
+  return 0;
+}
+function shopStats(offers){
+  var max=0, best=null;
+  (offers||[]).forEach(function(o){ var p=offerPct(o); if(p>max){max=p;best=o;} });
+  return {count:(offers||[]).length, max:max, best:best};
+}
+var POPULAR_BRANDS = ["Bata","Apex","Infinity","SaRa Lifestyle","ILLIYEEN","Ecstasy","Le Reve","Sailor",
+  "Aarong","Yellow","Rise","Twelve","Richman","Cats Eye","Kay Kraft","Pride Limited","Step","Lotto",
+  "Gentle Park","Trendz","Klubhaus","Fabrilife","Valor","Freeland","Watch Shop BD","Time Park"];
+function fashionBrandNames(){
+  var seen={}, out=[];
+  BRANDS.concat(OFFERS.map(function(o){return o.brand;})).forEach(function(b){
+    if(b && !seen[b]){seen[b]=1;out.push(b);}
+  });
+  return out;
+}
+function topFashionBrands(){
+  return fashionBrandNames().map(function(b){
+    var offers=OFFERS.filter(function(o){return o.brand===b;});
+    var st=shopStats(offers), rank=POPULAR_BRANDS.indexOf(b);
+    return {name:b,count:st.count,max:st.max,best:st.best,rank:(rank<0?999:rank)};
+  }).filter(function(x){return x.count>0;})
+    .sort(function(a,b){return a.rank-b.rank || b.max-a.max || b.count-a.count || a.name.localeCompare(b.name);})
+    .slice(0,8);
+}
+function brandTileHtml(x, attr){
+  var b=x.name, info=BRAND_INFO[b];
+  var photo=x.best && x.best.imageUrl
+    ? '<div class="brand-photo-wrap"><img class="brand-photo" src="'+esc(x.best.imageUrl)+'" alt="'+esc(b)+' offer photo" loading="lazy" onerror="this.parentNode.style.display=\'none\'">' +
+      (info?'<img class="brand-logo-badge" src="https://www.google.com/s2/favicons?domain='+esc(info.domain)+'&sz=128" alt="'+esc(b)+' logo" loading="lazy" onerror="this.remove()">':"")+'</div>'
+    : (info?'<img class="brand-logo" src="https://www.google.com/s2/favicons?domain='+esc(info.domain)+'&sz=128" alt="'+esc(b)+' logo" loading="lazy" onerror="this.remove()">':"");
+  return '<div class="brand-tile'+(state.brand===b?" active":"")+'" '+attr+'="'+esc(b)+'" role="button" tabindex="0" aria-label="'+esc(b)+' offer দেখুন">' +
+    photo+'<div class="brand-name">'+esc(b)+'</div><div class="brand-count">'+bnNum(x.count)+'টা offer</div>' +
+    (x.max?'<span class="brand-max">সর্বোচ্চ -'+bnNum(x.max)+'% ছাড়</span>':"")+'</div>';
+}
+function openFashionBrand(b){
+  state.brand=b; state.category=""; state.search=""; state.collection="";
+  var hs=document.getElementById("heroSearch"); if(hs) hs.value="";
+  var si=document.getElementById("searchInput"); if(si) si.value="";
+  renderAll(); goToRoute("fashion");
+  setTimeout(function(){ var el=document.getElementById("offers"); if(el) el.scrollIntoView({behavior:"smooth"}); },80);
+}
 function renderHomePreview(){
-  var grid = document.getElementById("homeBrandGrid");
-  if (grid){
-    var brands = BRANDS.filter(function(b){ return OFFERS.some(function(o){ return o.brand === b; }); }).slice(0, 14);
-    grid.innerHTML = brands.map(function(b){ var i = BRANDS.indexOf(b);
-      var count = OFFERS.filter(function(o){ return o.brand === b; }).length;
-      var info = BRAND_INFO[b];
-      var avatar = '<div class="brand-avatar" style="background:' + BRAND_COLORS[i % BRAND_COLORS.length] +
-        (info ? ';display:none' : '') + '">' + esc(b.charAt(0)) + "</div>";
-      var logo = info ? '<img class="brand-logo" alt="' + esc(b) + ' logo" loading="lazy" ' +
-        'src="https://www.google.com/s2/favicons?domain=' + esc(info.domain) + '&sz=128" ' +
-        'onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'">' : "";
-      return '<div class="brand-tile" data-home-brand="' + esc(b) + '" role="button" tabindex="0" aria-label="' +
-        esc(b) + ' offer দেখুন">' + logo + avatar + '<div class="brand-name">' + esc(b) + "</div>" +
-        '<div class="brand-count">' + count + " offer</div></div>";
-    }).join("");
-    Array.prototype.forEach.call(grid.querySelectorAll("[data-home-brand]"), function(tile){
-      function open(){ state.brand = tile.getAttribute("data-home-brand"); state.category = ""; state.search = ""; state.collection = ""; document.getElementById("heroSearch").value = ""; document.getElementById("searchInput").value = ""; renderAll(); goToRoute("fashion"); }
-      tile.addEventListener("click", open);
-      tile.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " "){ e.preventDefault(); open(); } });
+  var grid=document.getElementById("homeBrandGrid");
+  if(grid){
+    grid.innerHTML=topFashionBrands().map(function(x){return brandTileHtml(x,"data-home-brand");}).join("");
+    Array.prototype.forEach.call(grid.querySelectorAll("[data-home-brand]"),function(tile){
+      function open(){openFashionBrand(tile.getAttribute("data-home-brand"));}
+      tile.addEventListener("click",open);
+      tile.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();open();}});
     });
   }
-  var row = document.getElementById("homeCategoryChips");
-  if (row){
-    row.innerHTML = CATEGORIES.map(function(c){
-      return '<button type="button" class="chip" data-home-cat="' + esc(c) + '">' + esc(c) + "</button>";
+  var row=document.getElementById("homeCategoryChips");
+  if(row){
+    var cats=["Panjabi","Shoes","Saree","Shirt","Jeans","Watch"].filter(function(c){return CATEGORIES.indexOf(c)>=0;});
+    row.innerHTML=cats.map(function(c){
+      var n=OFFERS.filter(function(o){return o.category===c;}).length;
+      return '<button type="button" class="chip" data-home-cat="'+esc(c)+'">'+esc(c)+' ('+bnNum(n)+')</button>';
     }).join("");
-    Array.prototype.forEach.call(row.querySelectorAll("[data-home-cat]"), function(chip){
-      chip.addEventListener("click", function(){
-        state.category = chip.getAttribute("data-home-cat"); state.brand = ""; state.search = ""; state.collection = ""; document.getElementById("heroSearch").value = ""; document.getElementById("searchInput").value = ""; renderAll(); goToRoute("fashion");
+    Array.prototype.forEach.call(row.querySelectorAll("[data-home-cat]"),function(chip){
+      chip.addEventListener("click",function(){
+        state.category=chip.getAttribute("data-home-cat"); state.brand=""; state.search=""; state.collection="";
+        var hs=document.getElementById("heroSearch"); if(hs) hs.value="";
+        var si=document.getElementById("searchInput"); if(si) si.value="";
+        renderAll(); goToRoute("fashion");
       });
     });
   }
@@ -6135,41 +6208,24 @@ function renderHomePreview(){
 
 /* ---------- Brand tiles ---------- */
 function renderBrands(){
-  var grid = document.getElementById("brandGrid");
-  grid.innerHTML = BRANDS.map(function(b){ var i = BRANDS.indexOf(b);
-    var count = OFFERS.filter(function(o){ return o.brand === b; }).length;
-    var info = BRAND_INFO[b];
-    var avatar = '<div class="brand-avatar" style="background:' + BRAND_COLORS[i % BRAND_COLORS.length] +
-      (info ? ';display:none' : '') + '">' + esc(b.charAt(0)) + "</div>";
-    var logo = info
-      ? '<img class="brand-logo" alt="' + esc(b) + ' logo" loading="lazy" ' +
-        'src="https://www.google.com/s2/favicons?domain=' + esc(info.domain) + '&sz=128" ' +
-        'onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'">'
-      : "";
-    var siteLink = info
-      ? '<a class="brand-site-link" href="' + esc(info.url) + '" target="_blank" rel="noopener" ' +
-        'title="' + esc(b) + ' official website" aria-label="' + esc(b) + ' official website">↗</a>'
-      : "";
-    return '<div class="brand-tile' + (state.brand === b ? " active" : "") + (count ? "" : " no-offer") + '" data-brand="' + esc(b) +
-      '" role="button" tabindex="0" aria-label="Filter by ' + esc(b) + '">' +
-      siteLink + logo + avatar +
-      '<div class="brand-name">' + esc(b) + "</div>" +
-      '<div class="brand-count">' + (count ? count + " offer" : "এখন discount নেই / currently no discount") + "</div></div>";
-  }).join("");
-  Array.prototype.forEach.call(grid.querySelectorAll(".brand-tile"), function(tile){
+  var grid=document.getElementById("brandGrid");
+  if(!grid) return;
+  var top=topFashionBrands();
+  if(state.brand && !top.some(function(x){return x.name===state.brand;})){
+    var offers=OFFERS.filter(function(o){return o.brand===state.brand;});
+    var st=shopStats(offers);
+    top=[{name:state.brand,count:st.count,max:st.max,best:st.best}].concat(top).slice(0,8);
+  }
+  grid.innerHTML=top.map(function(x){return brandTileHtml(x,"data-brand");}).join("");
+  Array.prototype.forEach.call(grid.querySelectorAll("[data-brand]"),function(tile){
     function toggle(){
-      var b = tile.getAttribute("data-brand");
-      state.brand = (state.brand === b) ? "" : b;
+      var b=tile.getAttribute("data-brand");
+      state.brand=(state.brand===b)?"":b;
       renderAll();
       document.getElementById("offers").scrollIntoView({behavior:"smooth"});
     }
-    tile.addEventListener("click", function(e){
-      if (e.target.closest(".brand-site-link")) return; /* official-site link opens separately */
-      toggle();
-    });
-    tile.addEventListener("keydown", function(e){
-      if (e.key === "Enter" || e.key === " "){ e.preventDefault(); toggle(); }
-    });
+    tile.addEventListener("click",toggle);
+    tile.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle();}});
   });
 }
 
@@ -7480,73 +7536,168 @@ function renderPromoStrip(){
   });
 }
 
-/* ---------- Brand/shop directory with counts incl. 0 ---------- */
-function renderBrandDirectory(){
-  var el = document.getElementById("directoryGrid");
-  if (!el || typeof PLATFORM_TILES==="undefined") return;
-  function item(name, count, route, brand){
-    var label = count ? bnNum(count)+"টা offer" : "এখন discount নেই";
-    return '<button type="button" class="directory-item' + (count?"":" no-offer") + '" data-dir-route="' + esc(route) + '"' +
-      (brand?' data-dir-brand="'+esc(brand)+'"':"") + '>' + esc(name) +
-      '<span class="dir-count">' + label + '</span></button>';
+/* ---------- All brands/shops directory + shop offers view ---------- */
+var selectedShop=null;
+function domainOf(url){
+  try{ return new URL(url).hostname.replace(/^www\./,""); }catch(e){ return ""; }
+}
+function shopOffersFor(route,name){
+  function byShop(list){ return (list||[]).filter(function(o){return o.shopName===name;}); }
+  if(route==="fashion") return OFFERS.filter(function(o){return o.brand===name||o.shopName===name;});
+  if(route==="gadget") return byShop(mergedGadget());
+  if(route==="electronics") return byShop(mergedElectronics());
+  if(route==="ecommerce") return byShop(ecommerceOffers());
+  if(route==="perfume") return byShop(perfumeOffers());
+  if(route==="superstore") return byShop(typeof SUPERSTORE_OFFERS!=="undefined"?SUPERSTORE_OFFERS:[]);
+  if(route==="furniture") return byShop(typeof FURNITURE_OFFERS!=="undefined"?FURNITURE_OFFERS:[]);
+  if(route==="tourism") return mergedTourism().filter(function(o){return o.provider===name;});
+  return [];
+}
+function renderShopView(){
+  var title=document.getElementById("shopTitle"), sub=document.getElementById("shopSub"),
+      count=document.getElementById("shopResultCount"), grid=document.getElementById("shopOfferGrid"),
+      empty=document.getElementById("shopEmpty");
+  if(!title||!grid) return;
+  if(!selectedShop){
+    title.textContent="Shop-এর offer"; sub.textContent="আগে সব brand থেকে একটি shop বেছে নিন।";
+    count.textContent=""; grid.innerHTML=""; empty.style.display="block";
+    empty.innerHTML='কোনো shop বাছা হয়নি — <a href="#/brands">সব brand দেখুন</a>';
+    return;
   }
-  var fashion = BRANDS.map(function(b){
-    return item(b, OFFERS.filter(function(o){ return o.brand===b; }).length, "fashion", b);
+  var offers=shopOffersFor(selectedShop.route,selectedShop.name).slice()
+    .sort(function(a,b){return offerPct(b)-offerPct(a);});
+  var st=shopStats(offers);
+  title.textContent=selectedShop.name+" — offer";
+  sub.textContent=offers.length
+    ? "এই shop-এর চলমান discount offer — click করলেই সরাসরি shop-এর offer page-এ যাবেন।"
+    : "এই মুহূর্তে এই shop-এ কোনো discount নেই / currently no discount.";
+  count.textContent=offers.length
+    ? bnNum(offers.length)+"টা offer পাওয়া গেছে"+(st.max?" — সর্বোচ্চ -"+bnNum(st.max)+"% ছাড়":"")
+    : "০টা offer";
+  empty.style.display=offers.length?"none":"block";
+  empty.innerHTML=offers.length?"":'এখন discount নেই। '+(selectedShop.url
+    ? '<a href="'+esc(selectedShop.url)+'" target="_blank" rel="noopener">Shop-এর official page দেখুন →</a>' : "");
+  grid.innerHTML=offers.map(function(o){
+    var pct=offerPct(o), price=o.newPrice||o.price;
+    return '<article class="offer-card"><div class="offer-thumb">'+(pct?'<span class="discount-badge">-'+bnNum(pct)+'%</span>':"")+
+      '<span class="source-badge">'+esc(o.category||o.type||"Offer")+'</span><span class="real-badge">✓ যাচাই করা</span>'+
+      (o.imageUrl?'<img class="offer-img" src="'+esc(o.imageUrl)+'" alt="'+esc(o.title)+'" loading="lazy" onerror="this.remove()">':"")+'</div>'+
+      '<div class="offer-body"><div class="offer-shop">'+esc(selectedShop.name)+'</div>'+
+      '<div class="offer-title">'+esc(o.title)+'</div>'+
+      (o.detail?'<div class="offer-meta">'+esc(o.detail)+'</div>':"")+
+      ((o.city||o.area)?'<div class="offer-meta">'+esc([o.city,o.area].filter(Boolean).join(" · "))+'</div>':"")+
+      (price?'<div class="price-row">'+(o.oldPrice?'<span class="old-price">'+taka(o.oldPrice)+'</span>':"")+
+        '<span class="new-price">'+taka(price)+'</span></div>':"")+
+      '<div class="expiry">মেয়াদ: '+(o.validTo?esc(o.validTo)+" পর্যন্ত":"shop-এর page-এ দেখুন")+'</div>'+
+      '<a class="visit-btn" href="'+esc(o.sourceUrl)+'" target="_blank" rel="noopener">Shop-এ যান / Visit shop</a></div></article>';
   }).join("");
-  var electronics = mergedElectronicsShops().map(function(s){
-    return item(s.name, mergedElectronics().filter(function(o){ return o.shopName===s.name; }).length, "electronics", "");
+}
+function openShop(route,name,url){
+  if(route==="fashion"){ openFashionBrand(name); return; }
+  selectedShop={route:route,name:name,url:url||""};
+  renderShopView(); goToRoute("shop");
+}
+function renderBrandDirectory(){
+  var el=document.getElementById("directoryGrid");
+  if(!el || typeof PLATFORM_TILES==="undefined") return;
+  function item(name,offers,route,url){
+    var st=shopStats(offers), info=BRAND_INFO[name];
+    var domain=(info&&info.domain)||domainOf(url)||(st.best&&(st.best.logoDomain||domainOf(st.best.sourceUrl)))||"";
+    var visual=domain
+      ? '<img class="brand-logo" src="https://www.google.com/s2/favicons?domain='+esc(domain)+'&sz=128" alt="'+esc(name)+' logo" loading="lazy" onerror="this.remove()">'
+      : (st.best&&st.best.imageUrl?'<img class="dir-photo" src="'+esc(st.best.imageUrl)+'" alt="'+esc(name)+' offer photo" loading="lazy" onerror="this.remove()">':"");
+    return '<button type="button" class="directory-item'+(st.count?"":" no-offer")+'" data-dir-route="'+esc(route)+
+      '" data-dir-name="'+esc(name)+'" data-dir-url="'+esc(url||"")+'" aria-label="'+esc(name)+' offer দেখুন">'+visual+
+      '<span class="dir-name">'+esc(name)+'</span>'+
+      '<span class="dir-count">'+(st.count?bnNum(st.count)+"টা offer":"এখন discount নেই")+'</span>'+
+      (st.max?'<span class="dir-max">সর্বোচ্চ -'+bnNum(st.max)+'% ছাড়</span>':"")+'</button>';
+  }
+  function group(label,items){ return items?'<div class="directory-group">'+label+'</div><div class="directory-grid">'+items+'</div>':""; }
+  function shopsFrom(offers,route,urlOf){
+    var seen={},out=[];
+    (offers||[]).forEach(function(o){
+      var n=o.shopName||o.provider;
+      if(n&&!seen[n]){seen[n]=1;out.push({name:n,url:urlOf?urlOf(o):""});}
+    });
+    return out.map(function(sh){return item(sh.name,shopOffersFor(route,sh.name),route,sh.url);}).join("");
+  }
+  var shown={};
+  function mark(htmlNames){ htmlNames.forEach(function(n){shown[n]=1;}); }
+
+  var fashionNames=fashionBrandNames();
+  mark(fashionNames);
+  var fashion=fashionNames.map(function(b){
+    return item(b,OFFERS.filter(function(o){return o.brand===b;}),"fashion",(BRAND_INFO[b]||{}).url||"");
   }).join("");
-  var platforms = mergedPlatformTiles().map(function(t){
-    return '<a class="directory-item" href="' + esc(t.campaignUrl || t.url) + '" target="_blank" rel="noopener">' + esc(t.shopName) +
-      '<span class="dir-count">official page</span></a>';
+
+  var gadgetOffers=mergedGadget();
+  mark(gadgetOffers.map(function(o){return o.shopName;}));
+  var gadget=shopsFrom(gadgetOffers,"gadget",function(o){return o.sourceUrl;});
+
+  var elecShops=mergedElectronicsShops();
+  mark(elecShops.map(function(x){return x.name;}));
+  var electronics=elecShops.map(function(sh){
+    return item(sh.name,shopOffersFor("electronics",sh.name),"electronics",sh.url||"");
   }).join("");
-  var ecomShops = [];
-  ecommerceOffers().forEach(function(o){ if (ecomShops.indexOf(o.shopName)<0) ecomShops.push(o.shopName); });
-  var ecom = ecomShops.map(function(n){
-    return item(n, ecommerceOffers().filter(function(o){ return o.shopName===n; }).length, "ecommerce", "");
+
+  var perfume=shopsFrom(perfumeOffers(),"perfume",function(o){return o.sourceUrl;});
+  mark(perfumeOffers().map(function(o){return o.shopName;}));
+  var superstore=shopsFrom(typeof SUPERSTORE_OFFERS!=="undefined"?SUPERSTORE_OFFERS:[],"superstore",function(o){return o.sourceUrl;});
+  mark((typeof SUPERSTORE_OFFERS!=="undefined"?SUPERSTORE_OFFERS:[]).map(function(o){return o.shopName;}));
+
+  var furnShops=[],fseen={};
+  ((typeof FURNITURE_SHOPS!=="undefined"?FURNITURE_SHOPS:[]).concat(
+    brandAuditTiles("furniture").map(function(t){return {name:t.name,url:t.website};})))
+    .forEach(function(sh){if(!fseen[sh.name]){fseen[sh.name]=1;furnShops.push(sh);}});
+  mark(furnShops.map(function(x){return x.name;}));
+  var furniture=furnShops.map(function(sh){
+    return item(sh.name,shopOffersFor("furniture",sh.name),"furniture",sh.url||"");
   }).join("");
-  var tourOps = [];
-  if (typeof TOURISM_OFFERS!=="undefined") mergedTourism().forEach(function(o){ if (tourOps.indexOf(o.provider)<0) tourOps.push(o.provider); });
-  var tourism = tourOps.map(function(n){
-    return item(n, mergedTourism().filter(function(o){ return o.provider===n; }).length, "tourism", "");
+
+  var ecomOffers=ecommerceOffers();
+  var ecom=shopsFrom(ecomOffers,"ecommerce",function(o){return o.sourceUrl;});
+  mark(ecomOffers.map(function(o){return o.shopName;}));
+  var platforms=mergedPlatformTiles().filter(function(t){return !shown[t.shopName];}).map(function(t){
+    shown[t.shopName]=1;
+    return item(t.shopName,[],"ecommerce",t.campaignUrl||t.url||"");
   }).join("");
-  var shownNames={};
-  BRANDS.forEach(function(b){ shownNames[b]=1; });
-  mergedElectronicsShops().forEach(function(sh){ shownNames[sh.name]=1; });
-  mergedPlatformTiles().forEach(function(t){ shownNames[t.shopName]=1; });
-  ecomShops.forEach(function(n){ shownNames[n]=1; });
-  var auditLabels={fashion:"👕 Fashion (brand audit)", gadget:"📱 Gadget shop",
-    electronics:"📺 Electronics shop (brand audit)", furniture:"🪑 Furniture shop",
-    jewellery:"💎 Jewellery shop", superstore:"🛒 Superstore", ecommerce:"🛍️ E-commerce (brand audit)",
-    beauty:"🌸 Beauty shop"};
-  var auditRoutes={fashion:"fashion", gadget:"gadget", electronics:"electronics",
-    furniture:"furniture", jewellery:"jewellery", superstore:"superstore",
-    ecommerce:"ecommerce", beauty:"perfume"};
+
+  var tourOffers=mergedTourism();
+  var tourism=shopsFrom(tourOffers,"tourism",function(o){return o.sourceUrl;});
+  mark(tourOffers.map(function(o){return o.provider;}));
+
+  var auditLabels={fashion:"👕 Fashion — আরো shop",gadget:"📱 Gadget — আরো shop",
+    electronics:"📺 Electronics — আরো shop",furniture:"🪑 Furniture — আরো shop",
+    jewellery:"💎 Jewellery shop",superstore:"🛒 Superstore — আরো shop",
+    ecommerce:"🛍️ E-commerce — আরো shop",beauty:"🌸 Beauty shop"};
+  var auditRoutes={fashion:"fashion",gadget:"gadget",electronics:"electronics",
+    furniture:"furniture",jewellery:"jewellery",superstore:"superstore",
+    ecommerce:"ecommerce",beauty:"perfume"};
   var auditHtml="";
   Object.keys(auditLabels).forEach(function(seg){
-    var tiles=brandAuditTiles(seg).filter(function(t){ return !shownNames[t.name]; });
-    if (!tiles.length) return;
-    auditHtml += '<div class="directory-group">' + auditLabels[seg] +
-      ' — এখন discount নেই</div><div class="directory-grid">' +
-      tiles.map(function(t){
-        return '<a class="directory-item no-offer" href="' + esc(t.website||"#") +
-          '" target="_blank" rel="noopener">' + esc(t.name) +
-          '<span class="dir-count">এখন discount নেই</span></a>';
-      }).join("") + '</div>';
+    var tiles=brandAuditTiles(seg).filter(function(t){return !shown[t.name];});
+    if(!tiles.length) return;
+    tiles.forEach(function(t){shown[t.name]=1;});
+    auditHtml+=group(auditLabels[seg],tiles.map(function(t){
+      return item(t.name,shopOffersFor(auditRoutes[seg],t.name),auditRoutes[seg],t.website||"");
+    }).join(""));
   });
-  el.innerHTML =
-    '<div class="directory-group">👕 Fashion brand ও shoe/watch shop</div><div class="directory-grid">' + fashion + '</div>' +
-    auditHtml +
-    (tourism ? '<div class="directory-group">🧭 Tourism operator</div><div class="directory-grid">' + tourism + '</div>' : '') +
-    '<div class="directory-group">🛍️ E-commerce</div><div class="directory-grid">' + ecom + platforms + '</div>' +
-    '<div class="directory-group">📺 Electronics shop</div><div class="directory-grid">' + electronics + '</div>';
-  Array.prototype.forEach.call(el.querySelectorAll("[data-dir-route]"), function(btn){
-    btn.addEventListener("click", function(){
-      var brand = btn.getAttribute("data-dir-brand");
-      if (brand){ state.brand = brand; state.category=""; state.search=""; state.collection=""; renderAll(); }
-      goToRoute(btn.getAttribute("data-dir-route"));
+
+  el.innerHTML=
+    group("👕 Fashion brand ও shoe/watch shop",fashion)+
+    group("📱 Gadget & Tech shop",gadget)+
+    group("📺 Electronics shop",electronics)+
+    group("🌸 Perfume ও beauty shop",perfume)+
+    group("🛒 Superstore",superstore)+
+    group("🪑 Furniture shop",furniture)+
+    group("🛍️ E-commerce",ecom+platforms)+
+    group("🧭 Tourism operator",tourism)+auditHtml;
+  Array.prototype.forEach.call(el.querySelectorAll("[data-dir-route]"),function(btn){
+    btn.addEventListener("click",function(){
+      openShop(btn.getAttribute("data-dir-route"),btn.getAttribute("data-dir-name"),btn.getAttribute("data-dir-url"));
     });
   });
+  if(typeof currentRoute!=="undefined" && currentRoute==="shop" && selectedShop) renderShopView();
 }
 
 /* ---------- Best-deals carousel controls ---------- */
