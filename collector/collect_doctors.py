@@ -60,7 +60,9 @@ REGION_FILES = [
     "doctor_exp_south.json",
     "doctor_exp_north.json",
     "doctor_exp_east.json",
-    "doctor_dochub.json",
+    "doctor_dochub_1.json",
+    "doctor_dochub_2.json",
+    "doctor_dochub_3.json",
     "doctor_major.json",
     "doctor_districts.json",
     "doctor_manual.json",
@@ -799,6 +801,17 @@ def collect_doctors(fetch_sources=True):
             return [_strip_empty(v) for v in obj]
         return obj
     OUT.write_text(json.dumps(_strip_empty(payload), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # Split copies for the app fetch (single file exceeds push limits).
+    _docs = payload.get("doctors", [])
+    _n = (len(_docs) + 2) // 3
+    for _i in range(3):
+        _part = {"hospitals": payload.get("hospitals", []) if _i == 0 else [],
+                 "doctors": _docs[_i * _n:(_i + 1) * _n],
+                 "totals": payload.get("totals"), "districts": payload.get("districts"),
+                 "divisions": payload.get("divisions"),
+                 "healthOffers": payload.get("healthOffers", []) if _i == 0 else []}
+        (HERE / f"doctors_part{_i + 1}.json").write_text(
+            json.dumps(_strip_empty(_part), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return payload
 
 
