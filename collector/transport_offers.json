@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T18:24:49.666670+06:00",
+  "generatedAt": "2026-12-29T08:17:34.015753+06:00",
   "note": "Real transport offers fetched from official provider pages; price/discountPercent/validFrom/validTo=null means the page did not state it. Ship price = cheapest stated official round-trip fare.",
   "siteReport": {
     "Biman Bangladesh Airlines": {
       "type": "Flight",
       "base": "https://www.biman-airlines.com/",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (HTTPError)",
       "fetch_errors": [
         "https://www.biman-airlines.com/travel-updates: HTTPError HTTP Error 403: Forbidden"
       ],
@@ -56,24 +56,24 @@
     "Hanif Enterprise": {
       "type": "Bus",
       "base": "https://hanifenterprisebd.com/",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://hanifenterprisebd.com/: RemoteDisconnected Remote end closed connection without response"
+        "https://hanifenterprisebd.com/: URLError <urlopen error [Errno -5] No address associated with hostname>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://hanifenterprisebd.com/: RemoteDisconnected Remote end closed connection without response"
+      "status": "blocked/fetch failed or JS-rendered: https://hanifenterprisebd.com/: URLError <urlopen error [Errno -5] No address associated with hostname>"
     },
     "Ena Transport": {
       "type": "Bus",
       "base": "https://enatransport.net/",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://enatransport.net/: RemoteDisconnected Remote end closed connection without response"
+        "https://enatransport.net/: URLError <urlopen error [Errno -2] Name or service not known>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://enatransport.net/: RemoteDisconnected Remote end closed connection without response"
+      "status": "blocked/fetch failed or JS-rendered: https://enatransport.net/: URLError <urlopen error [Errno -2] Name or service not known>"
     },
     "bdtickets": {
       "type": "Bus",
@@ -88,8 +88,11 @@
       "base": "https://railway.gov.bd/",
       "robots": "robots.txt unreadable (HTTPError)",
       "detail_pages_found": 4,
+      "fetch_errors": [
+        "https://railway.gov.bd/pages/notices/%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A7%8B%E0%A6%9F%E0%A6%BF%E0%A6%B6-o1gvm5-6b237acd99a5e3dc6778750c: URLErro"
+      ],
       "offers_extracted": 0,
-      "status": "no current offers found in fetched official pages"
+      "status": "blocked/fetch failed or JS-rendered: https://railway.gov.bd/pages/notices/%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A7%8B%E0%A6%9F%E0%A6%BF%E0%A6%B6-o1gvm5-6b237acd99a5e3dc6778750c: URLErro"
     },
     "Karnafuly Cruise Line": {
       "type": "Ship",
@@ -126,13 +129,13 @@
     "BIWTC": {
       "type": "Ship",
       "base": "https://biwtc.gov.bd/",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://biwtc.gov.bd/: RemoteDisconnected Remote end closed connection without response"
+        "https://biwtc.gov.bd/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://biwtc.gov.bd/: RemoteDisconnected Remote end closed connection without response"
+      "status": "blocked/fetch failed or JS-rendered: https://biwtc.gov.bd/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     "Pathao": {
       "type": "Ride",
@@ -200,7 +203,7 @@
       "sourceUrl": "https://www.flynovoair.com/offers/web_offer",
       "imageUrl": "https://www.flynovoair.com/assets/images/flynovoair.com.jpg",
       "logoDomain": "flynovoair.com",
-      "lastChecked": "2026-12-28 18:22 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:14 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -217,7 +220,7 @@
       "sourceUrl": "https://www.flynovoair.com/offers/gpstar",
       "imageUrl": "https://www.flynovoair.com/assets/images/flynovoair.com.jpg",
       "logoDomain": "flynovoair.com",
-      "lastChecked": "2026-12-28 18:22 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:14 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -234,7 +237,7 @@
       "sourceUrl": "https://www.flynovoair.com/offers/amex",
       "imageUrl": "https://www.flynovoair.com/assets/images/flynovoair.com.jpg",
       "logoDomain": "flynovoair.com",
-      "lastChecked": "2026-12-28 18:22 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:14 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -251,7 +254,7 @@
       "sourceUrl": "https://airastra.com/offers-and-deals",
       "imageUrl": null,
       "logoDomain": "airastra.com",
-      "lastChecked": "2026-12-28 18:22 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:14 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -268,41 +271,41 @@
       "sourceUrl": "https://airastra.com/offers-and-deals",
       "imageUrl": null,
       "logoDomain": "airastra.com",
-      "lastChecked": "2026-12-28 18:22 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:14 (Asia/Dhaka)",
       "isReal": true
     },
     {
       "provider": "MV Karnafuly Express",
       "type": "Ship",
-      "title": "MV Karnafuly Express — round trip from ৳4,200 (no discount stated)",
-      "detail": "Official page: Lavender/Marigold ৳4,200 round trip / ৳2,200 single, Open Deck ৳4,400, Gladiolus ৳5,000, lounges ৳5,500–5,800, cabins ৳7,000–19,000. Dec 2026–Jan 2027 tide schedule listed. No discount stated.",
-      "route": "Cox's Bazar – Saint Martin",
-      "price": 4200,
-      "discountPercent": null,
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "Schedule changes with tide; check-in 1 hour earlier stated. Note FAQ section on same page still shows older ৳3,500 fares — use main price list and confirm.",
-      "sourceUrl": "https://karnafulyexpress.com.bd/",
-      "imageUrl": "https://karnafulyexpress.com.bd/img/cruise/Website-bg.png",
-      "logoDomain": "karnafulyexpress.com.bd",
-      "lastChecked": "2026-12-29 01:35 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MV Bay One",
-      "type": "Ship",
-      "title": "MV Bay One — official page round trip from ৳3,500 (no discount stated)",
-      "detail": "Official bayone.com.bd lists Economy ৳3,500 round trip / ৳1,800 single, Business ৳4,000, Open Deck ৳4,500, Bunker Bed ৳5,000. No discount stated. Upcoming-schedule section on the page is blank.",
+      "title": "MV Karnafuly Express — Cox's Bazar – Saint Martin round trip from ৳3,500",
+      "detail": "Official ticket price page: round-trip fares from ৳3,500 on the Cox's Bazar – Saint Martin route. Seat/cabin classes and schedule on the official page.",
       "route": "Cox's Bazar – Saint Martin",
       "price": 3500,
       "discountPercent": null,
       "validFrom": null,
       "validTo": null,
-      "conditions": "Seller reports Bay One not operating in 2026–27 and official schedule is blank — confirm it is actually sailing before paying. Replaces stale ৳5,000 Chattogram fare in transport_offers.json.",
-      "sourceUrl": "https://www.bayone.com.bd/",
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://karnafulyexpress.com.bd/",
+      "imageUrl": "https://karnafulyexpress.com.bd/img/cruise/Website-bg.png",
+      "logoDomain": "karnafulyexpress.com.bd",
+      "lastChecked": "2026-12-29 08:16 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "MV Bay One",
+      "type": "Ship",
+      "title": "MV Bay One — Chattogram – Saint Martin round trip from ৳5,000",
+      "detail": "Official ticket price page: round-trip fares from ৳5,000 on the Chattogram – Saint Martin route. Seat/cabin classes and schedule on the official page.",
+      "route": "Chattogram – Saint Martin",
+      "price": 5000,
+      "discountPercent": null,
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://bayone.com.bd/details.html",
       "imageUrl": "https://bayone.com.bd/img/cruise/Website-bg.png",
       "logoDomain": "bayone.com.bd",
-      "lastChecked": "2026-12-29 01:35 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:16 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -319,7 +322,7 @@
       "sourceUrl": "https://www.uber.com/bd/en/uber-one/",
       "imageUrl": "https://d3i4yxtzktqr9n.cloudfront.net/uber-sites/f452c7aefd72a6f52b36705c8015464e.jpg",
       "logoDomain": "uber.com",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:16 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -336,7 +339,7 @@
       "sourceUrl": "https://sharetrip.net/promotions/Bkash-cashback-1126",
       "imageUrl": null,
       "logoDomain": "sharetrip.net",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:16 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -353,7 +356,7 @@
       "sourceUrl": "https://sharetrip.net/promotions/CBC-12-26",
       "imageUrl": null,
       "logoDomain": "sharetrip.net",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:16 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -370,7 +373,7 @@
       "sourceUrl": "https://sharetrip.net/promotions/RobiElite",
       "imageUrl": null,
       "logoDomain": "sharetrip.net",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:16 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -387,7 +390,7 @@
       "sourceUrl": "https://sharetrip.net/promotions/nagad-domestic",
       "imageUrl": null,
       "logoDomain": "sharetrip.net",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:16 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -404,7 +407,7 @@
       "sourceUrl": "https://sharetrip.net/promotions/nagad-domestic",
       "imageUrl": null,
       "logoDomain": "sharetrip.net",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:16 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -421,7 +424,7 @@
       "sourceUrl": "https://sharetrip.net/promotions/Meghna-Bank-EMI-Offer",
       "imageUrl": null,
       "logoDomain": "sharetrip.net",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:16 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -438,7 +441,7 @@
       "sourceUrl": "https://gozayaan.com/campaign/id/746",
       "imageUrl": "https://ik.imagekit.io/w13m3d3rhif/web/general/GoZayaan_Link_Preview_1200x630.png",
       "logoDomain": "gozayaan.com",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:17 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -455,7 +458,7 @@
       "sourceUrl": "https://gozayaan.com/campaign/id/734",
       "imageUrl": "https://ik.imagekit.io/w13m3d3rhif/web/general/GoZayaan_Link_Preview_1200x630.png",
       "logoDomain": "gozayaan.com",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:17 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -472,7 +475,7 @@
       "sourceUrl": "https://gozayaan.com/campaign/id/644",
       "imageUrl": "https://ik.imagekit.io/w13m3d3rhif/web/general/GoZayaan_Link_Preview_1200x630.png",
       "logoDomain": "gozayaan.com",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:17 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -489,7 +492,7 @@
       "sourceUrl": "https://gozayaan.com/campaign/id/724",
       "imageUrl": "https://ik.imagekit.io/w13m3d3rhif/web/general/GoZayaan_Link_Preview_1200x630.png",
       "logoDomain": "gozayaan.com",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:17 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -506,7 +509,7 @@
       "sourceUrl": "https://gozayaan.com/campaign/wings-to-china",
       "imageUrl": null,
       "logoDomain": "gozayaan.com",
-      "lastChecked": "2026-12-28 18:24 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:17 (Asia/Dhaka)",
       "isReal": true
     }
   ]

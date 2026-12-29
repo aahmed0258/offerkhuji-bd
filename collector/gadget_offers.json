@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:58:25.441851+06:00",
+  "generatedAt": "2026-12-29T08:18:33.330249+06:00",
   "note": "Real gadget offers fetched from shop websites; validFrom/validTo=null means the site did not state validity dates. Daraz skipped (affiliate only).",
   "siteReport": {
     "Daraz": {
@@ -27,7 +27,7 @@
         {
           "url": "https://www.startech.com.bd/",
           "finalUrl": "https://www.startech.com.bd/",
-          "bytes": 485647,
+          "bytes": 485636,
           "offers_on_page": 51
         }
       ],
@@ -39,16 +39,34 @@
         "https://www.techlandbd.com/"
       ],
       "offers_extracted": 0,
-      "robots": "fetch failed (HTTP Error 403: Forbidden); shop skipped, not bypassed",
-      "status": "blocked/unreachable at robots.txt — skipped"
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.techlandbd.com/",
+          "finalUrl": "https://www.techlandbd.com/",
+          "bytes": 347471,
+          "offers_on_page": 0
+        }
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable discount in fetched HTML (JS-rendered, image-only, or no old/new pair)"
     },
     "Ryans Computers": {
       "listings": [
         "https://www.ryans.com/"
       ],
       "offers_extracted": 0,
-      "robots": "fetch failed (HTTP Error 403: Forbidden); shop skipped, not bypassed",
-      "status": "blocked/unreachable at robots.txt — skipped"
+      "robots": "rules read",
+      "pages": [
+        {
+          "url": "https://www.ryans.com/",
+          "finalUrl": "https://www.ryans.com/",
+          "bytes": 452137,
+          "offers_on_page": 0
+        }
+      ],
+      "offers_found_total": 0,
+      "status": "no verifiable discount in fetched HTML (JS-rendered, image-only, or no old/new pair)"
     },
     "Gadget & Gear": {
       "listings": [
@@ -61,13 +79,13 @@
         {
           "url": "https://gadgetandgear.com/offers",
           "finalUrl": "https://gadgetandgear.com/offers",
-          "bytes": 132069,
+          "bytes": 132641,
           "offers_on_page": 2
         },
         {
           "url": "https://gadgetandgear.com/",
           "finalUrl": "https://gadgetandgear.com/",
-          "bytes": 1298546,
+          "bytes": 1286386,
           "offers_on_page": 20
         }
       ],
@@ -85,13 +103,13 @@
         {
           "url": "https://www.applegadgetsbd.com/offer/year-end-mega-sale",
           "finalUrl": "https://www.applegadgetsbd.com/offer/year-end-mega-sale",
-          "bytes": 549183,
+          "bytes": 549228,
           "offers_on_page": 23
         },
         {
           "url": "https://www.applegadgetsbd.com/",
           "finalUrl": "https://www.applegadgetsbd.com/",
-          "bytes": 1250604,
+          "bytes": 1250605,
           "offers_on_page": 34
         }
       ],
@@ -126,7 +144,7 @@
         {
           "url": "https://kryinternational.com/",
           "finalUrl": "https://kryinternational.com/",
-          "bytes": 1000475,
+          "bytes": 1000072,
           "offers_on_page": 0
         }
       ],
@@ -198,7 +216,7 @@
         "https://www.smartbd.com/"
       ],
       "offers_extracted": 0,
-      "robots": "fetch failed (Remote end closed connection without response); shop skipped, not bypassed",
+      "robots": "fetch failed (<urlopen error [Errno -3] Temporary failure in name resolution>); shop skipped, not bypassed",
       "status": "blocked/unreachable at robots.txt — skipped"
     },
     "UCC": {
@@ -258,7 +276,7 @@
       "sourceUrl": "https://www.startech.com.bd/iphone-18-pro-max",
       "imageUrl": "https://www.startech.com.bd/image/cache/catalog/mobile/apple/iphone-18-pro-max/18-pro-max-burgundy-official-04-228x228.webp",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:18.815525+06:00",
+      "lastChecked": "2026-12-29T08:17:35.381534+06:00",
       "isReal": true
     },
     {
@@ -275,7 +293,7 @@
       "sourceUrl": "https://www.startech.com.bd/onikuma-l7-bluetooth-speaker",
       "imageUrl": "https://www.startech.com.bd/image/cache/catalog/speaker/onikuma/onikuma-l7/onikuma-l7-black-01-228x228.webp",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:18.807784+06:00",
+      "lastChecked": "2026-12-29T08:17:35.377404+06:00",
       "isReal": true
     },
     {
@@ -292,7 +310,7 @@
       "sourceUrl": "https://www.startech.com.bd/joyroom-jr-pbf12-10000mah-power-bank",
       "imageUrl": "https://www.startech.com.bd/image/cache/catalog/power-bank/joyroom/jr-pbf12/jr-pbf12-01-228x228.webp",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:18.896730+06:00",
+      "lastChecked": "2026-12-29T08:17:35.422639+06:00",
       "isReal": true
     },
     {
@@ -309,7 +327,7 @@
       "sourceUrl": "https://www.startech.com.bd/height-adjustable-movable-laptop-desk",
       "imageUrl": "https://www.startech.com.bd/image/cache/catalog/laptop-stand/non-brand/height-adjustable-laptop-stand-black-0010-228x228.webp",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:18.977073+06:00",
+      "lastChecked": "2026-12-29T08:17:35.466073+06:00",
       "isReal": true
     },
     {
@@ -326,7 +344,7 @@
       "sourceUrl": "https://www.startech.com.bd/gamdias-notus-m1-1201-casing-cooling-fan",
       "imageUrl": "https://www.startech.com.bd/image/cache/catalog/casing-cooler/gamdias/notus-m1-1201/notus-m1-1201-01-228x228.webp",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:18.875070+06:00",
+      "lastChecked": "2026-12-29T08:17:35.410874+06:00",
       "isReal": true
     },
     {
@@ -343,7 +361,7 @@
       "sourceUrl": "https://www.startech.com.bd/redmi-a7",
       "imageUrl": "https://www.startech.com.bd/image/cache/catalog/mobile/xiaomi/redmi-a7/redmi-a7-black-official-02-228x228.webp",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:18.883482+06:00",
+      "lastChecked": "2026-12-29T08:17:35.415348+06:00",
       "isReal": true
     },
     {
@@ -360,7 +378,7 @@
       "sourceUrl": "https://www.startech.com.bd/onikuma-l2-gaming-speaker",
       "imageUrl": "https://www.startech.com.bd/image/cache/catalog/speaker/onikuma/l2-/l2-01-228x228.webp",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:18.805325+06:00",
+      "lastChecked": "2026-12-29T08:17:35.376133+06:00",
       "isReal": true
     },
     {
@@ -377,7 +395,7 @@
       "sourceUrl": "https://www.startech.com.bd/yison-celebrat-pb-12-10000mah-power-bank",
       "imageUrl": "https://www.startech.com.bd/image/cache/catalog/power-bank/yison/celebrat-pb-12/celebrat-pb-12-01-228x228.webp",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:18.896968+06:00",
+      "lastChecked": "2026-12-29T08:17:35.422788+06:00",
       "isReal": true
     },
     {
@@ -394,7 +412,7 @@
       "sourceUrl": "https://gadgetandgear.com/product/iphone-18-pro",
       "imageUrl": "https://assets.gadgetandgear.com/upload/media/apple-authorized-reseller207.png",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:30.466033+06:00",
+      "lastChecked": "2026-12-29T08:17:48.650564+06:00",
       "isReal": true
     },
     {
@@ -411,7 +429,7 @@
       "sourceUrl": "https://gadgetandgear.com/product/jbl-flip-7-portable-wireless-speaker",
       "imageUrl": "https://assets.gadgetandgear.com/upload/brand/20180424_1524557115_682933.png",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:30.468576+06:00",
+      "lastChecked": "2026-12-29T08:17:48.652057+06:00",
       "isReal": true
     },
     {
@@ -428,7 +446,7 @@
       "sourceUrl": "https://gadgetandgear.com/product/starlink-standard-4-x-kit",
       "imageUrl": "https://assets.gadgetandgear.com/upload/media/starlink_1957.png",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:30.470077+06:00",
+      "lastChecked": "2026-12-29T08:17:48.652905+06:00",
       "isReal": true
     },
     {
@@ -445,7 +463,7 @@
       "sourceUrl": "https://gadgetandgear.com/product/iphone-18-pro-max",
       "imageUrl": "https://assets.gadgetandgear.com/upload/media/apple-authorized-reseller207.png",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:30.466278+06:00",
+      "lastChecked": "2026-12-29T08:17:48.650702+06:00",
       "isReal": true
     },
     {
@@ -462,7 +480,7 @@
       "sourceUrl": "https://gadgetandgear.com/product/jbl-charge-6-portable-wireless-speaker",
       "imageUrl": "https://assets.gadgetandgear.com/upload/brand/20180424_1524557115_682933.png",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:30.468746+06:00",
+      "lastChecked": "2026-12-29T08:17:48.652155+06:00",
       "isReal": true
     },
     {
@@ -479,7 +497,7 @@
       "sourceUrl": "https://gadgetandgear.com/product/pitaka-edge-sunset-case-for-galaxy-s26-ultra",
       "imageUrl": "https://assets.gadgetandgear.com/upload/media/PITAKA Edge Sunset Case for Galaxy S26 Ultra/pitaka-edge-sunset-case-for-galaxy-s26-ultra.jpeg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:27.615968+06:00",
+      "lastChecked": "2026-12-29T08:17:46.275449+06:00",
       "isReal": true
     },
     {
@@ -496,7 +514,7 @@
       "sourceUrl": "https://gadgetandgear.com/product/iphone-17",
       "imageUrl": "https://assets.gadgetandgear.com/upload/media/apple-authorized-reseller207.png",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:30.466771+06:00",
+      "lastChecked": "2026-12-29T08:17:48.650996+06:00",
       "isReal": true
     },
     {
@@ -513,7 +531,7 @@
       "sourceUrl": "https://gadgetandgear.com/product/jbl-partybox-520-wireless-speaker",
       "imageUrl": "https://assets.gadgetandgear.com/upload/brand/20180424_1524557115_682933.png",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:30.470731+06:00",
+      "lastChecked": "2026-12-29T08:17:48.653271+06:00",
       "isReal": true
     },
     {
@@ -530,7 +548,7 @@
       "sourceUrl": "https://www.applegadgetsbd.com/product/iphone-duo",
       "imageUrl": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2Fiphone-duo-night-sky-1252.webp&w=3840&q=100",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:39.945871+06:00",
+      "lastChecked": "2026-12-29T08:17:55.238474+06:00",
       "isReal": true
     },
     {
@@ -547,7 +565,7 @@
       "sourceUrl": "https://www.applegadgetsbd.com/product/anker-soundcore-q20i-hybrid-active-noise-cancelling-headphones",
       "imageUrl": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2FAnker-Soundcore-Q20i-Hybrid-Active-Noise-Cancelling-Headphoness-5813.png&w=3840&q=100",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:39.950802+06:00",
+      "lastChecked": "2026-12-29T08:17:55.240985+06:00",
       "isReal": true
     },
     {
@@ -564,7 +582,7 @@
       "sourceUrl": "https://www.applegadgetsbd.com/product/solarstock-youyo-r100-power-station-100w",
       "imageUrl": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2Fsolarstock-youyo-r100-power-station-100w-01-1585.png&w=3840&q=100",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:36.991317+06:00",
+      "lastChecked": "2026-12-29T08:17:52.715626+06:00",
       "isReal": true
     },
     {
@@ -581,7 +599,7 @@
       "sourceUrl": "https://www.applegadgetsbd.com/product/macbook-air-m5",
       "imageUrl": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2FMacBook-Air-M4-13-Inch-3050.png&w=3840&q=100",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:39.946341+06:00",
+      "lastChecked": "2026-12-29T08:17:55.238749+06:00",
       "isReal": true
     },
     {
@@ -598,7 +616,7 @@
       "sourceUrl": "https://www.applegadgetsbd.com/product/apple-usb-c-60w-charge-cable-1m",
       "imageUrl": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2FApple-USB-C-60W-Charge-Cable---1m-1368.png&w=3840&q=100",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:39.953332+06:00",
+      "lastChecked": "2026-12-29T08:17:55.241831+06:00",
       "isReal": true
     },
     {
@@ -615,7 +633,7 @@
       "sourceUrl": "https://www.applegadgetsbd.com/product/iphone-18-pro-max",
       "imageUrl": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2FiPhone-18-Pro-Max-1213.png&w=3840&q=100",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:39.945621+06:00",
+      "lastChecked": "2026-12-29T08:17:55.238311+06:00",
       "isReal": true
     },
     {
@@ -632,7 +650,7 @@
       "sourceUrl": "https://www.applegadgetsbd.com/product/apple-airpods-5",
       "imageUrl": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2FApple-AirPods-5-2202.png&w=3840&q=100",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:39.947003+06:00",
+      "lastChecked": "2026-12-29T08:17:55.239139+06:00",
       "isReal": true
     },
     {
@@ -649,7 +667,7 @@
       "sourceUrl": "https://www.applegadgetsbd.com/product/anker-zolo-a1116-power-bank",
       "imageUrl": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2FAnker-Zolo-A1116-45W-Fast-Charging-Power-Bank---10000mAh-2425.png&w=3840&q=100",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:39.953105+06:00",
+      "lastChecked": "2026-12-29T08:17:55.241765+06:00",
       "isReal": true
     },
     {
@@ -666,7 +684,7 @@
       "sourceUrl": "https://dazzle.com.bd/product/redmi-turbo-5-max-price-in-bangladesh",
       "imageUrl": "https://dazzle.sgp1.cdn.digitaloceanspaces.com/93960/Redmi-Turbo-5-Max-Price-in-Bangladesh--(4).jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:44.528159+06:00",
+      "lastChecked": "2026-12-29T08:17:57.818611+06:00",
       "isReal": true
     },
     {
@@ -683,7 +701,7 @@
       "sourceUrl": "https://dazzle.com.bd/product/oneplus-15-price-in-bangladesh",
       "imageUrl": "https://dazzle.sgp1.cdn.digitaloceanspaces.com/73791/OnePlus-15-Price-in-Bangladesh--(1).jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:44.527464+06:00",
+      "lastChecked": "2026-12-29T08:17:57.818223+06:00",
       "isReal": true
     },
     {
@@ -700,7 +718,7 @@
       "sourceUrl": "https://dazzle.com.bd/product/vivo-iqoo-z11-price-in-bangladesh",
       "imageUrl": "https://dazzle.sgp1.cdn.digitaloceanspaces.com/105542/vivo-iQOO-Z11-price-in-bangladesh-(2).jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:44.527892+06:00",
+      "lastChecked": "2026-12-29T08:17:57.818506+06:00",
       "isReal": true
     },
     {
@@ -717,7 +735,7 @@
       "sourceUrl": "https://dazzle.com.bd/product/iqoo-z10-turbo-pro",
       "imageUrl": "https://dazzle.sgp1.cdn.digitaloceanspaces.com/46550/iQOO-Z10-Turbo-pro-price-in-bangladesh-Gold.jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:44.528099+06:00",
+      "lastChecked": "2026-12-29T08:17:57.818583+06:00",
       "isReal": true
     },
     {
@@ -734,7 +752,7 @@
       "sourceUrl": "https://dazzle.com.bd/product/vivo-iqoo-z11-turbo-price-in-bangladesh",
       "imageUrl": "https://dazzle.sgp1.cdn.digitaloceanspaces.com/92907/vivo-iQOO-Z11-Turbo-Price-in-Bangladesh--(4).jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:44.527779+06:00",
+      "lastChecked": "2026-12-29T08:17:57.818435+06:00",
       "isReal": true
     },
     {
@@ -751,7 +769,7 @@
       "sourceUrl": "https://dazzle.com.bd/product/oppo-find-x9-pro",
       "imageUrl": "https://dazzle.sgp1.cdn.digitaloceanspaces.com/72614/Oppo-Find-X9-Pro-Price-in-Bangladesh--(1).jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:44.527522+06:00",
+      "lastChecked": "2026-12-29T08:17:57.818259+06:00",
       "isReal": true
     },
     {
@@ -768,7 +786,7 @@
       "sourceUrl": "https://dazzle.com.bd/product/vivo-x300-price-in-bangladesh",
       "imageUrl": "https://dazzle.sgp1.cdn.digitaloceanspaces.com/72381/vivo-X300-Price-in-Bangladesh--(1).jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:44.527365+06:00",
+      "lastChecked": "2026-12-29T08:17:57.818164+06:00",
       "isReal": true
     },
     {
@@ -785,7 +803,7 @@
       "sourceUrl": "https://dazzle.com.bd/product/redmi-turbo-5-5g-price-in-bangladesh",
       "imageUrl": "https://dazzle.sgp1.cdn.digitaloceanspaces.com/95769/Redmi-Turbo-5-5G-Price-in-Bangladesh--(1).jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:57:44.528201+06:00",
+      "lastChecked": "2026-12-29T08:17:57.818636+06:00",
       "isReal": true
     },
     {
@@ -802,7 +820,7 @@
       "sourceUrl": "https://gadgetmonkeybd.com/p/qkz-x-hbb-10mm-titanium-coated-diaphragm-driver-hifi-in-ear-earphones-with-mic",
       "imageUrl": "https://gadgetmonkeybd.com/storage/media/f16a8259-37cc-4975-982e-db2ff1d95324/thumb_250.jpg?v=1791122299",
       "conditions": "Listed with was/now price on shop offers page",
-      "lastChecked": "2026-12-28T18:57:55.508368+06:00",
+      "lastChecked": "2026-12-29T08:18:06.812537+06:00",
       "isReal": true
     },
     {
@@ -819,7 +837,7 @@
       "sourceUrl": "https://gadgetmonkeybd.com/p/baseus-star-lord-225w-20000mah-digital-display-fast-charge-power-bank",
       "imageUrl": "https://gadgetmonkeybd.com/storage/media/131d4a28-42f5-4317-b8bb-f4a36b6fedd7/thumb_250.jpg?v=1791461387",
       "conditions": "Listed with was/now price on shop offers page",
-      "lastChecked": "2026-12-28T18:57:55.515396+06:00",
+      "lastChecked": "2026-12-29T08:18:06.816445+06:00",
       "isReal": true
     },
     {
@@ -836,7 +854,7 @@
       "sourceUrl": "https://gadgetmonkeybd.com/p/anker-zolo-20w-wall-charger",
       "imageUrl": "https://gadgetmonkeybd.com/storage/media/78f392c6-cf13-4eee-8dd5-3ac0f5055aab/thumb_250.jpg?v=1798292717",
       "conditions": "Listed with was/now price on shop offers page",
-      "lastChecked": "2026-12-28T18:57:55.516644+06:00",
+      "lastChecked": "2026-12-29T08:18:06.817101+06:00",
       "isReal": true
     },
     {
@@ -853,7 +871,7 @@
       "sourceUrl": "https://gadgetmonkeybd.com/p/realme-buds-t110-tws-earphone-with-ai-enc-for-calls",
       "imageUrl": "https://gadgetmonkeybd.com/storage/media/5ec8ae18-21ff-4230-a17e-f323b356f699/thumb_250.jpg?v=1793264477",
       "conditions": "Listed with was/now price on shop offers page",
-      "lastChecked": "2026-12-28T18:57:55.516889+06:00",
+      "lastChecked": "2026-12-29T08:18:06.817241+06:00",
       "isReal": true
     },
     {
@@ -870,7 +888,7 @@
       "sourceUrl": "https://gadgetmonkeybd.com/p/ugreen-100w-pd-usb-c-to-usb-c-cable",
       "imageUrl": "https://gadgetmonkeybd.com/storage/media/7ea8fc09-474f-4ebd-8db2-f26b498425f6/thumb_250.jpg?v=1793216052",
       "conditions": "Listed with was/now price on shop offers page",
-      "lastChecked": "2026-12-28T18:57:55.512876+06:00",
+      "lastChecked": "2026-12-29T08:18:06.815043+06:00",
       "isReal": true
     },
     {
@@ -887,7 +905,7 @@
       "sourceUrl": "https://gadgetmonkeybd.com/p/ugreen-usb-c-to-35mm-headphone-and-charger-adapter-cm231",
       "imageUrl": "https://gadgetmonkeybd.com/storage/media/06c0009e-e0ed-440f-aff4-f4cd99dffe9a/thumb_250.jpg?v=1793217146",
       "conditions": "Listed with was/now price on shop offers page",
-      "lastChecked": "2026-12-28T18:57:55.513189+06:00",
+      "lastChecked": "2026-12-29T08:18:06.815218+06:00",
       "isReal": true
     },
     {
@@ -904,7 +922,7 @@
       "sourceUrl": "https://gadgetmonkeybd.com/p/oneplus-35cm-dash-type-c-short-cable-unofficial",
       "imageUrl": "https://gadgetmonkeybd.com/storage/media/9ad392ab-7441-425f-b1d2-45030008d85d/thumb_250.jpg?v=1792096838",
       "conditions": "Listed with was/now price on shop offers page",
-      "lastChecked": "2026-12-28T18:57:55.511896+06:00",
+      "lastChecked": "2026-12-29T08:18:06.814500+06:00",
       "isReal": true
     },
     {
@@ -921,7 +939,7 @@
       "sourceUrl": "https://gadgetmonkeybd.com/p/trn-type-c-earphones-cable-with-mic",
       "imageUrl": "https://gadgetmonkeybd.com/storage/media/c188863f-c3b4-4481-be9a-e6070b374492/thumb_250.jpg?v=1797266921",
       "conditions": "Listed with was/now price on shop offers page",
-      "lastChecked": "2026-12-28T18:57:55.512245+06:00",
+      "lastChecked": "2026-12-29T08:18:06.814696+06:00",
       "isReal": true
     },
     {
@@ -938,7 +956,7 @@
       "sourceUrl": "https://www.computervillage.com.bd/hoco-eq34-plus-true-wireless-earbuds",
       "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/072026/eq34-plus-02-500x500-af62336d-228x228.jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:58:07.763588+06:00",
+      "lastChecked": "2026-12-29T08:18:15.845083+06:00",
       "isReal": true
     },
     {
@@ -955,7 +973,7 @@
       "sourceUrl": "https://www.computervillage.com.bd/dell-vostro-3530-core-i3-13th-gen-156-inch-fhd-laptop",
       "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/products_2026/bv-228x228w.png",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:58:07.766581+06:00",
+      "lastChecked": "2026-12-29T08:18:15.846597+06:00",
       "isReal": true
     },
     {
@@ -972,7 +990,7 @@
       "sourceUrl": "https://www.computervillage.com.bd/dell-latitude-7490-core-i5-8th-gen-laptop",
       "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/Dell/404936_800X800-550x550.png-removebg-preview-228x228.png",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:58:07.759638+06:00",
+      "lastChecked": "2026-12-29T08:18:15.843119+06:00",
       "isReal": true
     },
     {
@@ -989,7 +1007,7 @@
       "sourceUrl": "https://www.computervillage.com.bd/smart-flairedge-core-i5-13th-gen-laptop",
       "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/082026/flairedge-core-i5-13th-gen-01-500x500-284aef45-228x228.jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:58:07.765898+06:00",
+      "lastChecked": "2026-12-29T08:18:15.846372+06:00",
       "isReal": true
     },
     {
@@ -1006,7 +1024,7 @@
       "sourceUrl": "https://www.computervillage.com.bd/hp-15-intel-core-i3-1315u-laptop",
       "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/082026/69661ef7dce89_square-image_-_2026-01-13t-590cb30b-228x228.jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:58:07.764032+06:00",
+      "lastChecked": "2026-12-29T08:18:15.845334+06:00",
       "isReal": true
     },
     {
@@ -1023,7 +1041,7 @@
       "sourceUrl": "https://www.computervillage.com.bd/lenovo-ideapad-slim-3-15irh10-laptop",
       "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/082026/83k100f6lk-2-400x400-a540a52c-228x228.jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:58:07.764866+06:00",
+      "lastChecked": "2026-12-29T08:18:15.845825+06:00",
       "isReal": true
     },
     {
@@ -1040,7 +1058,7 @@
       "sourceUrl": "https://www.computervillage.com.bd/dell-pro-15-essential-pv15250-laptop",
       "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/072026/pro-15-essential-pv15250-01-500x500-00ae03e9-228x228.jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:58:07.763118+06:00",
+      "lastChecked": "2026-12-29T08:18:15.844831+06:00",
       "isReal": true
     },
     {
@@ -1057,7 +1075,7 @@
       "sourceUrl": "https://www.computervillage.com.bd/hp-240r-g10-laptop",
       "imageUrl": "https://www.computervillage.com.bd/image/cache/catalog/againcart_ai/082026/125693611-a35a4f63-228x228w.jpg",
       "conditions": null,
-      "lastChecked": "2026-12-28T18:58:07.764478+06:00",
+      "lastChecked": "2026-12-29T08:18:15.845597+06:00",
       "isReal": true
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:40:51.112509+06:00",
+  "generatedAt": "2026-12-29T08:02:58.037307+06:00",
   "note": "Real restaurant FOOD offers fetched from official restaurant/hotel websites; hotel room offers excluded. price/validFrom/validTo=null means the page did not state them. Facebook-only places are listed in ../restaurant-list.csv as manual/permission candidates.",
   "siteReport": {
     "Burger King Bangladesh": {
@@ -40,13 +40,13 @@
     "Madchef": {
       "city": "Dhaka",
       "base": "https://madchef.com.bd/",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://madchef.com.bd/: RemoteDisconnected Remote end closed connection without response"
+        "https://madchef.com.bd/: URLError <urlopen error [Errno -5] No address associated with hostname>"
       ],
       "pages_fetched": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://madchef.com.bd/: RemoteDisconnected Remote end closed connection without response"
+      "status": "blocked/fetch failed or JS-rendered: https://madchef.com.bd/: URLError <urlopen error [Errno -5] No address associated with hostname>"
     },
     "Takeout": {
       "city": "Dhaka",
@@ -141,12 +141,9 @@
       "city": "Sreemangal",
       "base": "https://grandsultanresort.com/",
       "robots": "rules read",
-      "fetch_errors": [
-        "https://grandsultanresort.com/restaurants-and-cafes/fowara-dine/: HTTPError HTTP Error 403: Forbidden"
-      ],
-      "pages_fetched": 8,
+      "pages_fetched": 9,
       "offers_extracted": 0,
-      "status": "no current food offers stated in fetched official pages (some pages failed: https://grandsultanresort.com/restaurants-and-cafes/fowara-dine/: HTTPError HTTP Error 403: Forbidden)"
+      "status": "no current food offers stated in fetched official pages"
     },
     "Grand River View Hotel (Karnaphuli Restaurant)": {
       "city": "Rajshahi",
@@ -235,7 +232,7 @@
     "Hotel Grand Park Barishal (Bell's Diner)": {
       "city": "Barishal",
       "base": "https://hotelgrandparkbarisal.com/",
-      "robots": "rules read",
+      "robots": "robots.txt unreadable (URLError)",
       "pages_fetched": 2,
       "offers_extracted": 0,
       "status": "no current food offers stated in fetched official pages"
@@ -274,7 +271,7 @@
       "sourceUrl": "https://sultansdinebd.com/menu/",
       "imageUrl": null,
       "logoDomain": "sultansdinebd.com",
-      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:59 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -291,7 +288,7 @@
       "sourceUrl": "https://sultansdinebd.com/menu/",
       "imageUrl": null,
       "logoDomain": "sultansdinebd.com",
-      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:59 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -308,7 +305,7 @@
       "sourceUrl": "https://www.amari.com/dhaka/special-offers",
       "imageUrl": "https://media.onyx-hospitality.com/-/media/project/amari/common/property/dhaka/share/special-offers.jpg?w=1200&rev=c4a162af2e5e4c119af6a300f950a20d&hash=B8090BEEFB5CCDE849E8EA283EF0C8E5",
       "logoDomain": "amari.com",
-      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:59 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -317,7 +314,7 @@
       "area": "Airport Road, Nikunja",
       "type": "BOGO",
       "title": "Weekend Buffet — Dine2Pay1",
-      "detail": "ncy WeekendDelicacy View Details 2 day 11 hours 21 mins 57 sec left. weekend buffet offer #DhakaRegency #FusionBuffet #GrandioseRestaurant #Dine2Pay1 #FoodLovers #DhakaDining #BuffetNight #TasteTheWorld View Details Sign Up For Newsletters Get E-mail updates about our latest services and special offers Subscribe Room &",
+      "detail": "ncy WeekendDelicacy View Details 1 day 21 hours 59 mins 59 sec left. weekend buffet offer #DhakaRegency #FusionBuffet #GrandioseRestaurant #Dine2Pay1 #FoodLovers #DhakaDining #BuffetNight #TasteTheWorld View Details Sign Up For Newsletters Get E-mail updates about our latest services and special offers Subscribe Room &",
       "price": null,
       "validFrom": null,
       "validTo": null,
@@ -325,7 +322,7 @@
       "sourceUrl": "https://www.dhakaregency.com/offer",
       "imageUrl": null,
       "logoDomain": "dhakaregency.com",
-      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:59 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -342,7 +339,7 @@
       "sourceUrl": "https://www.dhakaregency.com/offer/weekend-buffet-offer",
       "imageUrl": null,
       "logoDomain": "dhakaregency.com",
-      "lastChecked": "2026-12-28 18:37 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:59 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -359,7 +356,7 @@
       "sourceUrl": "https://www.peninsulactg.com/offer-details-2-copy",
       "imageUrl": null,
       "logoDomain": "peninsulactg.com",
-      "lastChecked": "2026-12-28 18:38 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:00 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -376,7 +373,7 @@
       "sourceUrl": "https://www.peninsulactg.com/offer-details-2-copy",
       "imageUrl": null,
       "logoDomain": "peninsulactg.com",
-      "lastChecked": "2026-12-28 18:38 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:00 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -393,7 +390,7 @@
       "sourceUrl": "https://www.peninsulactg.com/offer-details-three",
       "imageUrl": null,
       "logoDomain": "peninsulactg.com",
-      "lastChecked": "2026-12-28 18:38 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:00 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -410,7 +407,7 @@
       "sourceUrl": "https://seagullhotelbd.com/bbq-blast/",
       "imageUrl": null,
       "logoDomain": "seagullhotelbd.com",
-      "lastChecked": "2026-12-28 18:39 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:01 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -427,7 +424,7 @@
       "sourceUrl": "https://seagullhotelbd.com/bbq-blast/",
       "imageUrl": null,
       "logoDomain": "seagullhotelbd.com",
-      "lastChecked": "2026-12-28 18:39 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:01 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -444,7 +441,7 @@
       "sourceUrl": "https://seagullhotelbd.com/bbq-blast/",
       "imageUrl": null,
       "logoDomain": "seagullhotelbd.com",
-      "lastChecked": "2026-12-28 18:39 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:01 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -461,7 +458,7 @@
       "sourceUrl": "https://longbeachhotelbd.com/eat-drink/cozy-restaurant/",
       "imageUrl": "https://longbeachhotelbd.com/wp-content/uploads/2024/01/Restaurant002-780x520.jpg",
       "logoDomain": "longbeachhotelbd.com",
-      "lastChecked": "2026-12-28 18:39 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:01 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -478,7 +475,7 @@
       "sourceUrl": "https://hotel-amin.com/restaurant",
       "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
       "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:01 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -495,7 +492,7 @@
       "sourceUrl": "https://hotel-amin.com/restaurant",
       "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
       "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:01 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -512,7 +509,7 @@
       "sourceUrl": "https://hotel-amin.com/restaurant",
       "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
       "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:01 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -529,7 +526,7 @@
       "sourceUrl": "https://hotel-amin.com/restaurant",
       "imageUrl": "https://hotel-amin.com/storage/hotel-gallery/01KMP7Y65HXNT4JKNSCTQH628J.jpg",
       "logoDomain": "hotel-amin.com",
-      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:01 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -546,7 +543,7 @@
       "sourceUrl": "https://hoteldmore.com/",
       "imageUrl": "https://hoteldmore.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdmore-hero-1-tropical-sunset-resort.fff4c355.png&w=1200&q=75",
       "logoDomain": "hoteldmore.com",
-      "lastChecked": "2026-12-28 18:40 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 08:02 (Asia/Dhaka)",
       "isReal": true
     }
   ]

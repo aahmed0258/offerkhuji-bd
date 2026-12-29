@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:30:29.265165+06:00",
+  "generatedAt": "2026-12-29T07:59:21.855441+06:00",
   "note": "Real card/MFS offers fetched from official provider pages; validFrom/validTo=null means the page did not state dates.",
   "providerReport": {
     "bKash": {
@@ -41,13 +41,9 @@
       "base": "https://www.upaybd.com/",
       "mode": "detail",
       "robots": "robots.txt unreadable (HTTPError)",
-      "fetch_errors": [
-        "https://www.upaybd.com/: HTTPError HTTP Error 403: Forbidden",
-        "https://www.upaybd.com/Latest-offer/ucb-upay-prepaid-card: HTTPError HTTP Error 403: Forbidden"
-      ],
       "detail_pages_found": 1,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.upaybd.com/: HTTPError HTTP Error 403: Forbidden"
+      "status": "no current offers found in fetched official pages"
     },
     "Rocket (DBBL)": {
       "kind": "MFS",
@@ -73,20 +69,17 @@
       "mode": "blocks",
       "robots": "rules read",
       "detail_pages_found": 0,
-      "offers_extracted": 4,
-      "status": "worked: 4 offers"
+      "offers_extracted": 2,
+      "status": "worked: 2 offers"
     },
     "EBL": {
       "kind": "Bank Card",
       "base": "https://ebl.com.bd/",
       "mode": "blocks",
       "robots": "rules read",
-      "fetch_errors": [
-        "https://www.ebl.com.bd/retail/ebl-discount-partners: HTTPError HTTP Error 403: Forbidden"
-      ],
       "detail_pages_found": 0,
-      "offers_extracted": 2,
-      "status": "worked: 2 offers"
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
     },
     "Standard Chartered": {
       "kind": "Bank Card",
@@ -110,10 +103,10 @@
       "kind": "Bank Card",
       "base": "https://primebank.com.bd/",
       "mode": "blocks",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "rules read",
       "detail_pages_found": 0,
-      "offers_extracted": 14,
-      "status": "worked: 14 offers"
+      "offers_extracted": 13,
+      "status": "worked: 13 offers"
     },
     "MTB": {
       "kind": "Bank Card",
@@ -121,21 +114,21 @@
       "mode": "blocks",
       "robots": "rules read",
       "detail_pages_found": 0,
-      "offers_extracted": 12,
-      "status": "worked: 12 offers"
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
     },
     "UCB": {
       "kind": "Bank Card",
       "base": "https://www.ucb.com.bd/",
       "mode": "detail",
       "robots": "robots.txt unreadable (HTTPError)",
-      "detail_pages_found": 3,
       "fetch_errors": [
-        "https://www.ucb.com.bd/cards/imperial/imperial-discount: HTTPError HTTP Error 404: Not Found",
-        "https://www.ucb.com.bd/cards/banking/retail-banking/existing-new-offers/: HTTPError HTTP Error 404: Not Found"
+        "https://www.ucb.com.bd/cards/important-information: HTTPError HTTP Error 403: Forbidden",
+        "https://www.ucb.com.bd/cards/visa-platinum-card: HTTPError HTTP Error 403: Forbidden"
       ],
-      "offers_extracted": 1,
-      "status": "worked: 1 offers"
+      "detail_pages_found": 1,
+      "offers_extracted": 0,
+      "status": "blocked/fetch failed or JS-rendered: https://www.ucb.com.bd/cards/important-information: HTTPError HTTP Error 403: Forbidden"
     },
     "Pubali Bank": {
       "kind": "Bank Card",
@@ -195,13 +188,13 @@
       "kind": "Bank Card",
       "base": "https://southeastbank.com.bd/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://southeastbank.com.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://southeastbank.com.bd/: URLError <urlopen error [Errno 111] Connection refused>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://southeastbank.com.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://southeastbank.com.bd/: URLError <urlopen error [Errno 111] Connection refused>"
     },
     "IFIC Bank": {
       "kind": "Bank Card",
@@ -237,13 +230,13 @@
       "kind": "Bank Card",
       "base": "https://mblbd.com/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://mblbd.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://mblbd.com/: URLError <urlopen error timed out>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://mblbd.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://mblbd.com/: URLError <urlopen error timed out>"
     },
     "ONE Bank": {
       "kind": "Bank Card",
@@ -251,8 +244,8 @@
       "mode": "blocks",
       "robots": "rules read",
       "detail_pages_found": 0,
-      "offers_extracted": 12,
-      "status": "worked: 12 offers"
+      "offers_extracted": 11,
+      "status": "worked: 11 offers"
     },
     "Premier Bank": {
       "kind": "Bank Card",
@@ -299,11 +292,8 @@
       "mode": "auto",
       "robots": "rules read",
       "detail_pages_found": 1,
-      "fetch_errors": [
-        "https://www.eximbankbd.com/remittance/remit_partner: HTTPError HTTP Error 403: Forbidden"
-      ],
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.eximbankbd.com/remittance/remit_partner: HTTPError HTTP Error 403: Forbidden"
+      "status": "no current offers found in fetched official pages"
     },
     "First Security Islami Bank": {
       "kind": "Bank Card",
@@ -327,14 +317,14 @@
       "kind": "Bank Card",
       "base": "https://www.globalislamibankbd.com/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://www.globalislamibankbd.com/gib-card-offers/: RemoteDisconnected Remote end closed connection without response (after one retry)",
-        "https://www.globalislamibankbd.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://www.globalislamibankbd.com/gib-card-offers/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local iss",
+        "https://www.globalislamibankbd.com/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate "
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.globalislamibankbd.com/gib-card-offers/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://www.globalislamibankbd.com/gib-card-offers/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local iss"
     },
     "NRBC Bank": {
       "kind": "Bank Card",
@@ -380,7 +370,7 @@
       "kind": "Bank Card",
       "base": "https://www.padmabankbd.com/",
       "mode": "blocks",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (HTTPError)",
       "detail_pages_found": 0,
       "offers_extracted": 6,
       "status": "worked: 6 offers"
@@ -401,27 +391,24 @@
       "kind": "Bank Card",
       "base": "https://www.shimantobank.com/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
-      "fetch_errors": [
-        "https://www.shimantobank.com/card-offer/hotel-and-resort: RemoteDisconnected Remote end closed connection without response (after one retry)",
-        "https://www.shimantobank.com/card-offer/durga-puja-offer: RemoteDisconnected Remote end closed connection without response (after one retry)"
-      ],
-      "detail_pages_found": 11,
-      "offers_extracted": 13,
-      "status": "worked: 13 offers"
+      "robots": "rules read",
+      "detail_pages_found": 12,
+      "offers_extracted": 12,
+      "status": "worked: 12 offers"
     },
     "Trust Bank": {
       "kind": "Bank Card",
       "base": "https://www.tblbd.com/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "rules read",
       "fetch_errors": [
-        "https://www.tblbd.com/partners/?offer=10152: RemoteDisconnected Remote end closed connection without response (after one retry)",
-        "https://www.tblbd.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://www.tblbd.com/: TimeoutError The read operation timed out",
+        "https://www.tblbd.com/partners/?offer=5: URLError <urlopen error [Errno 111] Connection refused>",
+        "https://www.tblbd.com/partners/?offer=6: URLError <urlopen error [Errno 111] Connection refused>"
       ],
-      "detail_pages_found": 0,
+      "detail_pages_found": 118,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.tblbd.com/partners/?offer=10152: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://www.tblbd.com/: TimeoutError The read operation timed out"
     },
     "Community Bank": {
       "kind": "Bank Card",
@@ -457,35 +444,32 @@
       "kind": "Bank Card",
       "base": "https://www.icbislamic-bd.com/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (HTTPError)",
+      "robots": "rules read",
       "detail_pages_found": 0,
-      "offers_extracted": 0,
-      "status": "no current offers found in fetched official pages"
+      "offers_extracted": 1,
+      "status": "worked: 1 offers"
     },
     "Uttara Bank": {
       "kind": "Bank Card",
       "base": "https://uttarabank-bd.com/",
       "mode": "auto",
       "robots": "rules read",
-      "fetch_errors": [
-        "https://uttarabank-bd.com/: HTTPError HTTP Error 403: Forbidden"
-      ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://uttarabank-bd.com/: HTTPError HTTP Error 403: Forbidden"
+      "status": "no current offers found in fetched official pages"
     },
     "National Bank": {
       "kind": "Bank Card",
       "base": "https://www.nblbd.com/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://www.nblbd.com/: RemoteDisconnected Remote end closed connection without response (after one retry)",
-        "https://www.nblbd.com/products/existing-offers-details/national-bank--offer-with-get-up-to-25-off-foodpanda: RemoteDisconnected Remote end closed connection wit"
+        "https://www.nblbd.com/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+        "https://www.nblbd.com/products/existing-offers-details/national-bank--offer-with-get-up-to-25-off-foodpanda: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FA"
       ],
       "detail_pages_found": 1,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.nblbd.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://www.nblbd.com/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
     },
     "NCC Bank": {
       "kind": "Bank Card",
@@ -509,61 +493,55 @@
       "kind": "Bank Card",
       "base": "https://www.janatabank-bd.com/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://www.janatabank-bd.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://www.janatabank-bd.com/: URLError <urlopen error timed out>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.janatabank-bd.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://www.janatabank-bd.com/: URLError <urlopen error timed out>"
     },
     "Agrani Bank": {
       "kind": "Bank Card",
       "base": "https://www.agranibank.org/",
       "mode": "auto",
       "robots": "robots.txt unreadable (HTTPError)",
-      "fetch_errors": [
-        "https://www.agranibank.org/: IncompleteRead IncompleteRead(140486 bytes read) (after one retry)"
-      ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.agranibank.org/: IncompleteRead IncompleteRead(140486 bytes read) (after one retry)"
+      "status": "no current offers found in fetched official pages"
     },
     "Rupali Bank": {
       "kind": "Bank Card",
       "base": "https://rupalibank.com.bd/",
       "mode": "auto",
       "robots": "rules read",
-      "fetch_errors": [
-        "https://rupalibank.com.bd/: HTTPError HTTP Error 403: Forbidden"
-      ],
       "detail_pages_found": 0,
-      "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://rupalibank.com.bd/: HTTPError HTTP Error 403: Forbidden"
+      "offers_extracted": 3,
+      "status": "worked: 3 offers"
     },
     "BASIC Bank": {
       "kind": "Bank Card",
       "base": "https://www.basicbanklimited.com/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://www.basicbanklimited.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://www.basicbanklimited.com/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not val"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.basicbanklimited.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://www.basicbanklimited.com/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not val"
     },
     "Bangladesh Krishi Bank": {
       "kind": "Bank Card",
       "base": "https://www.krishibank.org.bd/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://www.krishibank.org.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://www.krishibank.org.bd/: URLError <urlopen error timed out>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.krishibank.org.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://www.krishibank.org.bd/: URLError <urlopen error timed out>"
     },
     "Bangladesh Commerce Bank": {
       "kind": "Bank Card",
@@ -578,25 +556,25 @@
       "kind": "Bank Card",
       "base": "https://www.rakub.org.bd/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://www.rakub.org.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://www.rakub.org.bd/: URLError <urlopen error [Errno 111] Connection refused>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.rakub.org.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://www.rakub.org.bd/: URLError <urlopen error [Errno 111] Connection refused>"
     },
     "Probashi Kallyan Bank": {
       "kind": "Bank Card",
       "base": "https://www.pkb.gov.bd/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://www.pkb.gov.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://www.pkb.gov.bd/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.pkb.gov.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://www.pkb.gov.bd/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     },
     "Ansar-VDP Unnayan Bank": {
       "kind": "Bank Card",
@@ -614,37 +592,34 @@
       "kind": "Bank Card",
       "base": "https://www.bdbl.com.bd/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://www.bdbl.com.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://www.bdbl.com.bd/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://www.bdbl.com.bd/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://www.bdbl.com.bd/: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
     },
     "Sammilito Islami Bank": {
       "kind": "Bank Card",
       "base": "https://sammilitobankbd.com/",
       "mode": "auto",
       "robots": "robots.txt unreadable (HTTPError)",
-      "fetch_errors": [
-        "https://sammilitobankbd.com/: HTTPError HTTP Error 403: Forbidden"
-      ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://sammilitobankbd.com/: HTTPError HTTP Error 403: Forbidden"
+      "status": "no current offers found in fetched official pages"
     },
     "Woori Bank": {
       "kind": "Bank Card",
       "base": "https://bd.wooribank.com/",
       "mode": "auto",
-      "robots": "robots.txt unreadable (RemoteDisconnected)",
+      "robots": "robots.txt unreadable (URLError)",
       "fetch_errors": [
-        "https://bd.wooribank.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+        "https://bd.wooribank.com/: URLError <urlopen error timed out>"
       ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "blocked/fetch failed or JS-rendered: https://bd.wooribank.com/: RemoteDisconnected Remote end closed connection without response (after one retry)"
+      "status": "blocked/fetch failed or JS-rendered: https://bd.wooribank.com/: URLError <urlopen error timed out>"
     },
     "State Bank of India": {
       "kind": "Bank Card",
@@ -659,10 +634,13 @@
       "kind": "Bank Card",
       "base": "https://www.globalhbl.com/",
       "mode": "auto",
-      "robots": "rules read",
+      "robots": "robots.txt unreadable (URLError)",
+      "fetch_errors": [
+        "https://www.globalhbl.com/Bangladesh/: URLError <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+      ],
       "detail_pages_found": 0,
       "offers_extracted": 0,
-      "status": "no current offers found in fetched official pages"
+      "status": "blocked/fetch failed or JS-rendered: https://www.globalhbl.com/Bangladesh/: URLError <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     "National Bank of Pakistan": {
       "kind": "Bank Card",
@@ -718,7 +696,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://nagadislamic.com.bd/en/offer/up-to-bdt-200-cashback-as-gift-at-meena-bazar/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 18:58 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:47 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -736,7 +714,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://nagadislamic.com.bd/en/offer/up-to-bdt-100-cashback-as-gift-on-diu-fees/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 18:58 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:47 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -748,13 +726,13 @@
       "merchant": "",
       "category": "Dining",
       "type": "BOGO",
-      "detail": "Buy 1 Get 2 Free* offer applicable for entire 30 days of Ramadan through BRAC Bank Diners Club International Emerald Credit, Mastercard World Credit, Mastercard TARA World Credit, Mastercard Millennial Titanium Credit, P",
+      "detail": "Accessibility Options Highlight Links Color Invert Monochrome Reading Guide Clear All BRAC BANK | Enjoy Buy One Get Three Free at Radisson Blu Chattogram Bay View with Selected BRAC Bank Cards!",
       "validFrom": null,
       "validTo": null,
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bracbank.com/en/page/enjoy-buy-one-get-three-free-at-radisson-blu-chattogram-bay-view-with-selected-brac-bank-cards",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 18:58 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -772,7 +750,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.citybankplc.com/edm/special-bogo-buffet-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 18:58 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -780,53 +758,17 @@
       "kind": "Bank Card",
       "logoDomain": "citybankplc.com",
       "cardName": "City Bank (Amex) Card",
-      "title": "PEYALA CAFÉ — 15% SAVINGS ON ALL ITEMS AT PEYALA CAFÉ DURING WEEKENDS (FRIDAY & SATURDAY), THE MAXIMUM S",
-      "merchant": "PEYALA CAFÉ",
-      "category": "Other",
+      "title": "Explore the Power of City Islamic Gold American Express Card — > Travel Benefits DINING OFFERS MyRewards Points FlexiBuy & Other Savings Oth",
+      "merchant": "Explore the Power of City Islamic Gold American Express Card",
+      "category": "Dining",
       "type": "Discount",
-      "detail": "PEYALA CAFÉ 15% SAVINGS ON ALL ITEMS AT PEYALA CAFÉ DURING WEEKENDS (FRIDAY & SATURDAY), THE MAXIMUM SAVINGS PER TRANSACTION & PER DAY (FRIDAY & SATURDAY) SHALL NOT EXCEED TO BDT 1000 FOR EACH CARDMEMBER OF THE BANK.",
+      "detail": "> Travel Benefits DINING OFFERS MyRewards Points FlexiBuy & Other Savings Other Benefits Global Benefits Enjoy up to 30% savings on selected hotels.",
       "validFrom": null,
-      "validTo": null,
+      "validTo": "2026-12-31",
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://islamic.citybankplc.com/cards/the-city-islamic-gold-american-express-card",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 18:58 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "City Bank (Amex)",
-      "kind": "Bank Card",
-      "logoDomain": "citybankplc.com",
-      "cardName": "City Bank (Amex) Card",
-      "title": "AL AMAR — 10% SAVINGS ON ALL ITEMS WITH A MINIMUM PURCHASE OF BDT 2000 DURING WEEKENDS (FRIDAY & SAT",
-      "merchant": "AL AMAR",
-      "category": "Other",
-      "type": "Discount",
-      "detail": "AL AMAR 10% SAVINGS ON ALL ITEMS WITH A MINIMUM PURCHASE OF BDT 2000 DURING WEEKENDS (FRIDAY & SATURDAY) 01713191707 01745563819",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://islamic.citybankplc.com/cards/the-city-islamic-gold-american-express-card",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:58 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "City Bank (Amex)",
-      "kind": "Bank Card",
-      "logoDomain": "citybankplc.com",
-      "cardName": "City Bank (Amex) Card",
-      "title": "GALITOS — 10% SAVINGS ON ALL ITEMS WITH A MINIMUM PURCHASE OF BDT 2000 DURING WEEKENDS (FRIDAY & SAT",
-      "merchant": "GALITOS",
-      "category": "Other",
-      "type": "Discount",
-      "detail": "GALITOS 10% SAVINGS ON ALL ITEMS WITH A MINIMUM PURCHASE OF BDT 2000 DURING WEEKENDS (FRIDAY & SATURDAY) 01958554101 01958554103 01958554102",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://islamic.citybankplc.com/cards/the-city-islamic-gold-american-express-card",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:58 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -844,25 +786,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://ebl.com.bd/retail/eblcard/visa-infinite-credit-card",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 18:58 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "EBL",
-      "kind": "Bank Card",
-      "logoDomain": "ebl.com.bd",
-      "cardName": "EBL Card",
-      "title": "Convenient Payment Option — You can pay any amount ranging from minimum amount (EMI amount + 3% or BDT 500/$10; whiche",
-      "merchant": "Convenient Payment Option",
-      "category": "Other",
-      "type": "Discount",
-      "detail": "You can pay any amount ranging from minimum amount (EMI amount + 3% or BDT 500/$10; whichever is higher) due to total amount due and you have following payment option - Cash payment at Branch or EBL CRM/RTDM Auto debit f",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://ebl.com.bd/retail/eblcard/visa-infinite-credit-card",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:58 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -880,7 +804,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://av.sc.com/bd/edm/hotels-and-resorts/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -898,7 +822,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -916,7 +840,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -934,7 +858,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -952,7 +876,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -970,7 +894,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -988,7 +912,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1006,7 +930,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1024,7 +948,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1042,7 +966,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1060,7 +984,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1078,7 +1002,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1096,7 +1020,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://primebank.com.bd/victory-month-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1114,25 +1038,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.primebank.com.bd/wedding-offers-2026/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "Prime Bank",
-      "kind": "Bank Card",
-      "logoDomain": "primebank.com.bd",
-      "cardName": "Prime Bank Card",
-      "title": "Kundan — 25% on Jewellery Items",
-      "merchant": "Kundan",
-      "category": "Jewellery",
-      "type": "Discount",
-      "detail": "25% on Jewellery Items",
-      "validFrom": null,
-      "validTo": "2026-12-31",
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.primebank.com.bd/wedding-offers-2026/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1140,233 +1046,17 @@
       "kind": "Bank Card",
       "logoDomain": "mutualtrustbank.com",
       "cardName": "MTB Card",
-      "title": "AMIR ENTERPRISE — 10% Discount on ACCESSORIES",
-      "merchant": "AMIR ENTERPRISE",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "AMIR ENTERPRISE 10% Discount on ACCESSORIES",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "NS INERNATIONAL — 10% Discount on ACCESSORIES",
-      "merchant": "NS INERNATIONAL",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "NS INERNATIONAL 10% Discount on ACCESSORIES",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "NAZAF TELECOM — 10% FOR ALL ACCESSORIES AND ( 500TK -1000TK FOR ALL MOBILE PRODUCT)",
-      "merchant": "NAZAF TELECOM",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "NAZAF TELECOM 10% FOR ALL ACCESSORIES AND ( 500TK -1000TK FOR ALL MOBILE PRODUCT)",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "JB COMPUTER — 10% Discount",
-      "merchant": "JB COMPUTER",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "JB COMPUTER 10% Discount",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "CELL MATE — 10% Discount on Mobile Accessorise",
-      "merchant": "CELL MATE",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "CELL MATE 10% Discount on Mobile Accessorise",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "MEJI ELECTRONICS — 15% Discount",
-      "merchant": "MEJI ELECTRONICS",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "MEJI ELECTRONICS 15% Discount",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "REPAIR ZONE — 15% Discount",
-      "merchant": "REPAIR ZONE",
-      "category": "Other",
-      "type": "Discount",
-      "detail": "REPAIR ZONE 15% Discount",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "TECHNO ELECTRONICS — 25% Discount",
-      "merchant": "TECHNO ELECTRONICS",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "TECHNO ELECTRONICS 25% Discount",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "Seven Star Telecom — 10% Discount",
-      "merchant": "Seven Star Telecom",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "Seven Star Telecom 10% Discount",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "WALK & TALK — • 5% discount on mobile handsets • 10% Discount on mobile accessories",
-      "merchant": "WALK & TALK",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "WALK & TALK • 5% discount on mobile handsets • 10% Discount on mobile accessories",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "MOBILE LINK — • BDT 500 cash discount • 10% Discount on mobile accessories",
-      "merchant": "MOBILE LINK",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "MOBILE LINK • BDT 500 cash discount • 10% Discount on mobile accessories",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "MTB",
-      "kind": "Bank Card",
-      "logoDomain": "mutualtrustbank.com",
-      "cardName": "MTB Card",
-      "title": "FARUK ELECTONICS — 10% Discount on gadgets",
-      "merchant": "FARUK ELECTONICS",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "FARUK ELECTONICS 10% Discount on gadgets",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "UCB",
-      "kind": "Bank Card",
-      "logoDomain": "ucb.com.bd",
-      "cardName": "UCB Card",
-      "title": "Visa Platinum Card - United Commercial Bank (UCB)",
-      "merchant": "",
+      "title": "Delight — Discount Partners Dining Lifestyle Online Electronics Hotel & Resort Health Care Tour & Tr",
+      "merchant": "Delight",
       "category": "Dining",
-      "type": "BOGO",
-      "detail": "Here you can find Priority Pass lounges 0% interest up to 24 months on EMI purchase at 450+ leading Merchants Annual Fee waiver by 18 PoS/E-commerce transactions Free add money to upay mobile wallet Other features: Unsec",
+      "type": "Discount",
+      "detail": "Discount Partners Dining Lifestyle Online Electronics Hotel & Resort Health Care Tour & Travel Training & Affiliation Partner Name Offer JB COMPUTER 10% Discount CELL MATE 10% Discount on Mobile Accessorise MEJI ELECTRON",
       "validFrom": null,
       "validTo": null,
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.ucb.com.bd/cards/visa-platinum-card",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 18:59 (Asia/Dhaka)",
+      "sourceUrl": "https://www.mutualtrustbank.com/cards/mtb-delight/",
+      "imageUrl": "https://www.mutualtrustbank.com/wp-content/uploads/2025/02/mtb-logo.png",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1384,7 +1074,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://new.pubalibangla.com/NewsDetails?ID=692c2d7334147",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:48 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1392,17 +1082,17 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "InterContinental Dhaka — Buy 1 Eat 4",
-      "merchant": "InterContinental Dhaka",
+      "title": "Contact Info — Islami Bank Tower 40, Dilkusha C/A, Dhaka - 1000 (02) 9563040(Auto Hunting), 9560099, 9567",
+      "merchant": "Contact Info",
       "category": "Dining",
       "type": "BOGO",
-      "detail": "VISA Platinum Khidmah Duration: Round the year Location / Address: 1 Minto Road, Dhaka 1000 Hotline: +88 01713 047 698, +880 9638 555 666 Buy 1 Get 1 Buffet Free View Details Pan Pacific Sonargaon Dhaka Name: Pan Pacific",
+      "detail": "Islami Bank Tower 40, Dilkusha C/A, Dhaka - 1000 (02) 9563040(Auto Hunting), 9560099, 9567161,9567162, 9569417 info@islamibankbd.com Overview Buy 1 Get 1 Free (BOGO) is a year-long dining privilege for top-tier Khidmah c",
       "validFrom": null,
       "validTo": null,
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1410,7 +1100,25 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "Pan Pacific Sonargaon Dhaka — Buy 1 Get 1 Buffet Free",
+      "title": "InterContinental Dhaka — VISA Platinum Khidmah Duration: Round the year Location / Address: 1 Minto Road, Dhaka 100",
+      "merchant": "InterContinental Dhaka",
+      "category": "Dining",
+      "type": "BOGO",
+      "detail": "VISA Platinum Khidmah Duration: Round the year Location / Address: 1 Minto Road, Dhaka 1000 Hotline: +88 01713 047 698, +880 9638 555 666 Buy 1 Get 1 Buffet Free View Details",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Islami Bank",
+      "kind": "Bank Card",
+      "logoDomain": "islamibankbd.com",
+      "cardName": "Islami Bank Card",
+      "title": "Pan Pacific Sonargaon Dhaka — Name: Pan Pacific Sonargaon Dhaka Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "Pan Pacific Sonargaon Dhaka",
       "category": "Dining",
       "type": "BOGO",
@@ -1420,7 +1128,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1428,7 +1136,7 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "Sheraton Dhaka — Buy 1 Get 1 Buffet Free",
+      "title": "Sheraton Dhaka — Name: Sheraton Dhaka Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "Sheraton Dhaka",
       "category": "Dining",
       "type": "BOGO",
@@ -1438,7 +1146,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1446,7 +1154,7 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "The Westin Dhaka — Buy 1 Get 1 Buffet Free",
+      "title": "The Westin Dhaka — Name: The Westin Dhaka Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "The Westin Dhaka",
       "category": "Dining",
       "type": "BOGO",
@@ -1456,7 +1164,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1464,7 +1172,7 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "Radisson Blu Dhaka Water Garden — Buy 1 Get 1 Buffet Free",
+      "title": "Radisson Blu Dhaka Water Garden — Name: Radisson Blu Dhaka Water Garden Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "Radisson Blu Dhaka Water Garden",
       "category": "Dining",
       "type": "BOGO",
@@ -1474,7 +1182,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1482,7 +1190,7 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "Radisson Blu Chattogram Bay View — Buy 1 Get 1 Buffet Free",
+      "title": "Radisson Blu Chattogram Bay View — Name: Radisson Blu Chattogram Bay View Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "Radisson Blu Chattogram Bay View",
       "category": "Dining",
       "type": "BOGO",
@@ -1492,7 +1200,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1500,7 +1208,7 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "Holiday Inn Dhaka City Centre — Buy 1 Get 1 Buffet Free",
+      "title": "Holiday Inn Dhaka City Centre — Name: Holiday Inn Dhaka City Centre Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "Holiday Inn Dhaka City Centre",
       "category": "Dining",
       "type": "BOGO",
@@ -1510,7 +1218,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1518,7 +1226,7 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "Crowne Plaza Dhaka Gulshan — Buy 1 Get 1 Buffet Free",
+      "title": "Crowne Plaza Dhaka Gulshan — Name: Crowne Plaza Dhaka Gulshan Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "Crowne Plaza Dhaka Gulshan",
       "category": "Dining",
       "type": "BOGO",
@@ -1528,7 +1236,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1536,7 +1244,7 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "Lakeshore Hotel Gulshan — Buy 1 Get 1 Buffet Free",
+      "title": "Lakeshore Hotel Gulshan — Name: Lakeshore Hotel Gulshan Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "Lakeshore Hotel Gulshan",
       "category": "Dining",
       "type": "BOGO",
@@ -1546,7 +1254,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1554,7 +1262,7 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "Dhaka Regency Hotel & Resort — Buy 1 Get 1 Buffet Free",
+      "title": "Dhaka Regency Hotel & Resort — Name: Dhaka Regency Hotel & Resort Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "Dhaka Regency Hotel & Resort",
       "category": "Dining",
       "type": "BOGO",
@@ -1564,7 +1272,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1572,7 +1280,7 @@
       "kind": "Bank Card",
       "logoDomain": "islamibankbd.com",
       "cardName": "Islami Bank Card",
-      "title": "Amari Dhaka — Buy 1 Get 1 Buffet Free",
+      "title": "Amari Dhaka — Name: Amari Dhaka Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
       "merchant": "Amari Dhaka",
       "category": "Dining",
       "type": "BOGO",
@@ -1582,25 +1290,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "Islami Bank",
-      "kind": "Bank Card",
-      "logoDomain": "islamibankbd.com",
-      "cardName": "Islami Bank Card",
-      "title": "Hotel Sarina Dhaka — Buy 1 Get 1 Buffet Free",
-      "merchant": "Hotel Sarina Dhaka",
-      "category": "Dining",
-      "type": "BOGO",
-      "detail": "Name: Hotel Sarina Dhaka Offer: Buy 1 Get 1 Buffet Free Eligibility: 1.",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.islamibankbd.com/offer/bogo",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1618,7 +1308,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.nrbbankbd.com/shop-online-unlock-rewards/",
       "imageUrl": "https://www.nrbbankbd.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-17.32.50.jpeg",
-      "lastChecked": "2026-12-28 19:00 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1636,7 +1326,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1654,7 +1344,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1672,7 +1362,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1690,7 +1380,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1708,7 +1398,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1726,7 +1416,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1744,7 +1434,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1762,7 +1452,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1780,7 +1470,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1798,7 +1488,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1816,7 +1506,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1834,7 +1524,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.bankasia-bd.com/winter-lifestyle-campaign-2026",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:01 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1852,7 +1542,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1870,7 +1560,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1888,7 +1578,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1906,7 +1596,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1924,7 +1614,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1942,7 +1632,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1960,7 +1650,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1978,7 +1668,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -1996,7 +1686,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2014,7 +1704,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2032,7 +1722,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2050,7 +1740,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://dhakabank.com.bd/iab-co-branded-mastercard-world/",
       "imageUrl": "https://dhakabank.com.bd/wp-content/uploads/2025/04/remittance-logo-dbl.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:49 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2068,7 +1758,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://jamunabankbd.com/visa-pcc/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:50 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2086,7 +1776,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2104,7 +1794,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2122,7 +1812,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2140,7 +1830,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2158,25 +1848,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "ONE Bank",
-      "kind": "Bank Card",
-      "logoDomain": "onebank.com.bd",
-      "cardName": "ONE Bank Card",
-      "title": "Luxury Getaway — BOGO Dine in on any featured day — December 4, 11, 16, 18, 25 & 31 -Enjoy Buy 1 Get 3 on b",
-      "merchant": "Luxury Getaway",
-      "category": "Dining",
-      "type": "BOGO",
-      "detail": "BOGO Dine in on any featured day — December 4, 11, 16, 18, 25 & 31 -Enjoy Buy 1 Get 3 on buffet dinner at participating partner hotels and restaurants below.",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
-      "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2194,7 +1866,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2212,7 +1884,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2230,7 +1902,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2248,7 +1920,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2266,7 +1938,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2284,7 +1956,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://card.onebank.com.bd/one-december-2026/",
       "imageUrl": "https://card.onebank.com.bd/wp-content/uploads/ONE-DECEMBER-ENDLESS-PRIVILEGES-Mnemonic_1.png",
-      "lastChecked": "2026-12-28 19:15 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2302,7 +1974,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2320,7 +1992,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2338,7 +2010,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2356,7 +2028,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2374,7 +2046,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2392,7 +2064,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2410,7 +2082,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2428,7 +2100,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2446,7 +2118,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2464,7 +2136,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2482,7 +2154,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2500,7 +2172,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://thepremierbankplc.com/discount-partners/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2518,7 +2190,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2536,7 +2208,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2554,7 +2226,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2572,7 +2244,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2590,7 +2262,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2608,7 +2280,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2626,7 +2298,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2644,7 +2316,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2662,7 +2334,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2680,7 +2352,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2698,7 +2370,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2716,7 +2388,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/cardoffers/",
       "imageUrl": "https://www.aibl.com.bd/wp-content/uploads/2026/05/aubl-eid-ul-adha-banner-v-3.jpg",
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2734,7 +2406,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/card-discount-offers/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2752,7 +2424,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.aibl.com.bd/card-discount-offers/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2770,7 +2442,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2788,7 +2460,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2806,7 +2478,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2824,7 +2496,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2842,7 +2514,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2860,7 +2532,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2878,7 +2550,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2896,7 +2568,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2914,7 +2586,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2932,7 +2604,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2950,7 +2622,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2968,7 +2640,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.unionbank.com.bd/ebanking/atm-banking",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:03 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:51 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -2986,7 +2658,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.midlandbankbd.net/cards-offer/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3004,7 +2676,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.midlandbankbd.net/cards-offer/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3022,7 +2694,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.padmabankbd.com/discount-partner",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:19 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3040,7 +2712,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.padmabankbd.com/discount-partner",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:19 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3058,7 +2730,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.padmabankbd.com/discount-partner",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:19 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3076,7 +2748,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.padmabankbd.com/discount-partner",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:19 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3094,7 +2766,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.padmabankbd.com/discount-partner",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:19 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3112,7 +2784,115 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.padmabankbd.com/discount-partner",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:19 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Shimanto Bank",
+      "kind": "Bank Card",
+      "logoDomain": "shimantobank.com",
+      "cardName": "Shimanto Bank Card",
+      "title": "Shimanto Sommelon Kendra Urmee (BGB Welfare Trust Rest House) — Up to 55% Discount View",
+      "merchant": "Shimanto Sommelon Kendra Urmee (BGB Welfare Trust Rest House)",
+      "category": "Other",
+      "type": "Discount",
+      "detail": "Up to 55% Discount View",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.shimantobank.com/card-offer/hotel-and-resort",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Shimanto Bank",
+      "kind": "Bank Card",
+      "logoDomain": "shimantobank.com",
+      "cardName": "Shimanto Bank Card",
+      "title": "Sea Pearl Beach Resort & Spa — 50% Discounts on all Category room rent View",
+      "merchant": "Sea Pearl Beach Resort & Spa",
+      "category": "Travel",
+      "type": "Discount",
+      "detail": "50% Discounts on all Category room rent View",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.shimantobank.com/card-offer/hotel-and-resort",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Shimanto Bank",
+      "kind": "Bank Card",
+      "logoDomain": "shimantobank.com",
+      "cardName": "Shimanto Bank Card",
+      "title": "Long Beach Hotel, Cox’s Bazar — Up to 50% Discount View",
+      "merchant": "Long Beach Hotel, Cox’s Bazar",
+      "category": "Travel",
+      "type": "Discount",
+      "detail": "Up to 50% Discount View",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.shimantobank.com/card-offer/hotel-and-resort",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Shimanto Bank",
+      "kind": "Bank Card",
+      "logoDomain": "shimantobank.com",
+      "cardName": "Shimanto Bank Card",
+      "title": "Praasad Paradise Hotel & Resorts — Up to 50% Discount on Room Tariff & 10% dis.",
+      "merchant": "Praasad Paradise Hotel & Resorts",
+      "category": "Dining",
+      "type": "Discount",
+      "detail": "Up to 50% Discount on Room Tariff & 10% dis.",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.shimantobank.com/card-offer/hotel-and-resort",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Shimanto Bank",
+      "kind": "Bank Card",
+      "logoDomain": "shimantobank.com",
+      "cardName": "Shimanto Bank Card",
+      "title": "Chuti Resort Cox’s Bazar — Up to 50% Discount View",
+      "merchant": "Chuti Resort Cox’s Bazar",
+      "category": "Travel",
+      "type": "Discount",
+      "detail": "Up to 50% Discount View",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.shimantobank.com/card-offer/hotel-and-resort",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Shimanto Bank",
+      "kind": "Bank Card",
+      "logoDomain": "shimantobank.com",
+      "cardName": "Shimanto Bank Card",
+      "title": "Dream Square Resort — Up to 35% Discount & Restaurent 10% Discount View",
+      "merchant": "Dream Square Resort",
+      "category": "Travel",
+      "type": "Discount",
+      "detail": "Up to 35% Discount & Restaurent 10% Discount View",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.shimantobank.com/card-offer/hotel-and-resort",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3130,7 +2910,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.shimantobank.com/card-offer",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3148,7 +2928,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.shimantobank.com/card-offer",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3166,25 +2946,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.shimantobank.com/card-offer",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "Shimanto Bank",
-      "kind": "Bank Card",
-      "logoDomain": "shimantobank.com",
-      "cardName": "Shimanto Bank Card",
-      "title": "Shimanto Sommelon Kendra Urmee (BGB Welfare Trust Rest House) — Up to 55% Discount View",
-      "merchant": "Shimanto Sommelon Kendra Urmee (BGB Welfare Trust Rest House)",
-      "category": "Other",
-      "type": "Discount",
-      "detail": "Up to 55% Discount View",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.shimantobank.com/card-offer",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3202,7 +2964,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.shimantobank.com/card-offer",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3220,7 +2982,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.shimantobank.com/card-offer",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3238,115 +3000,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.shimantobank.com/card-offer",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "Shimanto Bank",
-      "kind": "Bank Card",
-      "logoDomain": "shimantobank.com",
-      "cardName": "Shimanto Bank Card",
-      "title": "InterContinental Dhaka — Buy 1 Get 1 View",
-      "merchant": "InterContinental Dhaka",
-      "category": "Other",
-      "type": "BOGO",
-      "detail": "Buy 1 Get 1 View",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.shimantobank.com/card-offer/buffet",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "Shimanto Bank",
-      "kind": "Bank Card",
-      "logoDomain": "shimantobank.com",
-      "cardName": "Shimanto Bank Card",
-      "title": "Radisson Blu Dhaka Water Garden — Buy 1 Get 2 View",
-      "merchant": "Radisson Blu Dhaka Water Garden",
-      "category": "Other",
-      "type": "BOGO",
-      "detail": "Buy 1 Get 2 View",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.shimantobank.com/card-offer/buffet",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "Shimanto Bank",
-      "kind": "Bank Card",
-      "logoDomain": "shimantobank.com",
-      "cardName": "Shimanto Bank Card",
-      "title": "Holiday Inn Dhaka City Centre — Buy 1 Get 3 View",
-      "merchant": "Holiday Inn Dhaka City Centre",
-      "category": "Other",
-      "type": "BOGO",
-      "detail": "Buy 1 Get 3 View",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.shimantobank.com/card-offer/buffet",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "Shimanto Bank",
-      "kind": "Bank Card",
-      "logoDomain": "shimantobank.com",
-      "cardName": "Shimanto Bank Card",
-      "title": "Sheraton Dhaka — Buy 1 Get 1 View",
-      "merchant": "Sheraton Dhaka",
-      "category": "Other",
-      "type": "BOGO",
-      "detail": "Buy 1 Get 1 View",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.shimantobank.com/card-offer/buffet",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "Shimanto Bank",
-      "kind": "Bank Card",
-      "logoDomain": "shimantobank.com",
-      "cardName": "Shimanto Bank Card",
-      "title": "Dhaka Regency Hotel & Resort — Buy 1 Get 1 View",
-      "merchant": "Dhaka Regency Hotel & Resort",
-      "category": "Travel",
-      "type": "BOGO",
-      "detail": "Buy 1 Get 1 View",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.shimantobank.com/card-offer/buffet",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "Shimanto Bank",
-      "kind": "Bank Card",
-      "logoDomain": "shimantobank.com",
-      "cardName": "Shimanto Bank Card",
-      "title": "Lakeshore Grand — Buy 1 Get 1 View",
-      "merchant": "Lakeshore Grand",
-      "category": "Other",
-      "type": "BOGO",
-      "detail": "Buy 1 Get 1 View",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.shimantobank.com/card-offer/buffet",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:27 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:52 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3364,7 +3018,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.communitybankbd.com/credit-card-regular-offer/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:54 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3382,7 +3036,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.communitybankbd.com/cashback-campaign/",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:54 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3400,7 +3054,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.communitybankbd.com/credit-card-regular-offer-content/",
       "imageUrl": "https://www.communitybankbd.com/wp-content/uploads/2025/06/US-Bangla.webp",
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:54 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3418,7 +3072,25 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.communitybankbd.com/credit-card-cashback-offer-content/",
       "imageUrl": "https://www.communitybankbd.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-29-at-5.05.39-PM.jpeg",
-      "lastChecked": "2026-12-28 19:16 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:54 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "ICB Islamic Bank",
+      "kind": "Bank Card",
+      "logoDomain": "icbislamic-bd.com",
+      "cardName": "ICB Islamic Bank Card",
+      "title": "Maximum tenor 25 years — Maximum financing up to 70%",
+      "merchant": "- Maximum tenor 25 years",
+      "category": "Other",
+      "type": "Discount",
+      "detail": "Maximum financing up to 70%",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.icbislamic-bd.com/",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:55 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3436,7 +3108,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.nccbank.com.bd/NccbCards/creditCardMasterTitanium",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:17 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:55 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3454,7 +3126,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.nccbank.com.bd/NccbCards/cardOffers",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:17 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:55 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3472,7 +3144,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.nccbank.com.bd/NccbCards/cardOffers",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:17 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:55 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3490,25 +3162,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.nccbank.com.bd/NccbCards/cardOffers",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:17 (Asia/Dhaka)",
-      "isReal": true
-    },
-    {
-      "provider": "NCC Bank",
-      "kind": "Bank Card",
-      "logoDomain": "nccbank.com.bd",
-      "cardName": "NCC Bank Card",
-      "title": "Automobile — Partner Name Offer Details Eligible Card Type 1 Vroom Services Limited *Exclusive 23% Savi",
-      "merchant": "Automobile",
-      "category": "Gadget",
-      "type": "Discount",
-      "detail": "Partner Name Offer Details Eligible Card Type 1 Vroom Services Limited *Exclusive 23% Savings on Premium Wash & Polish NCC Bank Debit & Credit Cards",
-      "validFrom": null,
-      "validTo": null,
-      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
-      "sourceUrl": "https://www.nccbank.com.bd/NccbCards/cardOffers",
-      "imageUrl": null,
-      "lastChecked": "2026-12-28 19:17 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:55 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3526,7 +3180,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.nccbank.com.bd/NccbCards/cardOffers",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:17 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:55 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3544,7 +3198,7 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.nccbank.com.bd/NccbCards/cardOffers",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:17 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:55 (Asia/Dhaka)",
       "isReal": true
     },
     {
@@ -3562,7 +3216,79 @@
       "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
       "sourceUrl": "https://www.nccbank.com.bd/NccbCards/cardOffers",
       "imageUrl": null,
-      "lastChecked": "2026-12-28 19:17 (Asia/Dhaka)",
+      "lastChecked": "2026-12-29 07:55 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "NCC Bank",
+      "kind": "Bank Card",
+      "logoDomain": "nccbank.com.bd",
+      "cardName": "NCC Bank Card",
+      "title": "Ramadan Offers",
+      "merchant": "",
+      "category": "Dining",
+      "type": "Discount",
+      "detail": "Dollar Investment Bond The Wage Earner Development Bond (WEDB) MTO List Cards Credit Cards Visa Visa Classic Visa Gold Visa Platinum Visa Signature MasterCard MasterCard Titanium Prepaid Cards Consumer Prepaid Card Hajj",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://www.nccbank.com.bd/NccbCards/ramadanOffers",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:55 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Rupali Bank",
+      "kind": "Bank Card",
+      "logoDomain": "rupalibank.com.bd",
+      "cardName": "Rupali Bank Card",
+      "title": "Agri and Rural Credit Division — Bank-NGO Linkage Loan Crops Loan - Horticulture or flower/fruit cultivation loan , vegetab",
+      "merchant": "Agri and Rural Credit Division",
+      "category": "Other",
+      "type": "Discount",
+      "detail": "Bank-NGO Linkage Loan Crops Loan - Horticulture or flower/fruit cultivation loan , vegetable cultivation in home yard/rooftop Import Substitute Crops Loan 4% concessional Pulse, Oil seeds, Spice crops & Maize cultivation",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://rupalibank.com.bd/",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Rupali Bank",
+      "kind": "Bank Card",
+      "logoDomain": "rupalibank.com.bd",
+      "cardName": "Rupali Bank Card",
+      "title": "Important Links: — এর মাধ্যমে ফরেন রেমিট্যান্স আসলে আপনি পাচ্ছেন ডলার প্রতি ১২৮.২২ টাকা (বাংলাদেশ সরকার প্রদত",
+      "merchant": "Important Links:",
+      "category": "Other",
+      "type": "Discount",
+      "detail": "এর মাধ্যমে ফরেন রেমিট্যান্স আসলে আপনি পাচ্ছেন ডলার প্রতি ১২৮.২২ টাকা (বাংলাদেশ সরকার প্রদত্ত ২.৫% প্রণোদনা সহ)।",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://rupalibank.com.bd/",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:56 (Asia/Dhaka)",
+      "isReal": true
+    },
+    {
+      "provider": "Rupali Bank",
+      "kind": "Bank Card",
+      "logoDomain": "rupalibank.com.bd",
+      "cardName": "Rupali Bank Card",
+      "title": "Agri and Rural Loan — Our 13.65% of national GDP comes from agriculture sector.",
+      "merchant": "Agri and Rural Loan",
+      "category": "Other",
+      "type": "Discount",
+      "detail": "Our 13.65% of national GDP comes from agriculture sector.",
+      "validFrom": null,
+      "validTo": null,
+      "conditions": "শর্ত ও মেয়াদ official page-এ যাচাই করুন।",
+      "sourceUrl": "https://rupalibank.com.bd/",
+      "imageUrl": null,
+      "lastChecked": "2026-12-29 07:56 (Asia/Dhaka)",
       "isReal": true
     }
   ]
