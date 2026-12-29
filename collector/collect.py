@@ -907,7 +907,8 @@ def main():
             ("collect_furniture", "collect_furniture", "furniture"),
             ("collect_more", "collect_more", "more (electronics/fashion/watch)"),
             ("collect_ecom_gadget", "collect", "e-commerce/gadget"),
-            ("collect_ecom2", "collect", "e-commerce popular (ecom2)")]:
+            ("collect_ecom2", "collect", "e-commerce popular (ecom2)"),
+            ("collect_missing100", "collect_missing100", "missing shops + sweep")]::
         try:
             mod = __import__(mod_name)
             payload = getattr(mod, fn_name)()
