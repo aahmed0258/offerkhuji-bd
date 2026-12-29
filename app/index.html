@@ -6175,9 +6175,9 @@ function updateSegmentCounts(){
   if (docEl && typeof DOCTORS_DATA!=="undefined"){
     var docDistricts={};
     (DOCTORS_DATA.doctors||[]).forEach(function(d){ (d.chambers||[]).forEach(function(c){
-      if (c.district||c.city) docDistricts[c.district||c.city]=1; }); });
+      if (c.district && typeof DOCTOR_DISTRICT_DIVISION!=="undefined" && DOCTOR_DISTRICT_DIVISION[c.district]) docDistricts[c.district]=1; }); });
     (DOCTORS_DATA.hospitals||[]).forEach(function(h){
-      if (h.district||h.city) docDistricts[h.district||h.city]=1; });
+      if (h.district && typeof DOCTOR_DISTRICT_DIVISION!=="undefined" && DOCTOR_DISTRICT_DIVISION[h.district]) docDistricts[h.district]=1; });
     docEl.textContent = bnNum(DOCTORS_DATA.doctors.length) + " জন doctor · " +
       bnNum(DOCTORS_DATA.hospitals.length) + "টা hospital/diagnostic · " +
       bnNum(Object.keys(docDistricts).length) + " জেলা";
@@ -7885,19 +7885,24 @@ function sharedSearchHtml(rawQuery){
   globalSearchIndex().forEach(function(e){
     for (var i=0;i<terms.length;i++) if (e.hay.indexOf(terms[i])===-1) return;
     var score=0, qn=terms.join(" ");
-    if (e.titleNorm.indexOf(qn)===0) score+=6;
-    else if (e.titleNorm.indexOf(qn)>=0) score+=4;
-    terms.forEach(function(t){ if (e.titleNorm.indexOf(t)>=0) score+=2; });
+    if (e.titleNorm===qn) score+=20;
+    else if (e.titleNorm.indexOf(qn)===0) score+=10;
+    else if (e.titleNorm.indexOf(qn)>=0) score+=6;
+    terms.forEach(function(t){ if (e.titleNorm.split(" ").indexOf(t)>=0) score+=3;
+      else if (e.titleNorm.indexOf(t)>=0) score+=1; });
+    score-=Math.min(4,Math.max(0,e.titleNorm.split(" ").length-terms.length));
     (e.segment==="Doctor"?doctors:offers).push({e:e,score:score});
   });
   doctors.sort(function(a,b){return b.score-a.score;});
   offers.sort(function(a,b){return b.score-a.score;});
-  var top = offers.length ? offers.slice(0,12) : doctors.slice(0,10);
+  var exactDoc = doctors.some(function(s){ return s.e.titleNorm===terms.join(" "); });
+  var top = exactDoc ? doctors.slice(0,10)
+            : (offers.length ? offers.slice(0,12) : doctors.slice(0,10));
   if (!top.length && !locHtml)
     return '<p class="search-hint">কিছু পাওয়া যায়নি — অন্য নাম/শব্দে খুঁজুন।</p>';
   return locHtml + top.map(function(s){
     var e=s.e, isDoc=e.segment==="Doctor";
-    var meta = isDoc ? ("🩺 Doctor · "+esc(e.category.replace(/^Doctor\s*/,""))+(e.shop?" · "+esc(e.shop.split(",")[0]):""))
+    var meta = isDoc ? ("🩺 Doctor · "+esc(e.meta||e.category)+(e.shop?" · "+esc(e.shop.split(",")[0]):""))
                      : (esc(e.segment)+" · "+esc(e.shop)+(e.category?" · "+esc(e.category):"")+(e.price?' · <span class="sr-price">'+taka(e.price)+"</span>":""));
     if (isDoc) return '<a class="search-result" href="#/doctor" data-doc-name="'+esc(e.title)+'"><div class="sr-title">'+esc(e.title)+'</div><div class="sr-meta">'+meta+' →</div></a>';
     return '<a class="search-result" href="'+esc(e.url)+'" target="_blank" rel="noopener"><div class="sr-title">'+esc(e.title)+'</div><div class="sr-meta">'+meta+' →</div></a>';
@@ -7946,11 +7951,11 @@ function globalSearchIndex(){
   var key=((typeof DOCTORS_DATA!=="undefined"&&DOCTORS_DATA.doctors)?DOCTORS_DATA.doctors.length:0)+"|"+OFFERS.length;
   if (_gsCache && _gsCacheKey===key) return _gsCache;
   var out = [], seen = {};
-  function add(title, shop, category, price, url, segment){
+  function add(title, shop, category, price, url, segment, meta){
     if (!title || !url) return;
-    var k = segment + "|" + url + "|" + title + "|" + (shop||"");
+    var k = segment + "|" + url + "|" + title + "|" + (shop||"") + "|" + (meta||"");
     if (seen[k]) return; seen[k] = 1;
-    out.push({title:title, shop:shop||"", category:category||"", price:price||null, url:url, segment:segment});
+    out.push({title:title, shop:shop||"", category:category||"", price:price||null, url:url, segment:segment, meta:meta||""});
   }
   OFFERS.forEach(function(o){ add(o.title, o.shopName, o.category, o.newPrice, o.sourceUrl, "Fashion"); });
   ecommerceOffers().forEach(function(o){ add(o.title, o.shopName, o.category, o.newPrice, o.sourceUrl, "E-commerce"); });
@@ -7973,7 +7978,10 @@ function globalSearchIndex(){
   if (typeof DOCTORS_DATA!=="undefined"){
     (DOCTORS_DATA.doctors||[]).forEach(function(d){
       add(d.name, (d.chambers||[]).map(function(c){ return c.hospital; }).join(", "),
-          "Doctor " + (d.specialty||"") + " " + (d.designation||"") + " " + ((d.aliases||[]).join(" ")) + " " + ((d.districts||[]).join(" ")), null, "#/doctor", "Doctor");
+          "Doctor " + (d.specialty||"") + " " + (d.designation||"") + " " + ((d.aliases||[]).join(" ")) + " " + ((d.districts||[]).join(" ")), null, "#/doctor", "Doctor",
+          [d.designation || d.specialty || "Doctor",
+           (d.districts||[]).join(", "),
+           (d.chambers||[]).length>1 ? (d.chambers.length + " chamber") : ""].filter(Boolean).join(" · "));
     });
     (DOCTORS_DATA.hospitals||[]).forEach(function(h){
       add(h.name, h.city, "Hospital " + (h.area||""), null, h.website || h.source, "Hospital");

@@ -759,7 +759,7 @@ def build_stats(facilities, doctors):
                                    if any(c.get("days") or c.get("time") for c in d["chambers"])),
         "districtsCovered": sum(1 for d in districts if d["facilities"] or d["doctors"]),
         "districtsTotal": 64, "divisions": 8,
-        "cities": sorted({f["district"] for f in facilities}),
+        "cities": sorted({f["district"] for f in facilities if f.get("district") in DISTRICT_DIVISION}),
         "categories": dict(Counter(f["category"] for f in facilities)),
     }
     return districts, divisions, totals
