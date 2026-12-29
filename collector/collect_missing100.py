@@ -37,7 +37,7 @@ def collect_missing100():
         notimp += d.get("notImported", []) or []
     seen, o2 = set(), []
     for o in offers:
-        k = (o.get("sourceUrl"), o.get("title"))
+        k = ((o.get("shopName") or "").lower(), " ".join((o.get("title") or "").lower().split()), o.get("newPrice"))  # variant dupes: same shop+title+price
         if k not in seen:
             seen.add(k); o2.append(o)
     tm = {}

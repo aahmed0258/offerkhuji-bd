@@ -190,8 +190,9 @@ for name,seg,base,area,note in SHOPS:
             except Exception as e: rep.setdefault('page_errors',[]).append(f'{u}: {type(e).__name__}')
     seen=set(); kept=[]
     for title,old,new,url,img in found:
-        if url.rstrip('/') in seen or url.rstrip('/') in existing_urls: continue
-        seen.add(url.rstrip('/'))
+        vkey=(name.lower(),' '.join(title.lower().split()),new)
+        if url.rstrip('/') in seen or vkey in seen or url.rstrip('/') in existing_urls: continue
+        seen.add(url.rstrip('/')); seen.add(vkey)
         if seg=='furniture' and re.search(r'mattress|bed ?sheet|pillow|curtain|table ?lamp',title,re.I): continue
         if seg=='electronics' and (category(seg,title,url)=='Other' or re.search(r'router|lnb|antenna|cable',title,re.I)): continue
         if seg=='home' and re.search(r'\b(saree|panjabi|shirt|dress|shoe|phone|laptop)\b',title,re.I): continue
