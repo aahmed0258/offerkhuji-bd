@@ -1123,7 +1123,8 @@
   .doctor-more{display:block;margin:16px auto 4px}
   .doctor-card{cursor:pointer}
   .doctor-profile-btn{margin-top:10px}
-  .doctor-profile{border:2px solid #0077b6;border-radius:16px;padding:18px;margin:16px 0;background:#f4fafd}
+  .doctor-selected{outline:3px solid #f26522;outline-offset:2px}
+.doctor-profile{border:2px solid #0077b6;border-radius:16px;padding:18px;margin:16px 0;background:#f4fafd}
   .doctor-profile h3{margin:0 0 4px;font-size:1.25rem}
   .health-offer-featured{border:2px solid #f26522;background:#fff7f0}
   .health-discount{display:inline-block;background:#f26522;color:#fff;border-radius:999px;padding:3px 12px;font-weight:700;margin:6px 0}
@@ -7231,7 +7232,24 @@ Object.keys(DOCTOR_DIVISIONS).forEach(function(div){
 var DOCTOR_MAIN_DISTRICT = {Barishal:"Barishal",Chattogram:"Chattogram",Dhaka:"Dhaka",
   Khulna:"Khulna",Mymensingh:"Mymensingh",Rajshahi:"Rajshahi",Rangpur:"Rangpur",Sylhet:"Sylhet"};
 var doctorState = { q:"", division:"", district:"", city:"", specialty:"", category:"",
-                    facility:"", limit:60, hospLimit:60, profile:-1 };
+                    facility:"", limit:60, hospLimit:60, profile:-1, selectedKey:"" };
+/* Stable identity for a specific doctor (same-name doctors stay distinct
+   even when data reloads/reorders): hash of name+specialty+designation+
+   sources+chambers. Suggestion clicks carry this key, not just the name. */
+function doctorIdentityKey(d){
+  var raw=[d.name||"",d.specialty||"",d.designation||"",
+    ((d.sources&&d.sources.length)?d.sources:(d.source?[d.source]:[])).join(","),
+    (d.chambers||[]).map(function(c){return (c.hospital||"")+"@"+(c.district||c.city||"");}).join(",")].join("|").toLowerCase();
+  var h1=5381,h2=52711;
+  for(var i=0;i<raw.length;i++){var ch=raw.charCodeAt(i);h1=((h1*33)^ch)>>>0;h2=((h2*31)+ch)>>>0;}
+  return "doc-"+h1.toString(36)+"-"+h2.toString(36);
+}
+function findDoctorByKey(key){
+  if(!key) return null;
+  var docs=(typeof DOCTORS_DATA!=="undefined"&&DOCTORS_DATA.doctors)||[];
+  for(var i=0;i<docs.length;i++) if(doctorIdentityKey(docs[i])===key) return {d:docs[i],i:i};
+  return null;
+}
 function doctorResetLimit(){ doctorState.limit = 60; doctorState.hospLimit = 60; }
 function chamberDistrict(c){ return c.district || c.city || ""; }
 function facilityDistrict(h){ return h.district || h.city || ""; }
@@ -7367,11 +7385,12 @@ function chamberHtml(c, doctor){
       (doctor.lastChecked ? " · Last checked: " + esc(doctor.lastChecked) : "") + "</div>" : "") +
     "</div>";
 }
-function doctorCardHtml(d, idx){
+function doctorCardHtml(d, idx, selected){
   var src = d.source || (d.sources||[])[0] || "";
   var chambers = d.chambers||[];
   var photo = d.photo || d.imageUrl || d.photoUrl || "";
-  return '<article class="offer-card doctor-card" data-doc-idx="' + idx + '">' +
+  return '<article class="offer-card doctor-card' + (selected ? " doctor-selected" : "") + '" data-doc-idx="' + idx + '" data-doc-key="' + doctorIdentityKey(d) + '">' +
+    (selected ? '<div class="offer-meta" style="font-weight:700;color:#d94f04">✓ আপনি যাকে select করেছেন</div>' : "") +
     (photo ? '<div class="offer-thumb"><img class="offer-img" src="' + esc(photo) + '" alt="' + esc(d.name) + '" loading="lazy" onerror="this.parentElement.remove()"></div>' : "") +
     '<div class="offer-body">' +
     '<div class="card-head"><div><div class="offer-shop">' + esc(d.name) + "</div>" +
@@ -7392,7 +7411,8 @@ function doctorCardHtml(d, idx){
 }
 function doctorProfileHtml(d){
   var srcs = (d.sources && d.sources.length) ? d.sources : (d.source ? [d.source] : []);
-  return '<div class="doctor-profile"><button type="button" class="chip" id="doctorProfileBack">← Doctor list-এ ফিরুন</button>' +
+  return '<div class="doctor-profile doctor-selected"><button type="button" class="chip" id="doctorProfileBack">← Doctor list-এ ফিরুন</button>' +
+    '<div class="offer-meta" style="font-weight:700;color:#d94f04">✓ আপনি যাকে select করেছেন — তার profile সবার উপরে, একই নামের অন্য doctor নিচে</div>' +
     "<h3>" + esc(d.name) + "</h3>" +
     '<div class="offer-meta">' + esc(d.specialty||"") +
       (d.qualifications ? " · " + esc(d.qualifications) : "") +
@@ -7579,14 +7599,32 @@ function renderDoctors(){
     }
     return true;
   });
+  /* Selected doctor (from suggestion/card click) first, then exact
+     same-name doctors, then the rest — stable original order within. */
+  var selectedEntry = doctorState.selectedKey ? findDoctorByKey(doctorState.selectedKey) : null;
+  if (selectedEntry){
+    var selName = normalizeDoctorSearch(selectedEntry.d.name);
+    list = list.map(function(entry,ord){ return {entry:entry,ord:ord}; }).sort(function(a,b){
+      function rank(x){
+        if (doctorIdentityKey(x.entry.d)===doctorState.selectedKey) return 0;
+        if (normalizeDoctorSearch(x.entry.d.name)===selName) return 1;
+        return 2;
+      }
+      return (rank(a)-rank(b)) || (a.ord-b.ord);
+    }).map(function(x){ return x.entry; });
+    /* Ensure selected is present even if filters/search would drop it */
+    if (!list.some(function(e){ return doctorIdentityKey(e.d)===doctorState.selectedKey; }))
+      list.unshift(selectedEntry);
+  }
   var profileBox = document.getElementById("doctorProfile");
-  var profileDoctor = (doctorState.profile >= 0) ? (DOCTORS_DATA.doctors||[])[doctorState.profile] : null;
+  var profileDoctor = selectedEntry ? selectedEntry.d
+    : ((doctorState.profile >= 0) ? (DOCTORS_DATA.doctors||[])[doctorState.profile] : null);
   if (profileBox){
     profileBox.hidden = !profileDoctor;
     profileBox.innerHTML = profileDoctor ? doctorProfileHtml(profileDoctor) : "";
     var back = document.getElementById("doctorProfileBack");
     if (back) back.addEventListener("click", function(){
-      doctorState.profile = -1; renderDoctors(); });
+      doctorState.profile = -1; doctorState.selectedKey = ""; renderDoctors(); });
   }
   document.getElementById("doctorResultCount").textContent =
     bnNum(list.length) + " জন doctor পাওয়া গেছে" +
@@ -7599,7 +7637,8 @@ function renderDoctors(){
     (list.length > doctorState.limit ? " · প্রথম " + bnNum(doctorState.limit) + " জন দেখানো হচ্ছে" : "");
   document.getElementById("doctorEmpty").style.display = list.length ? "none" : "block";
   grid.innerHTML = list.slice(0, doctorState.limit).map(function(entry){
-    return doctorCardHtml(entry.d, entry.i); }).join("");
+    return doctorCardHtml(entry.d, entry.i,
+      !!doctorState.selectedKey && doctorIdentityKey(entry.d)===doctorState.selectedKey); }).join("");
   var moreBtn = document.getElementById("doctorMoreBtn");
   if (moreBtn){
     moreBtn.hidden = list.length <= doctorState.limit;
@@ -7642,13 +7681,13 @@ function renderDoctors(){
 (function(){
   var search=document.getElementById("doctorSearch");
   if (search) search.addEventListener("input", function(){
-    doctorState.q=this.value; doctorState.profile=-1; doctorResetLimit(); renderDoctors(); });
+    doctorState.q=this.value; doctorState.profile=-1; doctorState.selectedKey=""; doctorResetLimit(); renderDoctors(); });
   var divBox=document.getElementById("doctorDivisionChips");
   if (divBox) divBox.addEventListener("click", function(e){
     var btn=e.target.closest ? e.target.closest("[data-doc-division]") : null;
     if (!btn) return;
     doctorState.division=btn.getAttribute("data-doc-division");
-    doctorState.district=""; doctorState.facility=""; doctorState.profile=-1;
+    doctorState.district=""; doctorState.facility=""; doctorState.profile=-1; doctorState.selectedKey=""; doctorState.selectedKey="";
     doctorResetLimit(); renderDoctors();
   });
   var distBox=document.getElementById("doctorDistrictChips");
@@ -7656,7 +7695,7 @@ function renderDoctors(){
     var btn=e.target.closest ? e.target.closest("[data-doc-district]") : null;
     if (!btn) return;
     doctorState.district=btn.getAttribute("data-doc-district");
-    doctorState.facility=""; doctorState.profile=-1;
+    doctorState.facility=""; doctorState.profile=-1; doctorState.selectedKey="";
     doctorResetLimit(); renderDoctors();
   });
   var spec=document.getElementById("doctorSpecialtySelect");
@@ -7683,6 +7722,8 @@ function renderDoctors(){
                   : (card ? card.getAttribute("data-doc-idx") : null);
     if (idx===null) return;
     doctorState.profile = Number(idx);
+    var clickedDoc=(DOCTORS_DATA.doctors||[])[Number(idx)];
+    doctorState.selectedKey = clickedDoc ? doctorIdentityKey(clickedDoc) : "";
     renderDoctors();
     var box=document.getElementById("doctorProfile");
     if (box && box.scrollIntoView) try { box.scrollIntoView(); } catch(err){}
@@ -7690,7 +7731,7 @@ function renderDoctors(){
   var clear=document.getElementById("doctorClearFilters");
   if (clear) clear.addEventListener("click", function(){
     doctorState={q:"",division:"",district:"",city:"",specialty:"",category:"",
-                 facility:"",limit:60,hospLimit:60,profile:-1};
+                 facility:"",limit:60,hospLimit:60,profile:-1,selectedKey:""};
     if (search) search.value="";
     renderDoctors();
   });
@@ -7851,7 +7892,7 @@ function bindLocationSuggestions(container){
 function applyLocationSuggestion(route, place, type){
   if (route==="doctor"){
     doctorState={q:"",division:"",district:"",city:place,specialty:"",category:"",
-                 facility:"",limit:60,hospLimit:60,profile:-1};
+                 facility:"",limit:60,hospLimit:60,profile:-1,selectedKey:""};
     if (typeof DOCTOR_DISTRICT_DIVISION!=="undefined" && DOCTOR_DISTRICT_DIVISION[place]){
       doctorState.district=place;
       doctorState.division=DOCTOR_DISTRICT_DIVISION[place];
@@ -7904,7 +7945,7 @@ function sharedSearchHtml(rawQuery){
     var e=s.e, isDoc=e.segment==="Doctor";
     var meta = isDoc ? ("🩺 Doctor · "+esc(e.meta||e.category)+(e.shop?" · "+esc(e.shop.split(",")[0]):""))
                      : (esc(e.segment)+" · "+esc(e.shop)+(e.category?" · "+esc(e.category):"")+(e.price?' · <span class="sr-price">'+taka(e.price)+"</span>":""));
-    if (isDoc) return '<a class="search-result" href="#/doctor" data-doc-name="'+esc(e.title)+'"><div class="sr-title">'+esc(e.title)+'</div><div class="sr-meta">'+meta+' →</div></a>';
+    if (isDoc) return '<a class="search-result" href="#/doctor" data-doc-name="'+esc(e.title)+'" data-doc-key="'+esc(e.doctorKey||"")+'"><div class="sr-title">'+esc(e.title)+'</div><div class="sr-meta">'+meta+' →</div></a>';
     return '<a class="search-result" href="'+esc(e.url)+'" target="_blank" rel="noopener"><div class="sr-title">'+esc(e.title)+'</div><div class="sr-meta">'+meta+' →</div></a>';
   }).join("");
 }
@@ -7919,12 +7960,23 @@ function exactDoctorMatch(rawQuery){
   return hit;
 }
 function openDoctorSearch(name){
-  doctorState={q:name,division:"",district:"",city:"",specialty:"",category:"",facility:"",limit:60,hospLimit:60,profile:-1};
+  doctorState={q:name,division:"",district:"",city:"",specialty:"",category:"",facility:"",limit:60,hospLimit:60,profile:-1,selectedKey:""};
   var ds=document.getElementById("doctorSearch"); if(ds) ds.value=name;
   var hb=document.getElementById("heroSuggestions"); if(hb) hb.hidden=true;
   if(typeof setSearch==="function") setSearch(false);
   renderDoctors(); goToRoute("doctor");
   try{window.scrollTo(0,0);}catch(e){}
+}
+function openDoctorProfile(key, name){
+  var found = findDoctorByKey(key);
+  doctorState={q:(found?found.d.name:name)||"",division:"",district:"",city:"",specialty:"",category:"",facility:"",limit:60,hospLimit:60,profile:(found?found.i:-1),selectedKey:key||""};
+  var ds=document.getElementById("doctorSearch"); if(ds) ds.value=doctorState.q;
+  var hb=document.getElementById("heroSuggestions"); if(hb) hb.hidden=true;
+  if(typeof setSearch==="function") setSearch(false);
+  renderDoctors(); goToRoute("doctor");
+  try{window.scrollTo(0,0);}catch(e){}
+  var box=document.getElementById("doctorProfile");
+  if(box && box.scrollIntoView) try{box.scrollIntoView();}catch(e){}
 }
 function bindSharedSearch(container){
   if (!container) return;
@@ -7932,7 +7984,9 @@ function bindSharedSearch(container){
   Array.prototype.forEach.call(container.querySelectorAll("[data-doc-name]"), function(a){
     a.addEventListener("click", function(ev){
       ev.preventDefault();
-      openDoctorSearch(a.getAttribute("data-doc-name"));
+      var k=a.getAttribute("data-doc-key");
+      if (k) openDoctorProfile(k, a.getAttribute("data-doc-name"));
+      else openDoctorSearch(a.getAttribute("data-doc-name"));
     });
   });
 }
@@ -7951,11 +8005,11 @@ function globalSearchIndex(){
   var key=((typeof DOCTORS_DATA!=="undefined"&&DOCTORS_DATA.doctors)?DOCTORS_DATA.doctors.length:0)+"|"+OFFERS.length;
   if (_gsCache && _gsCacheKey===key) return _gsCache;
   var out = [], seen = {};
-  function add(title, shop, category, price, url, segment, meta){
+  function add(title, shop, category, price, url, segment, meta, doctorKey){
     if (!title || !url) return;
-    var k = segment + "|" + url + "|" + title + "|" + (shop||"") + "|" + (meta||"");
+    var k = segment + "|" + url + "|" + title + "|" + (shop||"") + "|" + (meta||"") + "|" + (doctorKey||"");
     if (seen[k]) return; seen[k] = 1;
-    out.push({title:title, shop:shop||"", category:category||"", price:price||null, url:url, segment:segment, meta:meta||""});
+    out.push({title:title, shop:shop||"", category:category||"", price:price||null, url:url, segment:segment, meta:meta||"", doctorKey:doctorKey||""});
   }
   OFFERS.forEach(function(o){ add(o.title, o.shopName, o.category, o.newPrice, o.sourceUrl, "Fashion"); });
   ecommerceOffers().forEach(function(o){ add(o.title, o.shopName, o.category, o.newPrice, o.sourceUrl, "E-commerce"); });
@@ -7981,7 +8035,8 @@ function globalSearchIndex(){
           "Doctor " + (d.specialty||"") + " " + (d.designation||"") + " " + ((d.aliases||[]).join(" ")) + " " + ((d.districts||[]).join(" ")), null, "#/doctor", "Doctor",
           [d.designation || d.specialty || "Doctor",
            (d.districts||[]).join(", "),
-           (d.chambers||[]).length>1 ? (d.chambers.length + " chamber") : ""].filter(Boolean).join(" · "));
+           (d.chambers||[]).length>1 ? (d.chambers.length + " chamber") : ""].filter(Boolean).join(" · "),
+          doctorIdentityKey(d));
     });
     (DOCTORS_DATA.hospitals||[]).forEach(function(h){
       add(h.name, h.city, "Hospital " + (h.area||""), null, h.website || h.source, "Hospital");
