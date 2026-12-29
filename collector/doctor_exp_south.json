@@ -1,0 +1,5792 @@
+{
+  "hospitals": [
+    {
+      "name": "Evercare Hospital Chattogram",
+      "city": "Chattogram",
+      "area": "Anannya CDA Residential Area, Oxygen-Kuwaish Road",
+      "type": "Private",
+      "website": "https://www.evercarebd.com/en/chattogram/doctors/all",
+      "phone": "10663",
+      "source": "https://www.evercarebd.com/en/chattogram/doctors/all",
+      "lastChecked": "2026-12-29",
+      "district": "Chattogram"
+    },
+    {
+      "name": "Parkview Hospital Limited",
+      "city": "Chattogram",
+      "area": "94/103 Katalganj Road, Panchlaish",
+      "type": "Private",
+      "website": "https://parkview.com.bd/",
+      "phone": "+8809610-818888",
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29",
+      "district": "Chattogram"
+    },
+    {
+      "name": "Apollo Imperial Hospitals",
+      "city": "Chattogram",
+      "area": "2158/A Zakir Hossain Road, Khulshi",
+      "type": "Private",
+      "website": "https://aihlbd.org/",
+      "phone": "09610-847847",
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29",
+      "district": "Chattogram"
+    },
+    {
+      "name": "Max Hospital & Diagnostics Ltd.",
+      "city": "Chattogram",
+      "area": "35/36 Mehedibag Road",
+      "type": "Private",
+      "website": "https://maxhospitalbd.com/",
+      "phone": "",
+      "source": "https://maxhospitalbd.com/nephrology/",
+      "lastChecked": "2026-12-29",
+      "district": "Chattogram"
+    },
+    {
+      "name": "Chattogram Maa-O-Shishu Hospital",
+      "city": "Chattogram",
+      "area": "Agrabad",
+      "type": "Private not-for-profit",
+      "website": "https://www.cmoshbd.org/",
+      "phone": "09610800999",
+      "source": "https://www.cmoshbd.org/",
+      "lastChecked": "2026-12-29",
+      "district": "Chattogram"
+    },
+    {
+      "name": "Fouad Al-Khateeb Hospital",
+      "city": "Cox's Bazar",
+      "area": "Central Jame Mosjid Road",
+      "type": "Private",
+      "website": "https://www.fouadhospitalbd.com/",
+      "phone": "09640-122122",
+      "source": "https://www.fouadhospitalbd.com/",
+      "lastChecked": "2026-12-29",
+      "district": "Cox's Bazar"
+    },
+    {
+      "name": "Cox's Bazar Medical College & Hospital",
+      "city": "Cox's Bazar",
+      "area": "Chittagong-Cox's Bazar Highway",
+      "type": "Government medical college hospital",
+      "website": "http://coxmc.edu.bd",
+      "phone": "",
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29",
+      "district": "Cox's Bazar"
+    },
+    {
+      "name": "Union Hospital, Cox's Bazar",
+      "city": "Cox's Bazar",
+      "area": "Hospital Road",
+      "type": "Private",
+      "website": "",
+      "phone": "+8801404051811",
+      "source": "https://doctorbangladesh.bd/union-hospital-coxs-bazar",
+      "lastChecked": "2026-12-29",
+      "district": "Cox's Bazar"
+    },
+    {
+      "name": "Moon Hospital Limited",
+      "city": "Cumilla",
+      "area": "Shahid Khawaja Nizamuddin Road, Jhawtala",
+      "type": "Private",
+      "website": "https://www.moonhospitalltd.com/",
+      "phone": "+88 09678 770 121",
+      "source": "https://www.moonhospitalltd.com/doctors/6b19415353ee078f52b29429",
+      "lastChecked": "2026-12-29",
+      "district": "Cumilla"
+    },
+    {
+      "name": "Eastern Medical College & Hospital",
+      "city": "Cumilla",
+      "area": "Kabila, Burichang",
+      "type": "Private medical college hospital",
+      "website": "https://www.emccomilla.com/",
+      "phone": "+8801733559488",
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29",
+      "district": "Cumilla"
+    },
+    {
+      "name": "Cumilla Medical College Hospital",
+      "city": "Cumilla",
+      "area": "Kuchaitoli, Dr Akhtar Hameed Khan Road",
+      "type": "Government medical college hospital",
+      "website": "https://comch.gov.bd/",
+      "phone": "081-65401",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/862/profile",
+      "lastChecked": "2026-12-29",
+      "district": "Cumilla"
+    },
+    {
+      "name": "Concept Hospital",
+      "city": "Feni",
+      "area": "Trunk Road (Cumilla Bus Stand)",
+      "type": "Private",
+      "website": "https://hospital.conceptfeni.com/",
+      "phone": "09652-865540",
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29",
+      "district": "Feni"
+    },
+    {
+      "name": "Feni 250 Bed District Sadar Hospital",
+      "city": "Feni",
+      "area": "Feni Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "02337734069",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/948/profile",
+      "lastChecked": "2026-12-29",
+      "district": "Feni"
+    },
+    {
+      "name": "Feni Care Hospital",
+      "city": "Feni",
+      "area": "Feni Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29",
+      "district": "Feni"
+    },
+    {
+      "name": "Chattogram Medical College Hospital",
+      "city": "Chattogram",
+      "district": "Chattogram",
+      "area": "57 KB Fazlul Kader Road, Panchlaish",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "+88031630335",
+      "source": "https://daktarlist.com/hospital/cmch-doctor-list-contact",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+      "city": "Chattogram",
+      "district": "Chattogram",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Chattogram 250 Bed General Hospital",
+      "city": "Chattogram",
+      "district": "Chattogram",
+      "area": "",
+      "type": "Government general hospital",
+      "website": "",
+      "phone": "031616786",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Cox's Bazar 250 Bed District Sadar Hospital",
+      "city": "Cox's Bazar",
+      "district": "Cox's Bazar",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "034163884",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Cumilla General Hospital",
+      "city": "Cumilla",
+      "district": "Cumilla",
+      "area": "",
+      "type": "Government general hospital",
+      "website": "",
+      "phone": "08176762",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Noakhali 250 Bed General Hospital",
+      "city": "Noakhali",
+      "district": "Noakhali",
+      "area": "Hospital Road, Maijdee Court",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "032161333",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/1043/profile?tab=detailed-information",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Noakhali Medical College Hospital",
+      "city": "Noakhali",
+      "district": "Noakhali",
+      "area": "",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://medighor.com/en/doctors/?district=noakhali",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+      "city": "Noakhali",
+      "district": "Noakhali",
+      "area": "Maijdee",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Ibn Sina Hospital & Diagnostic Center, Noakhali",
+      "city": "Noakhali",
+      "district": "Noakhali",
+      "area": "Maijdee Court",
+      "type": "Private hospital & diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://www.daktarlink.com/specialty/medicine/noakhali",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Lakshmipur District Hospital",
+      "city": "Lakshmipur",
+      "district": "Lakshmipur",
+      "area": "Lakshmipur Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/995/profile",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Padma Diagnostic Center, Lakshmipur",
+      "city": "Lakshmipur",
+      "district": "Lakshmipur",
+      "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Lakshmipur Adhunik Hospital (Pvt.) Ltd.",
+      "city": "Lakshmipur",
+      "district": "Lakshmipur",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "http://ratings.com.bd/gynecology-doctors-in-lakshmipur-where-they-see-patients-december-2026/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Care Specialized Hospital, Lakshmipur",
+      "city": "Lakshmipur",
+      "district": "Lakshmipur",
+      "area": "S R Road, in front of Zilla Parishad, Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://medexly.com/doctors/dr-musfiqur-rahaman-shahed-otolaryngologist-bangladesh/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Chandpur 250 Bed General Hospital",
+      "city": "Chandpur",
+      "district": "Chandpur",
+      "area": "",
+      "type": "Government general hospital",
+      "website": "",
+      "phone": "84163293",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Chandpur Medical College & Hospital",
+      "city": "Chandpur",
+      "district": "Chandpur",
+      "area": "Kabi Nazrul Road",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctors24.bd/doctors/chandpur/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "LABAID Diagnostic Chandpur",
+      "city": "Chandpur",
+      "district": "Chandpur",
+      "area": "",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://www.daktarlink.com/specialty/medicine/chandpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Faridgonj Diabetic Center & General Hospital",
+      "city": "Chandpur",
+      "district": "Chandpur",
+      "area": "Adjacent to Ayesha Filling Station, Old Bailey Road, Faridganj",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://medighor.com/en/hospitals/faridgonj-diabetic-center-general-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Brahmanbaria 250 Bed District Sadar Hospital",
+      "city": "Brahmanbaria",
+      "district": "Brahmanbaria",
+      "area": "Brahmanbaria Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/667/profile",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Brahmanbaria Medical College Hospital",
+      "city": "Brahmanbaria",
+      "district": "Brahmanbaria",
+      "area": "Comilla-Sylhet Highway",
+      "type": "Private medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctors24.bd/doctors/brahmanbaria/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "LABAID Diagnostic Brahmanbaria",
+      "city": "Brahmanbaria",
+      "district": "Brahmanbaria",
+      "area": "",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://www.daktarlink.com/specialty/medicine/brahmanbaria",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Al-Noor Specialized Hospital and Diagnostic Center",
+      "city": "Brahmanbaria",
+      "district": "Brahmanbaria",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "http://ratings.com.bd/medicine-doctors-in-brahmanbaria-where-they-see-patients-december-2026/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Rangamati General Hospital",
+      "city": "Rangamati",
+      "district": "Rangamati",
+      "area": "Rangamati Sadar",
+      "type": "Government general hospital",
+      "website": "",
+      "phone": "35162119",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Rangamati Medical College & Hospital",
+      "city": "Rangamati",
+      "district": "Rangamati",
+      "area": "Rangamati General Hospital premises, Rangamati Sadar",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/rangamati-medical-college-hospital?specialty=medicine-specialist",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "ABC Diagnostic & Doctor's Consultation Center",
+      "city": "Rangamati",
+      "district": "Rangamati",
+      "area": "188 Hospital Road, Rangamati",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://dochub.bd/find-doctors?page=6&directory_page=164",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Rangamati Diagnostic Center",
+      "city": "Rangamati",
+      "district": "Rangamati",
+      "area": "",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://dochub.bd/directory-doctors?page=105",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Khagrachhari District Hospital",
+      "city": "Khagrachhari",
+      "district": "Khagrachhari",
+      "area": "Khagrachhari Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "037161523",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Healthcare Hospital, Khagrachhari",
+      "city": "Khagrachhari",
+      "district": "Khagrachhari",
+      "area": "Khagrachhari Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthcarebd.com/institution/healthcare-hospital-khagrachhari/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Cure Diagnostic & Specialized Hospital",
+      "city": "Khagrachhari",
+      "district": "Khagrachhari",
+      "area": "Khagrachari Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://deho.ai/facilities/in/khagrachhari",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Parkside Hospital",
+      "city": "Khagrachhari",
+      "district": "Khagrachhari",
+      "area": "Khagrachari Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://shasthya.com/en/health-facilities?division=Chittagong&district=Khagrachhari&page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Bandarban District Hospital",
+      "city": "Bandarban",
+      "district": "Bandarban",
+      "area": "Bandarban Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://deho.ai/facilities/in/bandarban",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Hillview Hospital & Diagnostic Centre",
+      "city": "Bandarban",
+      "district": "Bandarban",
+      "area": "Bandarban Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://deho.ai/facilities/in/bandarban",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Metro Hospital & Diagnostic Centre Bandarban",
+      "city": "Bandarban",
+      "district": "Bandarban",
+      "area": "Bandarban Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://deho.ai/facilities/in/bandarban",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Emanuel Medical Center",
+      "city": "Bandarban",
+      "district": "Bandarban",
+      "area": "Bandarban Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://deho.ai/facilities/in/bandarban",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Khulna Medical College & Hospital",
+      "city": "Khulna",
+      "district": "Khulna",
+      "area": "Boyra",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctlab.com/doctors/hospital/khulna-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed General Hospital, Khulna",
+      "city": "Khulna",
+      "district": "Khulna",
+      "area": "",
+      "type": "Government general hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctors24.bd/hospital/khulna-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Khulna City Medical College Hospital",
+      "city": "Khulna",
+      "district": "Khulna",
+      "area": "25/26 KDA Avenue",
+      "type": "Private medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://care.sammx.com/hospitals/khulna-medical-college/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Popular Diagnostic Centre Ltd, Khulna Branch",
+      "city": "Khulna",
+      "district": "Khulna",
+      "area": "37 KDA Avenue",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "09666787821",
+      "source": "https://medighor.com/en/hospitals/popular-diagnostic-centre-ltd-khulna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Gazi Medical College & Hospital",
+      "city": "Khulna",
+      "district": "Khulna",
+      "area": "",
+      "type": "Private medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctors24.bd/hospital/khulna-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Jashore Medical College & Hospital",
+      "city": "Jashore",
+      "district": "Jashore",
+      "area": "Chachra, Shankarpur",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/hospital/jashore-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed General Hospital, Jashore",
+      "city": "Jashore",
+      "district": "Jashore",
+      "area": "",
+      "type": "Government general hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://www.daktarachen.com/en/doctor/location/jashore/4",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Ibn Sina Hospital & Diagnostic Center, Jashore",
+      "city": "Jashore",
+      "district": "Jashore",
+      "area": "House 68, Jail Road, Daratana, Ghop",
+      "type": "Private",
+      "website": "",
+      "phone": "09610-009624",
+      "source": "https://jessoreinfo.com/best-medicine-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Queens Hospital Ltd, Jashore",
+      "city": "Jashore",
+      "district": "Jashore",
+      "area": "Ghop, Jail Road",
+      "type": "Private",
+      "website": "",
+      "phone": "09647-666777",
+      "source": "https://jessoreinfo.com/best-medicine-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Satkhira Medical College & Hospital",
+      "city": "Satkhira",
+      "district": "Satkhira",
+      "area": "Satkhira Sadar",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors-satkhira",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Satkhira Sadar Hospital",
+      "city": "Satkhira",
+      "district": "Satkhira",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://daktarachen.com/en/doctor/location/satkhira/3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Digital Diagnostic Center & SD Hospital, Satkhira",
+      "city": "Satkhira",
+      "district": "Satkhira",
+      "area": "Shaheed Kajol Sarani, Polashpole",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors-satkhira",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Islami Bank Community Hospital, Satkhira",
+      "city": "Satkhira",
+      "district": "Satkhira",
+      "area": "Narkeltala More, Polashpole",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors-satkhira",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed District Sadar Hospital, Bagerhat",
+      "city": "Bagerhat",
+      "district": "Bagerhat",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors-bagerhat",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Fakirhat Upazila Health Complex",
+      "city": "Bagerhat",
+      "district": "Bagerhat",
+      "area": "Fakirhat",
+      "type": "Government upazila hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/doctors-bagerhat",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Laki Specialized Hospital, Bagerhat",
+      "city": "Bagerhat",
+      "district": "Bagerhat",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02F5ZC687tTh2cfc9WXAxTKufUgeM6CNJk9P6XjJ9b765nyMLAYqQ1L9CHmFiztQ3hl&id=61580859126246",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Elite Hospital, Fakirhat",
+      "city": "Bagerhat",
+      "district": "Bagerhat",
+      "area": "Fakirhat",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.facebook.com/hasan.sabbir.102/posts/pfbid02WKJqYqkftFfL2SWHnFFUiXediuK4CFCsKugfKD5qHHWoiF9qvQKtbdBpMJDLcLb4l",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Kushtia Medical College & Hospital",
+      "city": "Kushtia",
+      "district": "Kushtia",
+      "area": "Kushtia-Dhaka Highway, opposite Housing E Block",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/kushtia-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bedded General Hospital, Kushtia",
+      "city": "Kushtia",
+      "district": "Kushtia",
+      "area": "",
+      "type": "Government general hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://doctors24.bd/doctors/kushtia/all?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Popular Diagnostic Centre, Kushtia",
+      "city": "Kushtia",
+      "district": "Kushtia",
+      "area": "City Tower, House 1, Mir Mosharraf Hossain Road, Court Para",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://doctorbangladesh.bd/kushtia-medical-college-hospital?specialty=dermatologist",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Sono Hospital Limited, Kushtia",
+      "city": "Kushtia",
+      "district": "Kushtia",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://doctors24.bd/doctors/kushtia/all?page=3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed District Sadar Hospital, Chuadanga",
+      "city": "Chuadanga",
+      "district": "Chuadanga",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/chuadanga/chuadanga-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Unique Clinic and Diagnostic Center",
+      "city": "Chuadanga",
+      "district": "Chuadanga",
+      "area": "Sadar Hospital Road, Chuadanga",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.facebook.com/momtaj.khatun.883983/posts/pfbid02k3ySUkRaUqPSny7EDTgXscVTe3nSmVyJUQ8xEeK39yeBQ249eaUcxu7AHWso5ianl",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Apex Hospital & Diagnostic Centre, Chuadanga",
+      "city": "Chuadanga",
+      "district": "Chuadanga",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/chuadanga/chuadanga-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Sono Diagnostic Centre, Chuadanga",
+      "city": "Chuadanga",
+      "district": "Chuadanga",
+      "area": "",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/chuadanga/chuadanga-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed District Sadar Hospital, Meherpur",
+      "city": "Meherpur",
+      "district": "Meherpur",
+      "area": "Meherpur Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/hospital/250-bed-district-sadar-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Life Care D-Lab & Hospital, Meherpur",
+      "city": "Meherpur",
+      "district": "Meherpur",
+      "area": "College Road, Meherpur Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/hospital/life-care-d-lab-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Ballavpur Mission Hospital",
+      "city": "Meherpur",
+      "district": "Meherpur",
+      "area": "Mujibnagar",
+      "type": "Private (Church of Bangladesh)",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/meherpur/meherpur-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Sono Diagnostic Center Ltd, Meherpur",
+      "city": "Meherpur",
+      "district": "Meherpur",
+      "area": "",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/meherpur/meherpur-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed District Sadar Hospital, Jhenaidah",
+      "city": "Jhenaidah",
+      "district": "Jhenaidah",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/jhenaidah/jhenaidah-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Al Amin (Pvt) Hospital, Jhenaidah",
+      "city": "Jhenaidah",
+      "district": "Jhenaidah",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/jhenaidah/jhenaidah-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Amin Diagnostic Center, Jhenaidah",
+      "city": "Jhenaidah",
+      "district": "Jhenaidah",
+      "area": "",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/jhenaidah/jhenaidah-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Samata Diagnostic Center, Jhenaidah",
+      "city": "Jhenaidah",
+      "district": "Jhenaidah",
+      "area": "Jhenaidah Sadar",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthcarebd.com/institution/samata-diagnostic-center-jhenaidah/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed District Sadar Hospital, Magura",
+      "city": "Magura",
+      "district": "Magura",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/magura-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "LABAID Diagnostic, Magura",
+      "city": "Magura",
+      "district": "Magura",
+      "area": "23-1 Asaduzzaman Road, Sadar Hospital East Gate",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://DoctorBDinfo.com/hospital/labaid-diagnostic-magura/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Magura Queens Hospital",
+      "city": "Magura",
+      "district": "Magura",
+      "area": "Haji Abdul Hamid Sarak, Vaina, Magura Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/hospital/magura-queens-hospital-magura-sadar-magura",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Popular Diagnostic Center, Magura",
+      "city": "Magura",
+      "district": "Magura",
+      "area": "Keshob More, Magura Sadar",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/diagnostic-centers/magura-popular-diagnostic-center-magura-sadar-magura",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "250 Bed District Sadar Hospital, Narail",
+      "city": "Narail",
+      "district": "Narail",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://khulnadoctorshub.com/area/narail/narail-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Narail Modern Sadar Hospital",
+      "city": "Narail",
+      "district": "Narail",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://alldoctorkhulna.com/doctors-in-narail",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Narail Health Care Centre",
+      "city": "Narail",
+      "district": "Narail",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://alldoctorkhulna.com/doctors-in-narail",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Medilab Medical Services, Narail",
+      "city": "Narail",
+      "district": "Narail",
+      "area": "Sadar Hospital Road, Narail Sadar",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthcarebd.com/institution/medilab-medical-services-narail/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Sher-e-Bangla Medical College & Hospital",
+      "city": "Barishal",
+      "district": "Barishal",
+      "area": "Band Road, Chandmari",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "04312173547",
+      "source": "https://doctors24.bd/hospital/sher-e-bangla-medical-college-hospital-barishal",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Barisal General Hospital",
+      "city": "Barishal",
+      "district": "Barishal",
+      "area": "Anami Lane",
+      "type": "Government general hospital",
+      "website": "",
+      "phone": "043164372",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Rahat Anwar Hospital, Barishal",
+      "city": "Barishal",
+      "district": "Barishal",
+      "area": "Band Road, Chandmari",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://medighor.com/en/hospitals/rahat-anwar-hospital-barisal/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Popular Diagnostic Centre Ltd, Barishal Branch",
+      "city": "Barishal",
+      "district": "Barishal",
+      "area": "",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://doctlab.com/doctors/hospital/popular-diagnostic-center-barisal",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "South Apollo Diagnostic Complex, Barishal",
+      "city": "Barishal",
+      "district": "Barishal",
+      "area": "135 Sadar Road",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://doctors24.bd/hospital/sher-e-bangla-medical-college-hospital-barishal",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Bhola District Hospital",
+      "city": "Bhola",
+      "district": "Bhola",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "04962974",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Bhola Square Hospital and Diagnostic Center",
+      "city": "Bhola",
+      "district": "Bhola",
+      "area": "Bangla School Mor, Sadar Road",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://doctortalika.com/hospital/bhola-square-hospital-and-diagnostic-center",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Digital Diagnostic Center, Bhola Sadar",
+      "city": "Bhola",
+      "district": "Bhola",
+      "area": "Sadar Hospital Road",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://doctortalika.com/hospital/digital-diagnostic-center-bhola-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Habib Medical Centre",
+      "city": "Bhola",
+      "district": "Bhola",
+      "area": "Sadar Road, Bhola",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthcarebd.com/institution/habib-medical-centre/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Patuakhali Medical College & Hospital",
+      "city": "Patuakhali",
+      "district": "Patuakhali",
+      "area": "Patuakhali Sadar",
+      "type": "Government medical college hospital",
+      "website": "",
+      "phone": "",
+      "source": "https://DoctorBDinfo.com/hospital/patuakhali-medical-college-and-hospital/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Patuakhali 250 Bed Sadar Hospital",
+      "city": "Patuakhali",
+      "district": "Patuakhali",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "044162530",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Central Hospital, Patuakhali",
+      "city": "Patuakhali",
+      "district": "Patuakhali",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthcarebd.com/neurologist-in-patuakhali/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Patuakhali Diabetic Hospital",
+      "city": "Patuakhali",
+      "district": "Patuakhali",
+      "area": "",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://daktarachen.com/en/doctor/156",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Pirojpur District Hospital",
+      "city": "Pirojpur",
+      "district": "Pirojpur",
+      "area": "Pirojpur Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "46162233",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Alok Health Care & Diagnostic Solution",
+      "city": "Pirojpur",
+      "district": "Pirojpur",
+      "area": "West side of District Hospital, Pirojpur",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://www.facebook.com/Alokpirojpur/posts/pfbid0pD7HSXDiPuVKPnzVEjzoW5FG6uy77T9bHTGRjKX928JHVUAamk1XzUXYXzRSjZeDl",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Ma Diagnostic, Pirojpur",
+      "city": "Pirojpur",
+      "district": "Pirojpur",
+      "area": "Sadar Hospital Road, Pirojpur Sadar",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://rajdoctors.com/barisal/clinic/ma-diagnostic/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Jhalokathi District Hospital",
+      "city": "Jhalokati",
+      "district": "Jhalokati",
+      "area": "Jhalokati Sadar",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "49862723",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Jhalakathi City Clinic & Diagnostic Center",
+      "city": "Jhalokati",
+      "district": "Jhalokati",
+      "area": "Jhalokati Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://deho.ai/facilities/in/jhalakathi",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "A One Medinova Diagnostic Center",
+      "city": "Jhalokati",
+      "district": "Jhalokati",
+      "area": "Jhalokati Sadar",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://deho.ai/facilities/in/jhalakathi",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Jhalakathi National Diagnostic Lab",
+      "city": "Jhalokati",
+      "district": "Jhalokati",
+      "area": "Adjacent to West Gate of Sadar Hospital, Chashibari Road, Chadkathi",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://ratings.com.bd/doctor/dr-sheikh-jalish-mahmud-ratul/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Barguna District Hospital",
+      "city": "Barguna",
+      "district": "Barguna",
+      "area": "",
+      "type": "Government district hospital",
+      "website": "",
+      "phone": "44862264",
+      "source": "http://hospitaldghs.gov.bd/wp-content/uploads/2019/12/District-Hospital.pdf",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Doctors Care Clinic & Hospital, Barguna",
+      "city": "Barguna",
+      "district": "Barguna",
+      "area": "Barguna Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthcarebd.com/institution/doctors-care-clinic-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Life Care Clinic & Diagnostic Centre, Barguna",
+      "city": "Barguna",
+      "district": "Barguna",
+      "area": "Barguna Sadar",
+      "type": "Diagnostic",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthcarebd.com/institution/life-care-clinic-diagnostic-centre-barguna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Allahmalik Hospital & Diagnostic, Barguna",
+      "city": "Barguna",
+      "district": "Barguna",
+      "area": "Hospital Road, Barguna Sadar",
+      "type": "Private",
+      "website": "",
+      "phone": "",
+      "source": "https://www.healthcarebd.com/find-a-doctor/?specialty=cardiology&city=barguna",
+      "lastChecked": "2026-12-29"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Prof. Dr. A. S. M. Zahed",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Sunday, Tuesday, Thursday",
+          "time": "4:30 pm to 9 pm",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Moinuddin Chowdhury",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Monday, Wednesday; Sunday, Tuesday, Thursday",
+          "time": "4 pm to 8 pm (Sat, Mon, Wed); 8 pm to 10 pm (Sun, Tue, Thu)",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Rezaul Karim",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), MD (Internal Medicine)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Monday, Thursday",
+          "time": "4 pm to 6 pm",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Istiak Ahmad",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), MCPS, FCPS (Medicine), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Sunday, Tuesday, Wednesday, Thursday",
+          "time": "6:30 pm to 9 pm",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Muhitul Islam",
+      "specialty": "Neurology",
+      "qualifications": "MBBS, MD (Neuro Medicine)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Monday, Wednesday",
+          "time": "",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Muhammad Tayeb",
+      "specialty": "Neurology",
+      "qualifications": "MBBS, BCS (Health), MD (Neurology)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Monday, Wednesday",
+          "time": "5 pm to 7 pm",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Jashim Uddin",
+      "specialty": "Gastroenterology",
+      "qualifications": "MBBS, FCPS (Medicine), MD (Gastroenterology)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday, Sunday, Monday",
+          "time": "2 pm to 8 pm",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. M. M. Alam Sadi",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, MCPS (Medicine), MD (Cardiology)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday to Thursday",
+          "time": "5 pm to 10 pm",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Chowdhury Chiranjib Barua",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, DCH, FCPS (Child Health), MD (Newborn Medicine), PhD, PGPN (USA)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday to Thursday",
+          "time": "10 am to 1 pm",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Roksana Ahmed",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, MCPS, MRCPCH, FCPS (Child Health)",
+      "chambers": [
+        {
+          "hospital": "Parkview Hospital Limited",
+          "city": "Chattogram",
+          "area": "Panchlaish",
+          "days": "Saturday to Thursday",
+          "time": "3 pm to 6 pm",
+          "phone": "+8809610-818888",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://parkview.com.bd/our-consultant-doctors/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. A A Mohammed Ryhan Uddin",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, FCPS, MCPS (Internal Medicine), MRCEM (London)",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Razaul Karim",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Faisal Aziz",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Tazrian Khurshid",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Zaved Mehedi Hossain",
+      "specialty": "Internal Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/specialities/internal-medicine",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Lt Col Dr. Md Iftekharul Alam",
+      "specialty": "ENT & Head Neck Surgery",
+      "qualifications": "MBBS, DLO, MCPS, FCPS (ENT)",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/doctors/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.B.M. Tofazzal Hossain",
+      "specialty": "ENT & Head Neck Surgery",
+      "qualifications": "MBBS, MCPS (ENT), DLO (BSMMU), FRCS (Edin)",
+      "chambers": [
+        {
+          "hospital": "Evercare Hospital Chattogram",
+          "city": "Chattogram",
+          "area": "Oxygen-Kuwaish Road",
+          "days": "",
+          "time": "",
+          "phone": "10663",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://www.evercarebd.com/en/chattogram/doctors/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Tanvir Habib",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, MD, CCD (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Aneek Chanda",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Kutubuddin",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MD (Infectious Disease and Tropical Medicine), MRCP",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Nabina Lala Muna",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MRCP (London), MRCP SCE (Rheumatology and Acute Medicine)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Parijat Biswas",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, FCPS (Medicine), MCPS (Medicine), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Najmun Nahar",
+      "specialty": "Internal Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MCPS (Medicine), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Apollo Imperial Hospitals",
+          "city": "Chattogram",
+          "area": "Khulshi",
+          "days": "",
+          "time": "",
+          "phone": "09610-847847",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://aihlbd.org/best-medicine-specialist-chittagong/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Pradip Kumar Dutta",
+      "specialty": "Nephrology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Max Hospital & Diagnostics Ltd.",
+          "city": "Chattogram",
+          "area": "Mehedibag",
+          "days": "",
+          "time": "",
+          "phone": "",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://maxhospitalbd.com/nephrology/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Satyajit Roy",
+      "specialty": "Nephrology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Max Hospital & Diagnostics Ltd.",
+          "city": "Chattogram",
+          "area": "Mehedibag",
+          "days": "",
+          "time": "",
+          "phone": "",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://maxhospitalbd.com/nephrology/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Ratan Kanti Saha",
+      "specialty": "Nephrology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Max Hospital & Diagnostics Ltd.",
+          "city": "Chattogram",
+          "area": "Mehedibag",
+          "days": "",
+          "time": "",
+          "phone": "",
+          "district": "Chattogram"
+        }
+      ],
+      "source": "https://maxhospitalbd.com/nephrology/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Manjur Hossain",
+      "specialty": "Cardiac and Thoracic Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Friday",
+          "time": "",
+          "phone": "09640-122122",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ahsanul Hoque Chowdhury",
+      "specialty": "Physical Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Wednesday, Thursday",
+          "time": "4 pm to 8 pm",
+          "phone": "09640-122122",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Laboni Dey",
+      "specialty": "Gynaecology and Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Daily",
+          "time": "4 pm to 9 pm",
+          "phone": "09640-122122",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Fatima Jannat",
+      "specialty": "Gynaecology and Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Daily",
+          "time": "10 am to 2 pm and 5 pm to 9 pm",
+          "phone": "09640-122122",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. G.R.M. Jihadul Islam",
+      "specialty": "Dermatology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Saturday to Thursday",
+          "time": "3 pm to 9 pm",
+          "phone": "09640-122122",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Musab Khalil",
+      "specialty": "Gastroenterology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Thursday, Friday",
+          "time": "",
+          "phone": "09640-122122",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Ayatullah",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Saturday to Thursday",
+          "time": "3:30 pm to 9 pm",
+          "phone": "09640-122122",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Suman Sen",
+      "specialty": "Neuromedicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fouad Al-Khateeb Hospital",
+          "city": "Cox's Bazar",
+          "area": "Central Jame Mosjid Road",
+          "days": "Every day",
+          "time": "3 pm to 9 pm",
+          "phone": "09640-122122",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://ratekom.com/fouad-al-khateeb-hospital-doctor-list-appointment-number/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Zahirul Haque Bhuiyan",
+      "specialty": "Physical Medicine & Rehabilitation",
+      "qualifications": "MBBS, BCS (Health), FCPS (Physical Medicine & Rehabilitation)",
+      "chambers": [
+        {
+          "hospital": "Cox's Bazar Medical College & Hospital",
+          "city": "Cox's Bazar",
+          "area": "Chittagong-Cox's Bazar Highway",
+          "days": "",
+          "time": "",
+          "phone": "",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ziaur Rahman Bhuiyan",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS (CMC), BCS (Health), MCPS, FCPS (Dermatology)",
+      "chambers": [
+        {
+          "hospital": "Cox's Bazar Medical College & Hospital",
+          "city": "Cox's Bazar",
+          "area": "Chittagong-Cox's Bazar Highway",
+          "days": "",
+          "time": "",
+          "phone": "",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Anupam Barua",
+      "specialty": "Hematology",
+      "qualifications": "MBBS, FCPS (Hematology), MD (Internal Medicine)",
+      "chambers": [
+        {
+          "hospital": "Cox's Bazar Medical College & Hospital",
+          "city": "Cox's Bazar",
+          "area": "Chittagong-Cox's Bazar Highway",
+          "days": "",
+          "time": "",
+          "phone": "",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Liakat Hossain Tapan",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, BCS (Health), D-Card, MSC HS",
+      "chambers": [
+        {
+          "hospital": "Cox's Bazar Medical College & Hospital",
+          "city": "Cox's Bazar",
+          "area": "Chittagong-Cox's Bazar Highway",
+          "days": "",
+          "time": "",
+          "phone": "",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/coxs-bazar-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. H. M. Kaiser",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Union Hospital, Cox's Bazar",
+          "city": "Cox's Bazar",
+          "area": "Hospital Road",
+          "days": "Thursday, Friday",
+          "time": "6 pm to 10 pm (Thursday); 10 am to 8 pm (Friday)",
+          "phone": "+8801404051811",
+          "district": "Cox's Bazar"
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors/dr-h-m-kaiser",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Nazimul Islam",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS, DD (UK)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/6b19415353ee078f52b29429",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Abdullah Al Hasan",
+      "specialty": "Neurology",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MD (Neuro Medicine)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/690b21a670938742f19f56d5",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Lipi Paul",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "MBBS (DMC), MCPS, FCPS (Gynae & Obs)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/690ef53f70938742f19fc853",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Nasrin Akter Popy",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "MBBS, BCS (Health), FCPS (Gynae), FCPS (Gynae Oncology)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/690ee08770938742f19fc64e",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shah Imran",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (Dhaka), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/6908406870938742f19f0b91",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Ali",
+      "specialty": "General & Laparoscopic Surgery",
+      "qualifications": "MBBS, BCS (Health), FCPS (Surgery), FACS (USA)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/691c06b79584c4c1465aba3e",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kazi Shahadat Hossain",
+      "specialty": "Orthopaedics",
+      "qualifications": "MBBS (CU), D-Ortho (BMU)",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/6a7b1c1981e7b85af5ee22dc",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Zakir Hossain",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), DLO, MCPS",
+      "chambers": [
+        {
+          "hospital": "Moon Hospital Limited",
+          "city": "Cumilla",
+          "area": "Jhawtala",
+          "days": "",
+          "time": "",
+          "phone": "+88 09678 770 121",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.moonhospitalltd.com/doctors/6909f31b70938742f19f385f",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Kalim Ullah",
+      "specialty": "ENT",
+      "qualifications": "MBBS, DLO",
+      "chambers": [
+        {
+          "hospital": "Eastern Medical College & Hospital",
+          "city": "Cumilla",
+          "area": "Kabila, Burichang",
+          "days": "",
+          "time": "",
+          "phone": "+8801733559488",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Shahab Uddin",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine), FRCP (Glasgow)",
+      "chambers": [
+        {
+          "hospital": "Eastern Medical College & Hospital",
+          "city": "Cumilla",
+          "area": "Kabila, Burichang",
+          "days": "",
+          "time": "",
+          "phone": "+8801733559488",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Azizul Haque",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine), MACP",
+      "chambers": [
+        {
+          "hospital": "Eastern Medical College & Hospital",
+          "city": "Cumilla",
+          "area": "Kabila, Burichang",
+          "days": "",
+          "time": "",
+          "phone": "+8801733559488",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kamrun Naher",
+      "specialty": "Obstetrics & Gynaecology",
+      "qualifications": "MBBS, MCPS, DGO",
+      "chambers": [
+        {
+          "hospital": "Eastern Medical College & Hospital",
+          "city": "Cumilla",
+          "area": "Kabila, Burichang",
+          "days": "",
+          "time": "",
+          "phone": "+8801733559488",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://www.emccomilla.com/board_of_directors.html",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.K Azad",
+      "specialty": "Orthopaedics",
+      "qualifications": "MBBS, D-Ortho",
+      "chambers": [
+        {
+          "hospital": "Cumilla Medical College Hospital",
+          "city": "Cumilla",
+          "area": "Kuchaitoli",
+          "days": "",
+          "time": "",
+          "phone": "081-65401",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/cumilla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. A.N.M Jane Alam",
+      "specialty": "General & Laparoscopic Surgery",
+      "qualifications": "MBBS, BCS (Health), FCPS (Surgery)",
+      "chambers": [
+        {
+          "hospital": "Cumilla Medical College Hospital",
+          "city": "Cumilla",
+          "area": "Kuchaitoli",
+          "days": "",
+          "time": "",
+          "phone": "081-65401",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/cumilla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Abu Mohammad",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (DMC), BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Cumilla Medical College Hospital",
+          "city": "Cumilla",
+          "area": "Kuchaitoli",
+          "days": "",
+          "time": "",
+          "phone": "081-65401",
+          "district": "Cumilla"
+        }
+      ],
+      "source": "https://doctlab.com/doctors/hospital/cumilla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Masum Kabir",
+      "specialty": "Orthopaedics & Trauma",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Saturday to Thursday; Friday",
+          "time": "11 am to 1 pm and 4 pm to 8 pm (Sat-Thu); 10 am to 1 pm (Fri)",
+          "phone": "09652-865540",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kawsar Uddin Soaib",
+      "specialty": "General Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Sunday to Thursday",
+          "time": "4 pm to 7 pm",
+          "phone": "09652-865540",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Abdul Motin",
+      "specialty": "Medicine & Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Saturday to Thursday; Friday",
+          "time": "7 pm to 9 pm (Sat-Thu); 10 am to 1 pm (Fri)",
+          "phone": "09652-865540",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Nurul Absar (Mamun)",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Every day except Thursday",
+          "time": "4 pm to 7 pm",
+          "phone": "09652-865540",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Farjana Jesmin (Ratna)",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Every day",
+          "time": "4 pm to 7 pm",
+          "phone": "09652-865540",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Mosharrof Hossain",
+      "specialty": "ENT",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Concept Hospital",
+          "city": "Feni",
+          "area": "Trunk Road (Cumilla Bus Stand)",
+          "days": "Sunday, Tuesday, Thursday; Friday",
+          "time": "5 pm to 7 pm (Sun, Tue, Thu); 10 am to 12 pm (Fri)",
+          "phone": "09652-865540",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://hospital.conceptfeni.com/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asst. Prof. Dr. Kamrun Nahar (Roli)",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Thursday",
+          "time": "3 pm to 9 pm",
+          "phone": "",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Asif Uddin",
+      "specialty": "ENT",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Saturday to Thursday",
+          "time": "3 pm to 5 pm",
+          "phone": "",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Piyas Kanti Paul",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Saturday to Thursday",
+          "time": "3 pm to 9 pm",
+          "phone": "",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Jannatul Ferdous",
+      "specialty": "Gynaecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Saturday to Thursday",
+          "time": "4:30 pm to 6 pm",
+          "phone": "",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Iqbal Hossain",
+      "specialty": "Orthopaedics & Trauma Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Feni Care Hospital",
+          "city": "Feni",
+          "area": "Feni Sadar",
+          "days": "Saturday to Thursday",
+          "time": "1 pm to 3 pm",
+          "phone": "",
+          "district": "Feni"
+        }
+      ],
+      "source": "https://www.healthclubfeni.com/en/consultants/hospital/feni-care-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Rashedul Hasan",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, BCS (Health), D-Card, F.C.P.S (Cardiology, P2)",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sarwar Kamal",
+      "specialty": "Cardiac Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Souda Sultana",
+      "specialty": "Cardiac Surgery",
+      "qualifications": "MBBS, BCS, MS (CVTS)",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. S. K. A. Razzak",
+      "specialty": "Pediatric Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md Shofiul Hasan",
+      "specialty": "Psychiatry",
+      "qualifications": "MBBS, DPM",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Syed Mohammad Javed",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kutub Uddin",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), MD, FCPS (Medicine), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Shwokot Ali",
+      "specialty": "Nephrology",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MD (Nephrology)",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shahana Reza",
+      "specialty": "Nephrology",
+      "qualifications": "MBBS, BCS (Health), MD (Nephrology, BMU), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Ziaul Anser Chowdhury",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), DLO (Dhaka), MNS (Australia)",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Shahidul Alam",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), MCPS (ENT), FCPS (ENT), DLO (BSMMU)",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Nasrin Akter",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS (CMC), BCS (Health), FCPS (Gynae & Obs)",
+      "chambers": [
+        {
+          "hospital": "Chattogram Metropolitan Hospital (Pvt) Ltd",
+          "city": "Chattogram",
+          "district": "Chattogram",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.ctgmhpl.com/doctors",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asso. Prof. Dr Abdullah Al-Mahmud Bilal",
+      "specialty": "Orthopedics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asso. Prof. Dr Bablu Kumar Banik",
+      "specialty": "Gastroenterology & Liver",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asso. Prof. Dr Lailo Nahar",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asso. Prof. Dr Shah Efter Jahan",
+      "specialty": "Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asst. Prof. Dr Abdullahel Amaan",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asst. Prof. Dr Bijoy Krishnu Das",
+      "specialty": "Pulmonology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asst. Prof. Dr Khaleda Aktar Khanam",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asst. Prof. Dr Md. Hasan Iftekhar",
+      "specialty": "Endocrinology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr Md Sayed Ullah",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr Md Shahnewaz Parvez",
+      "specialty": "Orthopedics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr Sopan Chandra Deb Nath",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr Shafayat Hasan Mazumder",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Noakhali Branch",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/popular-diagnostic-noakhali/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Tanvir Hasan",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS Medicine",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital & Diagnostic Center, Noakhali",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee Court",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/noakhali",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kazi Shamim Ahmed",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine), FACP (USA)",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital & Diagnostic Center, Noakhali",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee Court",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/noakhali",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammadunnabi Dipu",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital & Diagnostic Center, Noakhali",
+          "city": "Noakhali",
+          "district": "Noakhali",
+          "area": "Maijdee Court",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/noakhali",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Abdullah Al Marjuq",
+      "specialty": "ENT",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Saiful Islam (Polash)",
+      "specialty": "Pulmonology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Abul Hayat Manik",
+      "specialty": "Gastroenterology & Liver",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Rashedul Alam",
+      "specialty": "Urology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Taslima Sultana",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ishtiaque Ahmed Chayon",
+      "specialty": "Orthopedics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. A. A. Mohiuddin",
+      "specialty": "Ophthalmology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Mohammed Ishaque Majumder",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asst. prof. Dr. Rokeya Ferdousi",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Nahid Reza",
+      "specialty": "General & Laparoscopic Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Atikur Rahman",
+      "specialty": "Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sohel Mahmud",
+      "specialty": "Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Padma Diagnostic Center, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "East Side of Model Hospital, Ramgati Road, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/padma-diagnostic-center-lakshmipur/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Musfiqur Rahaman Shahed",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), MS (ENT)",
+      "chambers": [
+        {
+          "hospital": "Care Specialized Hospital, Lakshmipur",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "S R Road, in front of Zilla Parishad, Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medexly.com/doctors/dr-musfiqur-rahaman-shahed-otolaryngologist-bangladesh/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Fatema Binte Siraj (Sumi)",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS (CMC), DGO (Gynae & Obs, BSMMU), MCPS (Gynae & Obs)",
+      "chambers": [
+        {
+          "hospital": "Lakshmipur Adhunik Hospital (Pvt.) Ltd.",
+          "city": "Lakshmipur",
+          "district": "Lakshmipur",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "http://ratings.com.bd/gynecology-doctors-in-lakshmipur-where-they-see-patients-december-2026/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Humayun Islam Khan",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (Dhaka Medical College), BCS (Health), FCPS (Medicine) (FP), CCD (Birdem), MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Chandpur",
+          "city": "Chandpur",
+          "district": "Chandpur",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/chandpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Nurul Alam",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, Mphil, BCS (Health)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Chandpur",
+          "city": "Chandpur",
+          "district": "Chandpur",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/chandpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Nesar Ahmed",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (CMC), BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Chandpur",
+          "city": "Chandpur",
+          "district": "Chandpur",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/chandpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mirza Shariful Haque",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, MD (Internal Medicine), MACP (America), CCD BIRDEM",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Chandpur",
+          "city": "Chandpur",
+          "district": "Chandpur",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/chandpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Sadekur Rahman",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine), MD (Chest Diseases), EDC (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Faridgonj Diabetic Center & General Hospital",
+          "city": "Chandpur",
+          "district": "Chandpur",
+          "area": "Adjacent to Ayesha Filling Station, Old Bailey Road, Faridganj",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/faridgonj-diabetic-center-general-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Nazmun Nahar",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS, FCPS (Obs & Gynae), MS (Obs & Gynae)",
+      "chambers": [
+        {
+          "hospital": "Faridgonj Diabetic Center & General Hospital",
+          "city": "Chandpur",
+          "district": "Chandpur",
+          "area": "Adjacent to Ayesha Filling Station, Old Bailey Road, Faridganj",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/faridgonj-diabetic-center-general-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Asst. Prof. Dr. Abdul Baten Rohan",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, DCH (Paediatrics), MACPS (America), FCPS (Paediatrics)",
+      "chambers": [
+        {
+          "hospital": "Faridgonj Diabetic Center & General Hospital",
+          "city": "Chandpur",
+          "district": "Chandpur",
+          "area": "Adjacent to Ayesha Filling Station, Old Bailey Road, Faridganj",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/faridgonj-diabetic-center-general-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Farhana Islam Nipa",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS, PGT (Obs & Gynae), PGT (Radiology & Imaging), CMU, DMU, EDC (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Faridgonj Diabetic Center & General Hospital",
+          "city": "Chandpur",
+          "district": "Chandpur",
+          "area": "Adjacent to Ayesha Filling Station, Old Bailey Road, Faridganj",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/faridgonj-diabetic-center-general-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Saleh Ahmed",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Chandpur Medical College & Hospital",
+          "city": "Chandpur",
+          "district": "Chandpur",
+          "area": "Kabi Nazrul Road",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/chandpur/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Fatema Zohra",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, MD, FMD (USTC), DHMS",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Brahmanbaria",
+          "city": "Brahmanbaria",
+          "district": "Brahmanbaria",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/brahmanbaria",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Rifat Zaman",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, MD (Internal Medicine), FCPS (Gastroenterology)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Brahmanbaria",
+          "city": "Brahmanbaria",
+          "district": "Brahmanbaria",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/brahmanbaria",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shakhawat Hossain Bhuiyan",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine), CCD",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Brahmanbaria",
+          "city": "Brahmanbaria",
+          "district": "Brahmanbaria",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/brahmanbaria",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Maruf Hossain",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS, FCPS (Internal Medicine)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Brahmanbaria",
+          "city": "Brahmanbaria",
+          "district": "Brahmanbaria",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/brahmanbaria",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Sohail Kabir",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, MRCP, PGT (Medicine & Cardiology)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Brahmanbaria",
+          "city": "Brahmanbaria",
+          "district": "Brahmanbaria",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/medicine/brahmanbaria",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Samia Mostari",
+      "specialty": "General Surgery",
+      "qualifications": "MBBS, MS (Surgery)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Brahmanbaria",
+          "city": "Brahmanbaria",
+          "district": "Brahmanbaria",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/general-surgery/brahmanbaria",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. M.A. Taiful Haque",
+      "specialty": "General Surgery",
+      "qualifications": "MBBS, MS (Surgery)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic Brahmanbaria",
+          "city": "Brahmanbaria",
+          "district": "Brahmanbaria",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.daktarlink.com/specialty/general-surgery/brahmanbaria",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Goutam Das",
+      "specialty": "Ophthalmology",
+      "qualifications": "MBBS, MS",
+      "chambers": [
+        {
+          "hospital": "Brahmanbaria Medical College Hospital",
+          "city": "Brahmanbaria",
+          "district": "Brahmanbaria",
+          "area": "Comilla-Sylhet Highway",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/brahmanbaria/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Alamgir Hossain",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (Dhaka), BCS (Health), FCPS (Medicine), MRCP (London, UK), DEM (BIRDEM), MACE (America), MACP (America)",
+      "chambers": [
+        {
+          "hospital": "Brahmanbaria 250 Bed District Sadar Hospital",
+          "city": "Brahmanbaria",
+          "district": "Brahmanbaria",
+          "area": "Brahmanbaria Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/brahmanbaria/all",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kamrul Hasan Lohani",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangamati Medical College & Hospital",
+          "city": "Rangamati",
+          "district": "Rangamati",
+          "area": "Rangamati General Hospital premises, Rangamati Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/rangamati-medical-college-hospital?specialty=medicine-specialist",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sahed Uddin Ahmed",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangamati Medical College & Hospital",
+          "city": "Rangamati",
+          "district": "Rangamati",
+          "area": "Rangamati General Hospital premises, Rangamati Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/rangamati-medical-college-hospital?specialty=medicine-specialist",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Arpan Das",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangamati Medical College & Hospital",
+          "city": "Rangamati",
+          "district": "Rangamati",
+          "area": "Rangamati General Hospital premises, Rangamati Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/rangamati-medical-college-hospital?specialty=medicine-specialist",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sudip Kumar Chowdhury",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangamati Medical College & Hospital",
+          "city": "Rangamati",
+          "district": "Rangamati",
+          "area": "Rangamati General Hospital premises, Rangamati Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/rangamati-medical-college-hospital?specialty=medicine-specialist",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sanjib Kumar Purohit",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangamati Medical College & Hospital",
+          "city": "Rangamati",
+          "district": "Rangamati",
+          "area": "Rangamati General Hospital premises, Rangamati Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/rangamati-medical-college-hospital?specialty=medicine-specialist",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Myen Uddin Mozumder",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, BCS (Health), MS (ORTHO)",
+      "chambers": [
+        {
+          "hospital": "Rangamati Medical College & Hospital",
+          "city": "Rangamati",
+          "district": "Rangamati",
+          "area": "Rangamati General Hospital premises, Rangamati Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/rangamati-medical-college-hospital?specialty=orthopedic-surgeon",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Sk. Mamun",
+      "specialty": "Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Rangamati Medical College & Hospital",
+          "city": "Rangamati",
+          "district": "Rangamati",
+          "area": "Rangamati General Hospital premises, Rangamati Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/rangamati-medical-college-hospital?specialty=cardiology-heart-diseases-hypertension-rheumatic-fever-specialist",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Echinu Mong",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS (Dhaka), BCS (Health)",
+      "chambers": [
+        {
+          "hospital": "Rangamati Diagnostic Center",
+          "city": "Rangamati",
+          "district": "Rangamati",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://dochub.bd/directory-doctors?page=105",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Syedul Alam Kuryshi",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS",
+      "chambers": [
+        {
+          "hospital": "Khagrachhari District Hospital",
+          "city": "Khagrachhari",
+          "district": "Khagrachhari",
+          "area": "Khagrachhari Sadar",
+          "days": "",
+          "time": "",
+          "phone": "037161523"
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/khagrachhari-sadar-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Rajendra Tripura",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS",
+      "chambers": [
+        {
+          "hospital": "Khagrachhari District Hospital",
+          "city": "Khagrachhari",
+          "district": "Khagrachhari",
+          "area": "Khagrachhari Sadar",
+          "days": "",
+          "time": "",
+          "phone": "037161523"
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/khagrachhari-sadar-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Suparna Khisa",
+      "specialty": "Dentistry",
+      "qualifications": "BDS",
+      "chambers": [
+        {
+          "hospital": "Khagrachhari District Hospital",
+          "city": "Khagrachhari",
+          "district": "Khagrachhari",
+          "area": "Khagrachhari Sadar",
+          "days": "",
+          "time": "",
+          "phone": "037161523"
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/khagrachhari-sadar-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Anutosh Chakma",
+      "specialty": "Endocrinology",
+      "qualifications": "MBBS, BCS (Health), CCD (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Healthcare Hospital, Khagrachhari",
+          "city": "Khagrachhari",
+          "district": "Khagrachhari",
+          "area": "Khagrachhari Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/healthcare-hospital-khagrachhari/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Dipankar Tanchangya",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), DLO (BSMU)",
+      "chambers": [
+        {
+          "hospital": "Bandarban District Hospital",
+          "city": "Bandarban",
+          "district": "Bandarban",
+          "area": "Bandarban Sadar",
+          "days": "Saturday; Sunday",
+          "time": "Sat 10:00 AM-1:00 PM; Sun 6:00 PM-10:00 PM",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/dr/dr-dipankar-tanchangya-ent/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Samiran Nandy",
+      "specialty": "Anesthesiology",
+      "qualifications": "MBBS, BCS (Health), DA (BSMMU), CCD (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Bandarban District Hospital",
+          "city": "Bandarban",
+          "district": "Bandarban",
+          "area": "Bandarban Sadar",
+          "days": "Saturday to Thursday",
+          "time": "2pm to 10pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/find-a-doctor/?pg=738&specialty&city&area&gender&dr_name&product_count=96",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Sajjadul Amin Chowdhury",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Emanuel Medical Center",
+          "city": "Bandarban",
+          "district": "Bandarban",
+          "area": "Bandarban Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "http://ratings.com.bd/doctor/dr-md-sajjadul-amin-chowdhury/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shahana Rahman",
+      "specialty": "Oncology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Hillview Hospital & Diagnostic Centre",
+          "city": "Bandarban",
+          "district": "Bandarban",
+          "area": "Bandarban Sadar",
+          "days": "Saturday and Tuesday",
+          "time": "5 PM",
+          "phone": ""
+        }
+      ],
+      "source": "http://ratings.com.bd/doctor/dr-shahana-rahman/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Birendra Nath Saha",
+      "specialty": "Gastroenterology",
+      "qualifications": "MBBS, MD (Gastroenterology), BCS (Health)",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Khulna Branch",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "37 KDA Avenue",
+          "days": "",
+          "time": "",
+          "phone": "09666787821"
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/popular-diagnostic-centre-ltd-khulna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Zillur Kamal",
+      "specialty": "Psychiatry",
+      "qualifications": "MBBS, DPM, MSc (Psychology)",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Khulna Branch",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "37 KDA Avenue",
+          "days": "",
+          "time": "",
+          "phone": "09666787821"
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/popular-diagnostic-centre-ltd-khulna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Iktier Hassan Khan",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, BCS (Health), D-Card (NICVD)",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Khulna Branch",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "37 KDA Avenue",
+          "days": "",
+          "time": "",
+          "phone": "09666787821"
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/popular-diagnostic-centre-ltd-khulna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mamunur Rashid",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, BCS (Health), MS (Orthopaedics)",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Khulna Branch",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "37 KDA Avenue",
+          "days": "",
+          "time": "",
+          "phone": "09666787821"
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/popular-diagnostic-centre-ltd-khulna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Abul Kalam Azad",
+      "specialty": "Urology",
+      "qualifications": "MBBS, BCS (Health), MS (Urology)",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Khulna Branch",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "37 KDA Avenue",
+          "days": "",
+          "time": "",
+          "phone": "09666787821"
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/popular-diagnostic-centre-ltd-khulna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Bishojit Mondal",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MD (Cardiology)",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Khulna Branch",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "37 KDA Avenue",
+          "days": "",
+          "time": "",
+          "phone": "09666787821"
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/popular-diagnostic-centre-ltd-khulna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Younus Ali",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS (Dhaka), BCS (Health), DDV (BSMMU)",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Khulna Branch",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "37 KDA Avenue",
+          "days": "",
+          "time": "",
+          "phone": "09666787821"
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/popular-diagnostic-centre-ltd-khulna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Golam Masud",
+      "specialty": "Hepatology",
+      "qualifications": "MBBS, MD (Hepatology)",
+      "chambers": [
+        {
+          "hospital": "Khulna Medical College & Hospital",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "Boyra",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.doctorsfindbd.com/en/hospitals/khulna-medical-college",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Farjana Kabir",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (Dhaka), FCPS (Medicine), FACP (America)",
+      "chambers": [
+        {
+          "hospital": "Khulna Medical College & Hospital",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "Boyra",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.doctorsfindbd.com/en/hospitals/khulna-medical-college",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Professor Dr. Shahidul Hasan",
+      "specialty": "Gastroenterology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Khulna Medical College & Hospital",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "Boyra",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.doctorsfindbd.com/en/hospitals/khulna-medical-college",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Priyanka Kar",
+      "specialty": "Psychiatry",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Khulna Medical College & Hospital",
+          "city": "Khulna",
+          "district": "Khulna",
+          "area": "Boyra",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.doctorsfindbd.com/en/hospitals/khulna-medical-college",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Tosdikur Rahman Khan Kafi",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital & Diagnostic Center, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "House 68, Jail Road, Daratana, Ghop",
+          "days": "",
+          "time": "",
+          "phone": "09610-009624"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-medicine-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Tazikur Rahman Quanak",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, CCD, CCGP, MSc in Internal Medicine",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital & Diagnostic Center, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "House 68, Jail Road, Daratana, Ghop",
+          "days": "",
+          "time": "",
+          "phone": "09610-009624"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-medicine-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shuvro Ghosh",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Queens Hospital Ltd, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "Ghop, Jail Road",
+          "days": "",
+          "time": "",
+          "phone": "09647-666777"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-medicine-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. A.B.M. Saiful Alam",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MD (Internal Medicine)",
+      "chambers": [
+        {
+          "hospital": "Queens Hospital Ltd, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "Ghop, Jail Road",
+          "days": "",
+          "time": "",
+          "phone": "09647-666777"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-medicine-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Kamrul Anam",
+      "specialty": "Gastroenterology & Hepatology",
+      "qualifications": "MD (Hepatology)",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital & Diagnostic Center, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "House 68, Jail Road, Daratana, Ghop",
+          "days": "",
+          "time": "",
+          "phone": "09610-009624"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-liver-specialist-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Hasan Shahriar",
+      "specialty": "Gastroenterology & Hepatology",
+      "qualifications": "MBBS, BCS (Health), MD (Hepatology)",
+      "chambers": [
+        {
+          "hospital": "Queens Hospital Ltd, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "Ghop, Jail Road",
+          "days": "",
+          "time": "",
+          "phone": "09647-666777"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-liver-specialist-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Priyabrata Roy",
+      "specialty": "Gastroenterology & Hepatology",
+      "qualifications": "MBBS, BCS (Health), CCD, MD (Gastroenterology)",
+      "chambers": [
+        {
+          "hospital": "Queens Hospital Ltd, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "Ghop, Jail Road",
+          "days": "",
+          "time": "",
+          "phone": "09647-666777"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-liver-specialist-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Tahera Nasrin Happy",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital & Diagnostic Center, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "House 68, Jail Road, Daratana, Ghop",
+          "days": "",
+          "time": "",
+          "phone": "09610-009624"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-shishu-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Idris Ali",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Ibn Sina Hospital & Diagnostic Center, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "House 68, Jail Road, Daratana, Ghop",
+          "days": "",
+          "time": "",
+          "phone": "09610-009624"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-shishu-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Brig. Gen. Prof. Dr. Hosne Ara Yousuf",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Queens Hospital Ltd, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "Ghop, Jail Road",
+          "days": "",
+          "time": "",
+          "phone": "09647-666777"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-shishu-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Mahfuzur Rahman",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Queens Hospital Ltd, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "Ghop, Jail Road",
+          "days": "",
+          "time": "",
+          "phone": "09647-666777"
+        }
+      ],
+      "source": "https://jessoreinfo.com/best-shishu-doctor-in-jessore/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mahbubul Hasan",
+      "specialty": "Psychiatry",
+      "qualifications": "MBBS, MD (Psychiatry)",
+      "chambers": [
+        {
+          "hospital": "Queens Hospital Ltd, Jashore",
+          "city": "Jashore",
+          "district": "Jashore",
+          "area": "Ghop, Jail Road",
+          "days": "",
+          "time": "",
+          "phone": "09647-666777"
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-jashore",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Khan Golam Mostafa",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, MCPS, MD (Pediatrics)",
+      "chambers": [
+        {
+          "hospital": "Satkhira Medical College & Hospital",
+          "city": "Satkhira",
+          "district": "Satkhira",
+          "area": "Satkhira Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-satkhira",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Hasanuzzaman",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), FCPS (ENT)",
+      "chambers": [
+        {
+          "hospital": "Satkhira Medical College & Hospital",
+          "city": "Satkhira",
+          "district": "Satkhira",
+          "area": "Satkhira Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-satkhira",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Debprosad Adhikary",
+      "specialty": "Gastroenterology",
+      "qualifications": "MBBS, BCS (Health), MD (Gastroenterology)",
+      "chambers": [
+        {
+          "hospital": "Satkhira Medical College & Hospital",
+          "city": "Satkhira",
+          "district": "Satkhira",
+          "area": "Satkhira Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-satkhira",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Salman Hossain",
+      "specialty": "Endocrinology",
+      "qualifications": "MBBS, BCS (Health), MD (Endocrinology), MACP (USA), MACE (USA)",
+      "chambers": [
+        {
+          "hospital": "Satkhira Medical College & Hospital",
+          "city": "Satkhira",
+          "district": "Satkhira",
+          "area": "Satkhira Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-satkhira",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. M. Ashadullah-Al-Galib",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), MACP (USA), CCD (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Islami Bank Community Hospital, Satkhira",
+          "city": "Satkhira",
+          "district": "Satkhira",
+          "area": "Narkeltala More, Polashpole",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-satkhira",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. G M Alamgir Kabir",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, BCS (Health), MS (Orthopedic Surgeon)",
+      "chambers": [
+        {
+          "hospital": "Satkhira Medical College & Hospital",
+          "city": "Satkhira",
+          "district": "Satkhira",
+          "area": "Satkhira Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://daktarachen.com/en/doctor/location/satkhira/3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Associate Professor Dr. Morshedul Haque",
+      "specialty": "ENT",
+      "qualifications": "MBBS, DLO (ENT)",
+      "chambers": [
+        {
+          "hospital": "Satkhira Medical College & Hospital",
+          "city": "Satkhira",
+          "district": "Satkhira",
+          "area": "Satkhira Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://daktarachen.com/en/doctor/location/satkhira/3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Probir Kumar Das",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, BCS (Health), MS (Orthopedics Surgeon)",
+      "chambers": [
+        {
+          "hospital": "Satkhira Medical College & Hospital",
+          "city": "Satkhira",
+          "district": "Satkhira",
+          "area": "Satkhira Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://daktarachen.com/en/doctor/location/satkhira/3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. MS ROY",
+      "specialty": "General Surgery",
+      "qualifications": "MBBS, BCS (Health), FCPS (Surgery), FACS (USA)",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Bagerhat",
+          "city": "Bagerhat",
+          "district": "Bagerhat",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-bagerhat",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Manoj Kumar Malakar",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Fakirhat Upazila Health Complex",
+          "city": "Bagerhat",
+          "district": "Bagerhat",
+          "area": "Fakirhat",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/doctors-bagerhat",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sadhan Kumar Mistri",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Laki Specialized Hospital, Bagerhat",
+          "city": "Bagerhat",
+          "district": "Bagerhat",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02F5ZC687tTh2cfc9WXAxTKufUgeM6CNJk9P6XjJ9b765nyMLAYqQ1L9CHmFiztQ3hl&id=61580859126246",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Khan Shihan Mahmud",
+      "specialty": "Pediatrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Laki Specialized Hospital, Bagerhat",
+          "city": "Bagerhat",
+          "district": "Bagerhat",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02F5ZC687tTh2cfc9WXAxTKufUgeM6CNJk9P6XjJ9b765nyMLAYqQ1L9CHmFiztQ3hl&id=61580859126246",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sirajul Islam",
+      "specialty": "Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Laki Specialized Hospital, Bagerhat",
+          "city": "Bagerhat",
+          "district": "Bagerhat",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02F5ZC687tTh2cfc9WXAxTKufUgeM6CNJk9P6XjJ9b765nyMLAYqQ1L9CHmFiztQ3hl&id=61580859126246",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Lita Parvin",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS, BCS (Health), DDV (Skin & Sex)",
+      "chambers": [
+        {
+          "hospital": "Kushtia Medical College & Hospital",
+          "city": "Kushtia",
+          "district": "Kushtia",
+          "area": "Kushtia-Dhaka Highway, opposite Housing E Block",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/kushtia/all?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. M H Chowdhury (Mintu)",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS, BCS (Health), MD (Dermatology)",
+      "chambers": [
+        {
+          "hospital": "Kushtia Medical College & Hospital",
+          "city": "Kushtia",
+          "district": "Kushtia",
+          "area": "Kushtia-Dhaka Highway, opposite Housing E Block",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/kushtia/all?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Samiul Huq Shimon",
+      "specialty": "Pediatric Surgery",
+      "qualifications": "MBBS, BCS (Health), MS (Pediatric Surgery)",
+      "chambers": [
+        {
+          "hospital": "Kushtia Medical College & Hospital",
+          "city": "Kushtia",
+          "district": "Kushtia",
+          "area": "Kushtia-Dhaka Highway, opposite Housing E Block",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/kushtia/all?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohd. Sayedul Islam (Saju)",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS (RU), BCS (Health), MS (Ortho Surgery) (NITOR)",
+      "chambers": [
+        {
+          "hospital": "Kushtia Medical College & Hospital",
+          "city": "Kushtia",
+          "district": "Kushtia",
+          "area": "Kushtia-Dhaka Highway, opposite Housing E Block",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/kushtia/all?page=2",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ariful Islam",
+      "specialty": "General Surgery",
+      "qualifications": "MBBS, BCS (Health), FCPS (Surgery)",
+      "chambers": [
+        {
+          "hospital": "Kushtia Medical College & Hospital",
+          "city": "Kushtia",
+          "district": "Kushtia",
+          "area": "Kushtia-Dhaka Highway, opposite Housing E Block",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/kushtia/all?page=3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sumona Afrin",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS, BCS (Health), FCPS (OBGYN)",
+      "chambers": [
+        {
+          "hospital": "Kushtia Medical College & Hospital",
+          "city": "Kushtia",
+          "district": "Kushtia",
+          "area": "Kushtia-Dhaka Highway, opposite Housing E Block",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/kushtia/all?page=3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Taisir Shahriar",
+      "specialty": "Gastroenterology",
+      "qualifications": "MBBS, MD (Gastroenterology)",
+      "chambers": [
+        {
+          "hospital": "Sono Hospital Limited, Kushtia",
+          "city": "Kushtia",
+          "district": "Kushtia",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctors24.bd/doctors/kushtia/all?page=3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sushmita Paul",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS, FCPS (OBGYN)",
+      "chambers": [
+        {
+          "hospital": "Kushtia Medical College & Hospital",
+          "city": "Kushtia",
+          "district": "Kushtia",
+          "area": "Kushtia-Dhaka Highway, opposite Housing E Block",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctorbangladesh.bd/kushtia-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Abdus Samad",
+      "specialty": "Dermatology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Unique Clinic and Diagnostic Center",
+          "city": "Chuadanga",
+          "district": "Chuadanga",
+          "area": "Sadar Hospital Road, Chuadanga",
+          "days": "Friday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.facebook.com/momtaj.khatun.883983/posts/pfbid02k3ySUkRaUqPSny7EDTgXscVTe3nSmVyJUQ8xEeK39yeBQ249eaUcxu7AHWso5ianl",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Rokib Sadi",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), MD (Internal Medicine) BSMMU, MACP (USA)",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Chuadanga",
+          "city": "Chuadanga",
+          "district": "Chuadanga",
+          "area": "",
+          "days": "Saturday to Thursday",
+          "time": "3pm to 8pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/dr/dr-md-rokib-sadi/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Nasim Akhter",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Meherpur",
+          "city": "Meherpur",
+          "district": "Meherpur",
+          "area": "Meherpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://khulnadoctorshub.com/hospital/250-bed-district-sadar-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Muhammad Billal Hossain",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Meherpur",
+          "city": "Meherpur",
+          "district": "Meherpur",
+          "area": "Meherpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://khulnadoctorshub.com/hospital/250-bed-district-sadar-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Abul Kashem",
+      "specialty": "ENT",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Meherpur",
+          "city": "Meherpur",
+          "district": "Meherpur",
+          "area": "Meherpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://khulnadoctorshub.com/hospital/250-bed-district-sadar-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mehedi Hasan",
+      "specialty": "Anesthesiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Meherpur",
+          "city": "Meherpur",
+          "district": "Meherpur",
+          "area": "Meherpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://khulnadoctorshub.com/hospital/250-bed-district-sadar-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Rashed Hasan",
+      "specialty": "Orthopedic Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Meherpur",
+          "city": "Meherpur",
+          "district": "Meherpur",
+          "area": "Meherpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://khulnadoctorshub.com/hospital/250-bed-district-sadar-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Kajal Ali",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS (DU), BCS (Health), MD (Cardiology), CCD (Birdhem)",
+      "chambers": [
+        {
+          "hospital": "Life Care D-Lab & Hospital, Meherpur",
+          "city": "Meherpur",
+          "district": "Meherpur",
+          "area": "College Road, Meherpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://khulnadoctorshub.com/hospital/life-care-d-lab-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mahmudur Rahman",
+      "specialty": "Hepatology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Life Care D-Lab & Hospital, Meherpur",
+          "city": "Meherpur",
+          "district": "Meherpur",
+          "area": "College Road, Meherpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://khulnadoctorshub.com/hospital/life-care-d-lab-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Nihar Bala",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Life Care D-Lab & Hospital, Meherpur",
+          "city": "Meherpur",
+          "district": "Meherpur",
+          "area": "College Road, Meherpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://khulnadoctorshub.com/hospital/life-care-d-lab-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Nusrat Jahan Shifa",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Life Care D-Lab & Hospital, Meherpur",
+          "city": "Meherpur",
+          "district": "Meherpur",
+          "area": "College Road, Meherpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://khulnadoctorshub.com/hospital/life-care-d-lab-hospital-meherpur",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Debashish Biswas",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (Dhaka), BCS (Health), FCPS (Medicine), MD (Medicine)",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Jhenaidah",
+          "city": "Jhenaidah",
+          "district": "Jhenaidah",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/sadar-hospital-jhenaidah/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Alauddin",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS, DGO",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Jhenaidah",
+          "city": "Jhenaidah",
+          "district": "Jhenaidah",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/sadar-hospital-jhenaidah/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Anwarul Islam",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, BCS (Health), DCH (BSMMU)",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Jhenaidah",
+          "city": "Jhenaidah",
+          "district": "Jhenaidah",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/sadar-hospital-jhenaidah/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Asif Md. Sazzad-Uz Zumma",
+      "specialty": "Urology",
+      "qualifications": "MBBS, BCS (Health), MS (Urology), MRCS (Edin), MRCS (England), FICS (USA)",
+      "chambers": [
+        {
+          "hospital": "Samata Diagnostic Center, Jhenaidah",
+          "city": "Jhenaidah",
+          "district": "Jhenaidah",
+          "area": "Jhenaidah Sadar",
+          "days": "Every Thursday",
+          "time": "5pm to 9pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/samata-diagnostic-center-jhenaidah/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Anami Mallick",
+      "specialty": "Vascular Surgery",
+      "qualifications": "MBBS, BCS (HEALTH), MS (CARDIOVASCULAR & THORACIC SURGERY)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic, Magura",
+          "city": "Magura",
+          "district": "Magura",
+          "area": "23-1 Asaduzzaman Road, Sadar Hospital East Gate",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/labaid-limited-diagnostics-magura/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Juli Chowdhury",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic, Magura",
+          "city": "Magura",
+          "district": "Magura",
+          "area": "23-1 Asaduzzaman Road, Sadar Hospital East Gate",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/labaid-limited-diagnostics-magura/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ali Azam",
+      "specialty": "General Surgery",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic, Magura",
+          "city": "Magura",
+          "district": "Magura",
+          "area": "23-1 Asaduzzaman Road, Sadar Hospital East Gate",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/labaid-limited-diagnostics-magura/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Shohidur Rahman",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic, Magura",
+          "city": "Magura",
+          "district": "Magura",
+          "area": "23-1 Asaduzzaman Road, Sadar Hospital East Gate",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/labaid-limited-diagnostics-magura/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mithun Saha",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, BCS, MCPS, MD (cardiology)",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic, Magura",
+          "city": "Magura",
+          "district": "Magura",
+          "area": "23-1 Asaduzzaman Road, Sadar Hospital East Gate",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/labaid-limited-diagnostics-magura/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. S.M Ashadullah",
+      "specialty": "Dermatology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic, Magura",
+          "city": "Magura",
+          "district": "Magura",
+          "area": "23-1 Asaduzzaman Road, Sadar Hospital East Gate",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/labaid-limited-diagnostics-magura/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Shahjad Selim",
+      "specialty": "ENT",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic, Magura",
+          "city": "Magura",
+          "district": "Magura",
+          "area": "23-1 Asaduzzaman Road, Sadar Hospital East Gate",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/hospitals/labaid-limited-diagnostics-magura/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shovon Rahut",
+      "specialty": "Pulmonology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "LABAID Diagnostic, Magura",
+          "city": "Magura",
+          "district": "Magura",
+          "area": "23-1 Asaduzzaman Road, Sadar Hospital East Gate",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/labaid-diagnostic-magura/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Asif Akbar",
+      "specialty": "Medicine",
+      "qualifications": "MBBS; BCS (Health); FCPS Part-1 (Pulmonology); MRCP UK Part-1 (Medicine)",
+      "chambers": [
+        {
+          "hospital": "250 Bed District Sadar Hospital, Narail",
+          "city": "Narail",
+          "district": "Narail",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/medicine-specialist-in-narail/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Afroza Shirin Rahman",
+      "specialty": "Dermatology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Narail Modern Sadar Hospital",
+          "city": "Narail",
+          "district": "Narail",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://alldoctorkhulna.com/doctors-in-narail",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Tanvir Haque",
+      "specialty": "Dermatology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Narail Health Care Centre",
+          "city": "Narail",
+          "district": "Narail",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://alldoctorkhulna.com/doctors-in-narail",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Shahriar Kamrul Ahmed",
+      "specialty": "Nephrology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Narail Modern Sadar Hospital",
+          "city": "Narail",
+          "district": "Narail",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://alldoctorkhulna.com/doctors-in-narail",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sukanta Kumar Roy",
+      "specialty": "Dentistry",
+      "qualifications": "BDS (DDC), MS (Oral & Maxillofacial Surgery)",
+      "chambers": [
+        {
+          "hospital": "Medilab Medical Services, Narail",
+          "city": "Narail",
+          "district": "Narail",
+          "area": "Sadar Hospital Road, Narail Sadar",
+          "days": "Saturday to Thursday; Friday",
+          "time": "5pm to 8pm; Fri 9am to 4pm",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/medilab-medical-services-narail/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Golam Mahmud Selim",
+      "specialty": "Medicine",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Sher-e-Bangla Medical College & Hospital",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "Band Road, Chandmari",
+          "days": "",
+          "time": "",
+          "phone": "04312173547"
+        }
+      ],
+      "source": "https://www.doctorsfindbd.com/en/hospitals/sher-e-bangla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Ranjit Chandra Khan",
+      "specialty": "Cardiology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Sher-e-Bangla Medical College & Hospital",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "Band Road, Chandmari",
+          "days": "",
+          "time": "",
+          "phone": "04312173547"
+        }
+      ],
+      "source": "https://www.doctorsfindbd.com/en/hospitals/sher-e-bangla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Md. Moniruzzaman Shahin",
+      "specialty": "Orthopedics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Sher-e-Bangla Medical College & Hospital",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "Band Road, Chandmari",
+          "days": "",
+          "time": "",
+          "phone": "04312173547"
+        }
+      ],
+      "source": "https://www.doctorsfindbd.com/en/hospitals/sher-e-bangla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. A H M Rafiqul Bari",
+      "specialty": "Urology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Sher-e-Bangla Medical College & Hospital",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "Band Road, Chandmari",
+          "days": "",
+          "time": "",
+          "phone": "04312173547"
+        }
+      ],
+      "source": "https://www.doctorsfindbd.com/en/hospitals/sher-e-bangla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. Abul Kalam Azad",
+      "specialty": "Gastroenterology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Sher-e-Bangla Medical College & Hospital",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "Band Road, Chandmari",
+          "days": "",
+          "time": "",
+          "phone": "04312173547"
+        }
+      ],
+      "source": "https://www.doctorsfindbd.com/en/hospitals/sher-e-bangla-medical-college-hospital",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Ali Ahmed",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), FCPS (ENT), MCPS (ENT)",
+      "chambers": [
+        {
+          "hospital": "Rahat Anwar Hospital, Barishal",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "Band Road, Chandmari",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/doctors/?district=barisal&page=3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Fazle Rabbi Khan",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, BCS (Health), MS (Orthopedic Surgery, NITOR)",
+      "chambers": [
+        {
+          "hospital": "Rahat Anwar Hospital, Barishal",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "Band Road, Chandmari",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/doctors/?district=barisal&page=3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Rafat Hassan",
+      "specialty": "Gastroenterology",
+      "qualifications": "MBBS (DMC), BCS (Health), MD (Gastroenterology)",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Barishal Branch",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/doctors/?district=barisal&page=3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Ali Rumee",
+      "specialty": "Nephrology",
+      "qualifications": "MBBS, BCS (Health), MD (Nephrology)",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Barishal Branch",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/doctors/?district=barisal&page=3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Morium Khanum (Mukta)",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS (ShSMC), DDV",
+      "chambers": [
+        {
+          "hospital": "Popular Diagnostic Centre Ltd, Barishal Branch",
+          "city": "Barishal",
+          "district": "Barishal",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://medighor.com/en/doctors/?district=barisal&page=3",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Arifuzzaman",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, BCS (Health)",
+      "chambers": [
+        {
+          "hospital": "Bhola Square Hospital and Diagnostic Center",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Bangla School Mor, Sadar Road",
+          "days": "Saturday to Thursday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/bhola-square-hospital-and-diagnostic-center",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sayedur Rahman",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS, BCS (Health), DDV (Dhaka Medical College)",
+      "chambers": [
+        {
+          "hospital": "Bhola Square Hospital and Diagnostic Center",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Bangla School Mor, Sadar Road",
+          "days": "Saturday to Thursday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/bhola-square-hospital-and-diagnostic-center",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Ripon Kumar Roy",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), DLO, CCD (Bardem)",
+      "chambers": [
+        {
+          "hospital": "Bhola Square Hospital and Diagnostic Center",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Bangla School Mor, Sadar Road",
+          "days": "Friday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/bhola-square-hospital-and-diagnostic-center",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mohammad Asadur Rahman",
+      "specialty": "Gastroenterology",
+      "qualifications": "MBBS, MD (Gastroenterology)",
+      "chambers": [
+        {
+          "hospital": "Bhola Square Hospital and Diagnostic Center",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Bangla School Mor, Sadar Road",
+          "days": "Friday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/bhola-square-hospital-and-diagnostic-center",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Associate Professor Dr. Subhash Chandra Mondal",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS (Dhaka), BCS (Health), MS (CVTS)",
+      "chambers": [
+        {
+          "hospital": "Bhola Square Hospital and Diagnostic Center",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Bangla School Mor, Sadar Road",
+          "days": "Friday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/bhola-square-hospital-and-diagnostic-center",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Debashree Majumder",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS (Dhaka), PGT (Gyne & Obs), DGO (C), CCD",
+      "chambers": [
+        {
+          "hospital": "Bhola Square Hospital and Diagnostic Center",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Bangla School Mor, Sadar Road",
+          "days": "Saturday to Thursday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/bhola-square-hospital-and-diagnostic-center",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Zafar Ali Dewan",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (Dhaka), BCS (Health), FCPS (Medicine), CCD (Bardem)",
+      "chambers": [
+        {
+          "hospital": "Bhola Square Hospital and Diagnostic Center",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Bangla School Mor, Sadar Road",
+          "days": "Saturday to Tuesday, Thursday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/bhola-square-hospital-and-diagnostic-center",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Samia Rahman",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), MD (Pulmonology)",
+      "chambers": [
+        {
+          "hospital": "Digital Diagnostic Center, Bhola Sadar",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Sadar Hospital Road",
+          "days": "Saturday to Thursday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/digital-diagnostic-center-bhola-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Saddam Hossain",
+      "specialty": "ENT",
+      "qualifications": "MBBS, BCS (Health), DLO (SBMCH)",
+      "chambers": [
+        {
+          "hospital": "Digital Diagnostic Center, Bhola Sadar",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Sadar Hospital Road",
+          "days": "Friday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/digital-diagnostic-center-bhola-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Shariful Hasan",
+      "specialty": "Gastroenterology",
+      "qualifications": "MBBS, BCS (Health), MD (Gastroenterology), MRCP (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Digital Diagnostic Center, Bhola Sadar",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Sadar Hospital Road",
+          "days": "Friday",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://doctortalika.com/hospital/digital-diagnostic-center-bhola-sadar",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. M. Saleh Uddin",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS, MCPS, MD",
+      "chambers": [
+        {
+          "hospital": "Habib Medical Centre",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Sadar Road, Bhola",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/habib-medical-centre/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Abdul Kader",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, FCPS",
+      "chambers": [
+        {
+          "hospital": "Habib Medical Centre",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Sadar Road, Bhola",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/habib-medical-centre/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Golam Sarwar",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS, MS",
+      "chambers": [
+        {
+          "hospital": "Habib Medical Centre",
+          "city": "Bhola",
+          "district": "Bhola",
+          "area": "Sadar Road, Bhola",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/habib-medical-centre/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Assistant Professor Dr. Siddharth Sankar Das",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, BCS (Health), DCH",
+      "chambers": [
+        {
+          "hospital": "Patuakhali Medical College & Hospital",
+          "city": "Patuakhali",
+          "district": "Patuakhali",
+          "area": "Patuakhali Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://daktarachen.com/en/doctor/location/patuakhali",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Tasmia Salsabil",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, BCS (Health), FCPS (Medicine), FCPS (Neuro Medicine) FP",
+      "chambers": [
+        {
+          "hospital": "Patuakhali Medical College & Hospital",
+          "city": "Patuakhali",
+          "district": "Patuakhali",
+          "area": "Patuakhali Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://daktarachen.com/en/doctor/location/patuakhali",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Ripon Kumar Roy",
+      "specialty": "Orthopedics",
+      "qualifications": "MBBS (Dhaka), BCS (Health), D-Ortho, FCPS (Orthopedic Surgery) FP",
+      "chambers": [
+        {
+          "hospital": "Patuakhali Medical College & Hospital",
+          "city": "Patuakhali",
+          "district": "Patuakhali",
+          "area": "Patuakhali Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://daktarachen.com/en/doctor/location/patuakhali",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Tanvir Hasan Niyamot",
+      "specialty": "General Surgery",
+      "qualifications": "MBBS, BCS (Health), MS (Surgery)",
+      "chambers": [
+        {
+          "hospital": "Patuakhali Medical College & Hospital",
+          "city": "Patuakhali",
+          "district": "Patuakhali",
+          "area": "Patuakhali Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://daktarachen.com/en/doctor/location/patuakhali",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prof. Dr. F. M. Atiqur Rahaman",
+      "specialty": "Medicine",
+      "qualifications": "MBBS, FCPS (Medicine)",
+      "chambers": [
+        {
+          "hospital": "Patuakhali Medical College & Hospital",
+          "city": "Patuakhali",
+          "district": "Patuakhali",
+          "area": "Patuakhali Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/neurologist-in-patuakhali/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Aftab Uddin Khan",
+      "specialty": "Medicine",
+      "qualifications": "MBBS (Mymensingh Medical College), BCS (Health), CCD (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Patuakhali Medical College & Hospital",
+          "city": "Patuakhali",
+          "district": "Patuakhali",
+          "area": "Patuakhali Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/neurologist-in-patuakhali/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Moshiur Rahman (Khokan)",
+      "specialty": "Neurology",
+      "qualifications": "MBBS, BCS (Health), MD (Neuro Medicine, Thesis)",
+      "chambers": [
+        {
+          "hospital": "Central Hospital, Patuakhali",
+          "city": "Patuakhali",
+          "district": "Patuakhali",
+          "area": "",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/neurologist-in-patuakhali/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Binoy Kirshna Goldar",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Patuakhali Medical College & Hospital",
+          "city": "Patuakhali",
+          "district": "Patuakhali",
+          "area": "Patuakhali Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://DoctorBDinfo.com/hospital/patuakhali-medical-college-and-hospital/print",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Farzana Amin",
+      "specialty": "Dermatology",
+      "qualifications": "MBBS (MMC), DDV (BSMMU), BCS (Health)",
+      "chambers": [
+        {
+          "hospital": "Pirojpur District Hospital",
+          "city": "Pirojpur",
+          "district": "Pirojpur",
+          "area": "Pirojpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": "46162233"
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/pirojpur-zilla-sadar-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Rushdi Abujar Sujon",
+      "specialty": "Neurosurgery",
+      "qualifications": "MBBS (SSMC), BCS (Health), MS (Brain & Spine)",
+      "chambers": [
+        {
+          "hospital": "Pirojpur District Hospital",
+          "city": "Pirojpur",
+          "district": "Pirojpur",
+          "area": "Pirojpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": "46162233"
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/pirojpur-zilla-sadar-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Hossain Ahmed",
+      "specialty": "Pediatrics",
+      "qualifications": "MBBS, BCS (Health), DCH",
+      "chambers": [
+        {
+          "hospital": "Pirojpur District Hospital",
+          "city": "Pirojpur",
+          "district": "Pirojpur",
+          "area": "Pirojpur Sadar",
+          "days": "",
+          "time": "",
+          "phone": "46162233"
+        }
+      ],
+      "source": "https://www.healthcarebd.com/dr/dr-md-hossain-ahmed/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Sheikh Jalish Mahmud (Ratul)",
+      "specialty": "Neurology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Jhalakathi National Diagnostic Lab",
+          "city": "Jhalokati",
+          "district": "Jhalokati",
+          "area": "Adjacent to West Gate of Sadar Hospital, Chashibari Road, Chadkathi",
+          "days": "Every Friday",
+          "time": "9 AM to 2 PM",
+          "phone": ""
+        }
+      ],
+      "source": "https://ratings.com.bd/doctor/dr-sheikh-jalish-mahmud-ratul/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Abual Hassan",
+      "specialty": "Endocrinology",
+      "qualifications": "",
+      "chambers": [
+        {
+          "hospital": "Jhalokathi District Hospital",
+          "city": "Jhalokati",
+          "district": "Jhalokati",
+          "area": "Jhalokati Sadar",
+          "days": "",
+          "time": "",
+          "phone": "49862723"
+        }
+      ],
+      "source": "https://www.healthcarebd.com/endocrinologist-in-jhalakathi/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Akbar Hossain",
+      "specialty": "Gynecology & Obstetrics",
+      "qualifications": "MBBS, MCPS, DGO",
+      "chambers": [
+        {
+          "hospital": "Doctors Care Clinic & Hospital, Barguna",
+          "city": "Barguna",
+          "district": "Barguna",
+          "area": "Barguna Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/doctors-care-clinic-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Md. Mahbubur Rahman (Kachi)",
+      "specialty": "General Surgery",
+      "qualifications": "MBBS, FCPS",
+      "chambers": [
+        {
+          "hospital": "Doctors Care Clinic & Hospital, Barguna",
+          "city": "Barguna",
+          "district": "Barguna",
+          "area": "Barguna Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/doctors-care-clinic-hospital/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. M. R. Biswas",
+      "specialty": "General Surgery",
+      "qualifications": "MBBS, PGT (General Surgery)",
+      "chambers": [
+        {
+          "hospital": "Life Care Clinic & Diagnostic Centre, Barguna",
+          "city": "Barguna",
+          "district": "Barguna",
+          "area": "Barguna Sadar",
+          "days": "",
+          "time": "",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/institution/life-care-clinic-diagnostic-centre-barguna/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. M. I. Rumi",
+      "specialty": "Cardiology",
+      "qualifications": "MBBS (Dhaka), BCS (Health), FCPS (Medicine), D-Card (BSMMU), CCD, EDC (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Allahmalik Hospital & Diagnostic, Barguna",
+          "city": "Barguna",
+          "district": "Barguna",
+          "area": "Hospital Road, Barguna Sadar",
+          "days": "Every Friday",
+          "time": "8:00 AM to 8:00 PM",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/find-a-doctor/?specialty=cardiology&city=barguna",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dr. Mostafizur Rahman (Sajal)",
+      "specialty": "Physical Medicine & Rehabilitation",
+      "qualifications": "MBBS (Dhaka Medical College), BCS (Health), FCPS (Physical Medicine & Rehabilitation), CCD (BIRDEM)",
+      "chambers": [
+        {
+          "hospital": "Allahmalik Hospital & Diagnostic, Barguna",
+          "city": "Barguna",
+          "district": "Barguna",
+          "area": "Hospital Road, Barguna Sadar",
+          "days": "Sunday, Tuesday & Thursday",
+          "time": "4:00 PM to 8:00 PM",
+          "phone": ""
+        }
+      ],
+      "source": "https://www.healthcarebd.com/find-a-doctor/?specialty=physical-medicine-rehabilitation&city=barguna&pg=1",
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}
