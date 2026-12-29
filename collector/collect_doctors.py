@@ -66,6 +66,8 @@ REGION_FILES = [
     "doctor_major.json",
     "doctor_districts.json",
     "doctor_manual.json",
+    "doctor_round3_a.json",
+    "doctor_round3_b.json",
 ]
 OUT = HERE / "doctors.json"
 DHAKA = timezone(timedelta(hours=6))
@@ -647,8 +649,11 @@ def merge_regions():
             print(f"doctor collector: {filename} missing, skipped")
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        raw_hospitals += data.get("hospitals", [])
-        raw_doctors += data.get("doctors", [])
+        if isinstance(data, list):
+            raw_doctors += data
+        else:
+            raw_hospitals += data.get("hospitals", [])
+            raw_doctors += data.get("doctors", [])
     facilities = merge_facilities(raw_hospitals)
     doctors, split_guard = merge_doctors(raw_doctors, facilities)
     # Chamber locations cited by a doctor but absent from every facility
